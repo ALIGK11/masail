@@ -7,8 +7,8 @@
   "summaryEn": "How the Ibadis and the hadith scholars meet in narrating from Jabir ibn Zayd from Ibn Abbas, and how hadith scholars treated narrators labelled \"Kharijite\".",
   "blocks": [
     {
-      "p": "يظن بعض الناس أن للإباضية حديثًا غير حديث المسلمين. والواقع أن إمامهم جابر بن زيد من رجال صحيح البخاري، وأن الطريق الذي يروي به الإباضية في «مسند الربيع» هو الطريق نفسه الذي يرويه أهل الحديث: جابر بن زيد عن ابن عباس.",
-      "pEn": "Some people think the Ibadis have hadith different from that of other Muslims. In fact their imam, Jabir ibn Zayd, is a narrator in Sahih al-Bukhari, and the chain through which the Ibadis narrate in the Musnad of al-Rabi' is the same chain the hadith scholars narrate: Jabir ibn Zayd from Ibn Abbas."
+      "p": "يروي البخاري في صحيحه عن جابر بن زيد عن ابن عباس، ويروي الإباضية بالسند نفسه في «مسند الربيع».",
+      "pEn": "Al-Bukhari narrates in his Sahih from Jabir ibn Zayd from Ibn Abbas, and the Ibadis narrate with the same chain in the Musnad of al-Rabi'."
     },
     {
       "h": "جابر بن زيد في الكتابين",
@@ -27,8 +27,8 @@
       "hEn": "His standing with the scholars of narrators"
     },
     {
-      "p": "وقد شهد له علماء الطبقات من غير الإباضية بالعلم والفتيا، فقال إياس: أدركت البصرة ومفتيهم جابر بن زيد:",
-      "pEn": "Biographers outside the school attested to his knowledge and his role as mufti; Iyas said that in Basra their mufti was Jabir ibn Zayd:"
+      "p": "قال ابن سعد في «الطبقات»:",
+      "pEn": "Ibn Sa'd in al-Tabaqat:"
     },
     {
       "cite": "25",
@@ -39,8 +39,8 @@
       "hEn": "The Musnad of al-Rabi' is a known book"
     },
     {
-      "p": "وكتاب الحديث المعتمد عند الإباضية هو «مسند الربيع بن حبيب»، وهو كتاب معروف المؤلف، مطبوع متداول، باعتراف كتب من غير الإباضية:",
-      "pEn": "The Ibadis' main hadith book is the Musnad of al-Rabi' ibn Habib: its author is known and it is printed and widely available, as works from outside the school acknowledge:"
+      "p": "جاء في «الموسوعة الميسرة» عن «مسند الربيع»:",
+      "pEn": "Al-Mawsu'a al-Muyassara on the Musnad of al-Rabi':"
     },
     {
       "cite": "23",
@@ -51,8 +51,8 @@
       "hEn": "Are narrators labelled \"Kharijite\" rejected?"
     },
     {
-      "p": "لم يكن الانتساب إلى رأيٍ يسمّونه «الخوارج» سببًا لردّ الرواية عند كبار المحدّثين؛ فقد روى البخاري عن عمران بن حطان، واحتجّ بعكرمة مولى ابن عباس مع نسبته إلى رأي الصفرية:",
-      "pEn": "Being attributed to a view they called \"Kharijite\" was not a reason to reject a narrator among the leading hadith scholars: al-Bukhari narrated from Imran ibn Hittan, and relied on Ikrima, the client of Ibn Abbas, despite his being attributed to the Sufri view:"
+      "p": "روى البخاري عن عمران بن حطان، واحتجّ بعكرمة مع نسبته إلى رأي الصفرية:",
+      "pEn": "Al-Bukhari narrated from Imran ibn Hittan and relied on Ikrima despite his being attributed to the Sufri view:"
     },
     {
       "cite": "27",
@@ -67,8 +67,8 @@
       "hEn": "Single-chain reports"
     },
     {
-      "p": "ومن المسائل التي يُنكر فيها على الإباضية قولهم إن خبر الواحد يفيد الظن لا العلم، وهو قول نسبه النووي إلى جماهير المسلمين، مع اتفاقهم على وجوب العمل بخبر الثقة:",
-      "pEn": "One point the Ibadis are criticised for is their view that a single-chain report gives probability, not certainty; al-Nawawi attributes this to the majority of Muslims, while all agree that acting on a trustworthy report is obligatory:"
+      "p": "قال النووي في «شرح صحيح مسلم»:",
+      "pEn": "Al-Nawawi in his commentary on Sahih Muslim:"
     },
     {
       "cite": "32",

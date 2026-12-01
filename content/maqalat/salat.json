@@ -7,16 +7,16 @@
   "summaryEn": "How the Ibadis pray, from the opening supplication to the closing tasleem, and the basis of each practice among imams outside the school.",
   "blocks": [
     {
-      "p": "صلاة الإباضي هي صلاة المسلمين المعروفة في أركانها وعدد ركعاتها، ويختلف في بعض الهيئات التي اختلف فيها الفقهاء أصلًا. وهذه أبرزها بترتيب الصلاة، ولأكثرها أصل عند أئمة من غير الإباضية.",
-      "pEn": "An Ibadi's prayer is the familiar prayer of the Muslims in its pillars and number of units; it differs only in some details on which the jurists already disagreed. Here are the main ones in the order of the prayer; most of them also have a basis among imams outside the school."
+      "p": "هذه هيئات صلاة الإباضية بترتيب الصلاة، ومع كل هيئة نصٌّ من كتبهم أو من كتب أئمة المذاهب الأخرى.",
+      "pEn": "These are the Ibadi practices in the order of the prayer, each with a text from their books or from imams of the other schools."
     },
     {
       "h": "قبل التكبير: التوجيه",
       "hEn": "Before the takbir: al-tawjih"
     },
     {
-      "p": "يبدأ الإباضي بالتوجيه قبل تكبيرة الإحرام، وهو دعاء الاستفتاح ومعه «وجهت وجهي…»:",
-      "pEn": "An Ibadi begins with al-tawjih before the opening takbir: the opening supplication together with \"I have turned my face...\":"
+      "p": "قال أبو بكر الكندي في «المصنف»:",
+      "pEn": "Abu Bakr al-Kindi in al-Musannaf:"
     },
     {
       "cite": "p1",
@@ -27,8 +27,8 @@
       "hEn": "Standing: hands at the sides"
     },
     {
-      "p": "يُرسل الإباضي يديه إلى جنبيه ولا يقبض، وهو قول معروف عن الإمام مالك في الفريضة:",
-      "pEn": "An Ibadi lets his hands hang at his sides rather than folding them, a view known from Imam Malik for obligatory prayers:"
+      "p": "قال الإمام مالك في «المدونة» في وضع اليمنى على اليسرى:",
+      "pEn": "Imam Malik in al-Mudawwana, on placing the right hand over the left:"
     },
     {
       "cite": "33",
@@ -39,8 +39,8 @@
       "hEn": "Bowing and rising: no raising of the hands"
     },
     {
-      "p": "ولا يرفع يديه عند الركوع والرفع منه، وعلى ذلك أجمع أصحابه، ونقل الإمام مالك أنه لا يعرف الرفع إلا في الافتتاح:",
-      "pEn": "He does not raise his hands when bowing or rising from it; his school is agreed on this, and Imam Malik said he knew of raising only at the opening:"
+      "p": "قال العوتبي في «الضياء»: «أجمع أصحابنا على ترك رفع اليدين في الصلاة»، وقال الإمام مالك:",
+      "pEn": "Al-Awtabi in al-Diya': \"Our scholars agree on not raising the hands in prayer.\" Imam Malik said:"
     },
     {
       "cite": "34",
@@ -55,8 +55,8 @@
       "hEn": "At Fajr: no qunut"
     },
     {
-      "p": "ولا يقنت في صلاة الفجر، وهو قول أكثر أهل العلم كما حكاه الترمذي:",
-      "pEn": "He does not perform qunut in the Fajr prayer, the view of most scholars as al-Tirmidhi reports:"
+      "p": "قال الإمام السالمي: «فهذه الأحاديث دالة على أن القنوت غير مشروع وبه قال أصحابنا»:",
+      "pEn": "Imam al-Salimi: \"These hadiths show that qunut is not prescribed, and that is the view of our scholars\":"
     },
     {
       "cite": "37",
@@ -71,8 +71,8 @@
       "hEn": "In the tashahhud"
     },
     {
-      "p": "ولا يحرّك إصبعه في التشهد، وفي رواية ابن الزبير عند البيهقي: «لا يحرّكها»:",
-      "pEn": "He does not move his finger in the tashahhud; in Ibn al-Zubayr's narration in al-Bayhaqi: \"he would not move it\":"
+      "p": "روى البيهقي عن ابن الزبير:",
+      "pEn": "Al-Bayhaqi narrates from Ibn al-Zubayr:"
     },
     {
       "cite": "42",
@@ -95,8 +95,8 @@
       "hEn": "When travelling and in rain"
     },
     {
-      "p": "ويقصر المسافر الصلاة الرباعية وجوبًا، لحديث عائشة في صحيح البخاري. ويجوز عندهم الجمع في المطر، وحديث الجمع بالمدينة يرويه جابر بن زيد نفسه:",
-      "pEn": "A traveller must shorten the four-unit prayers, based on Aisha's hadith in Sahih al-Bukhari. Combining prayers in rain is permitted, and the hadith of combining in Madina is narrated by Jabir ibn Zayd himself:"
+      "p": "قالت عائشة رضي الله عنها في صحيح البخاري، وروى جابر بن زيد حديث الجمع بالمدينة:",
+      "pEn": "Aisha's words in Sahih al-Bukhari, and Jabir ibn Zayd's narration of combining prayers in Madina:"
     },
     {
       "cite": "36",
@@ -111,8 +111,8 @@
       "hEn": "Praying behind other Muslims"
     },
     {
-      "p": "ويرى الإباضية جواز الصلاة خلف غيرهم من المسلمين إذا لم يأتوا فيها بما يفسدها:",
-      "pEn": "The Ibadis hold that praying behind other Muslims is valid as long as nothing that invalidates the prayer is done in it:"
+      "p": "قال الإمام السالمي في فتاواه:",
+      "pEn": "Imam al-Salimi in his fatwas:"
     },
     {
       "cite": "38",

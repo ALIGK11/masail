@@ -47,5 +47,22 @@ for (const f of (fs.existsSync(adir) ? fs.readdirSync(adir) : []).filter(f => f.
     }
   }
 }
+// العبارات بين «» في الأجوبة المعلَّمة kq وفي فقرات المقالات يجب أن تكون منقولة بحروفها من نصوص المصادر
+{
+  const strip = t => String(t || '').replace(/\[\[|\]\]/g, '');
+  const all = fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.startsWith('_')).map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
+  const srcs = it => (it.src || [it.th, it.ou]).filter(Boolean);
+  const pool = all.flatMap(it => srcs(it).map(s => strip(s.x) + ' ' + strip(s.x2))).join(' ');
+  const titles = new Set(all.flatMap(it => srcs(it).map(s => s.b)).concat(['مسند الربيع', 'الطبقات', 'الضياء', 'الموسوعة الميسرة', 'شرح صحيح مسلم']));
+  const frags = t => [...String(t).matchAll(/«([^«»]+)»/g)].map(m => m[1].trim()).filter(f => !titles.has(f) && ![...titles].some(b => b.includes(f)));
+  for (const it of all.filter(i => i.kq)) {
+    const own = srcs(it).map(s => strip(s.x) + ' ' + strip(s.x2)).join(' ');
+    for (const f of frags(it.k)) { checked++; if (!own.includes(f)) { bad++; console.error(`✗ جواب ${it.n}: «${f}» ليس في نص المصدر`); } }
+  }
+  for (const f of (fs.existsSync(adir) ? fs.readdirSync(adir) : []).filter(f => f.endsWith('.json') && !f.startsWith('_'))) {
+    const a = JSON.parse(fs.readFileSync(path.join(adir, f), 'utf8'));
+    for (const b of a.blocks.filter(b => b.p)) for (const fr of frags(b.p)) { checked++; if (!pool.includes(fr)) { bad++; console.error(`✗ مقالة ${a.slug}: «${fr}» ليس في نصوص المصادر`); } }
+  }
+}
 console.log(bad ? `فشل: ${bad} نص لم يطابق` : `✓ ${checked} نصًّا مطابقًا للملفات حرفًا بحرف`);
 process.exit(bad ? 1 : 0);

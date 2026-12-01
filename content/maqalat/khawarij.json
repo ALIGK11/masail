@@ -7,16 +7,16 @@
   "summaryEn": "Some people confuse the Ibadis with the Kharijites. This article shows the difference with texts from Ibadi books and from others.",
   "blocks": [
     {
-      "p": "يُسأل كثيرًا: هل الإباضية خوارج؟ والجواب يتبيّن من ثلاثة أمور: موقفهم من الأزارقة الذين حكموا على المسلمين بالشرك، وحكمهم على المخالف من أهل القبلة، وتعاملهم معه في الواقع. وفي كل ذلك نصوص من كتبهم ومن كتب غيرهم.",
-      "pEn": "People often ask: are the Ibadis Kharijites? The answer becomes clear from three things: their stance on the Azariqa, who judged Muslims to be polytheists; how they judge other Muslims who differ with them; and how they actually treat them. On each point there are texts from their own books and from others."
+      "p": "يتبيّن الفرق من ثلاثة نصوص: موقف عبد الله بن إباض من الأزارقة، وحكم الإباضية على المخالف من أهل القبلة، وسيرتهم معه.",
+      "pEn": "The difference shows in three sets of texts: Abdullah ibn Ibad's stance on the Azariqa, the Ibadi ruling on other Muslims who differ, and how they treated them."
     },
     {
       "h": "١. مفارقة الأزارقة منذ البداية",
       "hEn": "1. Parting from the Azariqa from the start"
     },
     {
-      "p": "الأزارقة أتباع نافع بن الأزرق، وهم الذين جعلوا مخالفيهم مشركين، وعاملوهم معاملة أهل الحرب. وقد فارقهم عبد الله بن إباض حين عزموا على الخروج، وتبرّأ منهم في كتابه إلى عبد الملك بن مروان. وينقل أبو الحسن الأشعري نفسه أن ابن إباض خالف القائلين بشرك المخالفين:",
-      "pEn": "The Azariqa, followers of Nafi' ibn al-Azraq, declared those who differed with them to be polytheists and treated them as enemies at war. Abdullah ibn Ibad parted from them when they resolved to rise up, and declared himself clear of them in his letter to Abd al-Malik ibn Marwan. Abu al-Hasan al-Ash'ari himself reports that Ibn Ibad differed with those who called their opponents polytheists:"
+      "p": "روى البرادي أن عبد الله بن إباض لما عزم القوم على الخروج قال: «أعن هؤلاء أخرج معهم»، وكتب إلى عبد الملك بن مروان: «إنا براء إلى الله من ابن الأزرق وصنيعه واتباعه». ونقل الأشعري:",
+      "pEn": "Al-Barradi reports that when the group resolved to rise up, Ibn Ibad said: \"Am I to go out against these?\", and he wrote to Abd al-Malik: \"We are clear before Allah of Ibn al-Azraq, his deeds and his followers.\" Al-Ash'ari reports:"
     },
     {
       "cite": "s2",
@@ -31,8 +31,8 @@
       "hEn": "2. A Muslim who differs is not a polytheist"
     },
     {
-      "p": "يقول الإباضية إن المخالف المتأوّل من أهل القبلة «كافر نعمة لا مشرك»، أي أنه لا يخرج من الملة، وتبقى له أحكام المسلمين: تحلّ مناكحته وموارثته ويحرم دمه. ويشهد بذلك الأشعري في «مقالات الإسلاميين»:",
-      "pEn": "The Ibadis hold that a Muslim who differs with them by interpretation is \"ungrateful for a blessing, not a polytheist\": he does not leave the religion and keeps the rulings of a Muslim, so marrying him and inheriting from him are lawful and his blood is sacred. Al-Ash'ari attests to this in Maqalat al-Islamiyyin:"
+      "p": "قال أبو سعيد الكدمي في المخالف المتأوّل: «فهو بذلك كافر نعمة لا مشرك»، وشهد الأشعري أنهم يرون مخالفيهم «حلال مناكحتهم وموارثتهم»:",
+      "pEn": "Abu Sa'id al-Kudami on the Muslim who differs by interpretation: \"he is ungrateful for a blessing, not a polytheist\". Al-Ash'ari attests that they hold \"marrying them and inheriting from them lawful\":"
     },
     {
       "cite": "05",
@@ -47,8 +47,8 @@
       "hEn": "3. How they actually behaved"
     },
     {
-      "p": "ووصف القلهاتي سيرة أسلاف الإباضية مع قومهم بأنهم كانوا يناكحونهم ويوارثونهم ويصلّون ويحجّون معهم:",
-      "pEn": "Al-Qalhati describes the early Ibadis' conduct with their people: they married and inherited with them, and prayed and went on Hajj with them:"
+      "p": "قال القلهاتي:",
+      "pEn": "Al-Qalhati:"
     },
     {
       "cite": "s1",
@@ -59,8 +59,8 @@
       "hEn": "A testimony from outside the school"
     },
     {
-      "p": "ويقرر الدكتور علي الصلابي، وهو باحث من غير الإباضية، أن الإباضية لم يقبلوا قط أن يُنسبوا إلى الخوارج:",
-      "pEn": "Dr Ali al-Sallabi, a researcher from outside the school, states that the Ibadis have never accepted being attributed to the Kharijites:"
+      "p": "قال الدكتور علي الصلابي، وهو من غير الإباضية:",
+      "pEn": "Dr Ali al-Sallabi, from outside the school:"
     },
     {
       "cite": "s3",
