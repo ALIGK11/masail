@@ -1,0 +1,129 @@
+{
+  "slug": "mustalahat",
+  "order": 6,
+  "title": "مصطلحات إباضية يحتاجها القارئ",
+  "titleEn": "Ibadi terms every reader should know",
+  "summary": "معاني أهم المصطلحات التي ترد في كتب الإباضية وفي هذا الموقع، من «معجم مصطلحات الإباضية».",
+  "summaryEn": "The meanings of key terms found in Ibadi books and on this site, from the Dictionary of Ibadi Terms.",
+  "blocks": [
+    {
+      "p": "هذه أهم المصطلحات التي ترد في كتب الإباضية، بتعريفها من «معجم مصطلحات الإباضية».",
+      "pEn": "These are the key terms found in Ibadi books, defined from the Dictionary of Ibadi Terms."
+    },
+    {
+      "h": "الإباضية",
+      "hEn": "Ibadi"
+    },
+    {
+      "quote": {
+        "b": "معجم مصطلحات الإباضية",
+        "a": "مجموعة باحثين · مادة «إباضية»",
+        "p": "١/ ٢٢",
+        "x": "تسمية اصطلاحية تُطلق على أتباع الإمام أبي الشعثاء جابر بن زيد الأزدي (ت: 93 هـ/ 711 م)، في العقيدة والفقه والحضارة",
+        "e": "A technical name for the followers of Imam Abu al-Sha'tha' Jabir ibn Zayd al-Azdi (d. 93 AH / 711 CE) in creed, jurisprudence and civilisation."
+      }
+    },
+    {
+      "quote": {
+        "b": "معجم مصطلحات الإباضية",
+        "a": "مجموعة باحثين · مادة «إباضية»",
+        "p": "١/ ٢٢",
+        "x": "تستند الإباضية في منهجها المعرفي إلى المصادر المتفق عليها بين المسلمين: الكتاب والسنة والاجتهاد بأوسع معانيه واتسمت هذه المنهجية بالاعتدال بين التزام النص وإعمال الرأي والتعليل وباعتماد الدليل الشرعي في كل الأحوال.",
+        "e": "The Ibadis base their method on the sources agreed upon by Muslims: the Book, the Sunnah and ijtihad in its widest sense. This method is marked by moderation between holding to the text and using reason, always relying on legal evidence."
+      }
+    },
+    {
+      "h": "كفر النعمة",
+      "hEn": "Kufr al-ni'ma (ingratitude for a blessing)"
+    },
+    {
+      "quote": {
+        "b": "معجم مصطلحات الإباضية",
+        "a": "مجموعة باحثين · مادة «كفر النعمة»",
+        "p": "٢/ ٣٤٦",
+        "x": "هو الفسق، والعصيان، وفعل الكبائر، ويسمى كفرا دون كفر، وكفر نفاق، وكفر فسق وكفر أفعال وصاحبه فاسق ومنافق. ولا يخرج صاحبه من الملة التي دخلها بالإقرار",
+        "e": "It is sinfulness, disobedience and committing major sins; it is also called 'kufr below kufr'. Its doer is a sinner, and he does not leave the religion he entered by declaring faith."
+      }
+    },
+    {
+      "quote": {
+        "b": "معجم مصطلحات الإباضية",
+        "a": "مجموعة باحثين · مادة «كفر النعمة»",
+        "p": "٢/ ٣٤٦",
+        "x": "وللكافر كفر نعمة أحكام الموحدين؛ حيث يحرم دمه وماله وعرضه ويصلى خلفه ويزاوج، ويوارث ويصلى عليه ويدفن في مقابر المسلمين",
+        "e": "Such a person keeps the rulings of the monotheists: his blood, property and honour are sacred; one may pray behind him, marry and inherit with him; the funeral prayer is said over him and he is buried in the Muslims' graveyards."
+      }
+    },
+    {
+      "h": "الوقوف",
+      "hEn": "Al-wuquf (suspending judgement)"
+    },
+    {
+      "quote": {
+        "b": "معجم مصطلحات الإباضية",
+        "a": "مجموعة باحثين · مادة «الوقوف»",
+        "p": "٢/ ٥١٩",
+        "x": "الوقوف في أحكام الولاية والبراءة هو الإمساك عن ولاية شخص أو البراءة حتى يتبين أمره",
+        "e": "Al-wuquf ('suspending judgement') means holding back from declaring allegiance to or dissociation from a person until his case becomes clear."
+      }
+    },
+    {
+      "quote": {
+        "b": "معجم مصطلحات الإباضية",
+        "a": "مجموعة باحثين · مادة «الوقوف»",
+        "p": "٢/ ٥١٩",
+        "x": "وثمرة الوقوف كف العبد عن التجسُّس على أحوال العباد، والبحث عن ذنوبهم التي لم تعلم",
+        "e": "Its fruit is that a person refrains from spying on people's affairs and digging into their unknown sins."
+      }
+    },
+    {
+      "h": "حملة العلم",
+      "hEn": "The bearers of knowledge"
+    },
+    {
+      "quote": {
+        "b": "معجم مصطلحات الإباضية",
+        "a": "مجموعة باحثين · مادة «حملة العلم»",
+        "p": "١/ ٣٢٧",
+        "x": "التلاميذ الذين تخرجوا في مدرسة الإمام أبي عبيدة مسلم بن أبي كريمة في البصرة في النصف الأول من القرن 2 هـ/8 م أخذوا عنه أصول الدين والفقه الإسلامي ومبادئ السياسة الشرعية",
+        "e": "The students who graduated from the school of Imam Abu Ubayda in Basra in the first half of the 2nd century AH, learning from him the foundations of religion, Islamic jurisprudence and the principles of governance."
+      }
+    },
+    {
+      "h": "العزابة",
+      "hEn": "Al-'Azzaba"
+    },
+    {
+      "quote": {
+        "b": "معجم مصطلحات الإباضية",
+        "a": "مجموعة باحثين · مادة «نظام العزابة»",
+        "p": "٢/ ١٢٧",
+        "x": "نظام العزابة: هيئة تقوم مقام إمامة الظهور في مسلك الكتمان عند إباضية المغرب.",
+        "e": "The 'Azzaba system: a council that takes the place of an open imamate, in the state of concealment, among the Ibadis of the Maghreb."
+      }
+    },
+    {
+      "h": "التوجيه",
+      "hEn": "Al-tawjih"
+    },
+    {
+      "cite": "p1",
+      "src": 0
+    },
+    {
+      "h": "الولاية",
+      "hEn": "Al-walaya"
+    },
+    {
+      "cite": "r1",
+      "src": 0
+    }
+  ],
+  "see": [
+    "01",
+    "05",
+    "p1",
+    "r1",
+    "i4"
+  ]
+}

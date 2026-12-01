@@ -39,6 +39,7 @@ for (const f of (fs.existsSync(adir) ? fs.readdirSync(adir) : []).filter(f => f.
   for (const lang of ['', 'en/']) {
     const html = fs.readFileSync(path.join(ROOT, 'dist', lang, 'maqala', a.slug, 'index.html'), 'utf8');
     const text = unesc(html.replace(/<mark>/g, '[[').replace(/<\/mark>/g, ']]').replace(/<[^>]+>/g, ''));
+    for (const b of a.blocks.filter(b => b.quote)) { checked++; if (!text.includes(b.quote.x)) { bad++; console.error(`✗ مقالة ${lang}${a.slug} · نص مقتبس`); } }
     for (const b of a.blocks.filter(b => b.cite)) {
       const it = JSON.parse(fs.readFileSync(path.join(dir, b.cite + '.json'), 'utf8'));
       const s = typeof b.src === 'number' ? (it.src || [it.th, it.ou])[b.src] : it[b.src];
@@ -52,8 +53,10 @@ for (const f of (fs.existsSync(adir) ? fs.readdirSync(adir) : []).filter(f => f.
   const strip = t => String(t || '').replace(/\[\[|\]\]/g, '');
   const all = fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.startsWith('_')).map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
   const srcs = it => (it.src || [it.th, it.ou]).filter(Boolean);
-  const pool = all.flatMap(it => srcs(it).map(s => strip(s.x) + ' ' + strip(s.x2))).join(' ');
-  const titles = new Set(all.flatMap(it => srcs(it).map(s => s.b)).concat(['مسند الربيع', 'الطبقات', 'الضياء', 'الموسوعة الميسرة', 'شرح صحيح مسلم']));
+  const artsAll = (fs.existsSync(adir) ? fs.readdirSync(adir) : []).filter(f => f.endsWith('.json') && !f.startsWith('_')).map(f => JSON.parse(fs.readFileSync(path.join(adir, f), 'utf8')));
+  const aq = artsAll.flatMap(a => a.blocks.filter(b => b.quote).map(b => b.quote));
+  const pool = all.flatMap(it => srcs(it).map(s => strip(s.x) + ' ' + strip(s.x2))).concat(aq.map(q => q.x)).join(' ');
+  const titles = new Set(all.flatMap(it => srcs(it).map(s => s.b)).concat(aq.map(q => q.b)).concat(['مسند الربيع', 'الطبقات', 'الضياء', 'الموسوعة الميسرة', 'شرح صحيح مسلم']));
   const frags = t => [...String(t).matchAll(/«([^«»]+)»/g)].map(m => m[1].trim()).filter(f => !titles.has(f) && ![...titles].some(b => b.includes(f)));
   for (const it of all.filter(i => i.kq)) {
     const own = srcs(it).map(s => strip(s.x) + ' ' + strip(s.x2)).join(' ');

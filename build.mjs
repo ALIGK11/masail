@@ -49,6 +49,7 @@ for (const a of articles) {
     if (!it) errors.push(`مقالة ${a.slug}: الاستشهاد بمسألة غير موجودة ${b.cite}`);
     else if (!citeSrc(it, b.src)) errors.push(`مقالة ${a.slug}: المصدر «${b.src}» غير موجود في المسألة ${b.cite}`);
   }
+  for (const b of a.blocks || []) if (b.quote) for (const k of ['b', 'a', 'p', 'x']) if (!b.quote[k]) errors.push(`مقالة ${a.slug}: الحقل «${k}» ناقص في نص مقتبس`);
   for (const r of a.see || []) if (!items.some(x => x.n === r)) errors.push(`مقالة ${a.slug}: «see» يشير إلى مسألة غير موجودة ${r}`);
 }
 if (errors.length) { console.error('توقف البناء:\n- ' + errors.join('\n- ')); process.exit(1); }
@@ -57,6 +58,7 @@ function citeSrc(it, src) {
   return it[src] ? { ...it[src], kind: src === 'th' || it.l1 ? 'th' : 'ou' } : null;
 }
 
+const artsFor = n => articles.filter(a => (a.see || []).includes(n) || (a.blocks || []).some(b => b.cite === n));
 const bySec = Object.fromEntries(site.sections.map(s => [s.id, items.filter(i => i.sec === s.id)]));
 const secOf = Object.fromEntries(site.sections.map(s => [s.id, s]));
 const byN = Object.fromEntries(items.map(i => [i.n, i]));
@@ -87,7 +89,7 @@ const LANGS = {
       dmMsg: it => `بخصوص المسألة ${it.n} («${it.t}»): `, dmGeneral: 'عندي اقتراح لموقع مسائل وأجوبة: ',
       notFound: 'هذه الصفحة غير موجودة', backHome: 'العودة إلى الرئيسية', original: '', noteLbl: '',
       articles: 'مقالات', articlesSub: 'شرحٌ ميسّر لأهم الموضوعات، مبنيٌّ على النصوص الموثّقة', read: 'اقرأ المقالة',
-      fullQ: 'المسألة كاملة', related: 'مسائل ذات صلة', article: 'مقالة',
+      fullQ: 'المسألة كاملة', explain: 'شرحٌ أوسع في مقالة', related: 'مسائل ذات صلة', article: 'مقالة',
       artNote: 'الشرح بأسلوب ميسّر، والنصوص المقتبسة في البطاقات منقولة بحروفها من مصادرها.'
     }
   },
@@ -113,7 +115,7 @@ const LANGS = {
       dmMsg: it => `About question ${it.n}: `, dmGeneral: 'A suggestion for the Questions & Answers site: ',
       notFound: 'Page not found', backHome: 'Back to home', original: 'Original Arabic text', noteLbl: 'Note (Arabic)',
       articles: 'Articles', articlesSub: 'Plain explanations of the main topics, built on the documented texts', read: 'Read the article',
-      fullQ: 'Full question', related: 'Related questions', article: 'Article',
+      fullQ: 'Full question', explain: 'Read more in an article', related: 'Related questions', article: 'Article',
       artNote: 'The explanation is in plain language; the quoted texts in the cards are reproduced letter for letter from their sources.'
     }
   }
@@ -300,6 +302,7 @@ function masala(L, it, i) {
     ${L.code === 'ar' && it.ke ? `<p class="en" lang="en" dir="ltr">${esc(it.ke)}</p>` : ''}
   </section>
   ${L.nt(it) ? `<aside class="note"${bidi(L.nt(it), L)}>${L.code !== 'ar' && isAr(L.nt(it)) ? `<b class="ntl" lang="en" dir="ltr">${ui.noteLbl}</b>` : ''}${rich(L.nt(it))}</aside>` : ''}
+  ${artsFor(it.n).length ? `<nav class="see arts"><h2>${ui.explain}</h2><ul>${artsFor(it.n).map(a => `<li><a href="${link(pre, L.base + 'maqala/' + a.slug + '/')}"><span class="num" lang="en">✦</span><span${bidi(aT(L, a), L)}>${esc(aT(L, a))}</span></a></li>`).join('')}</ul></nav>` : ''}
   ${see.length ? `<nav class="see"><h2>${ui.see}</h2><ul>${see.map(x => `<li><a href="${link(pre, L.base + mUrl(x.n))}"><span class="num" lang="en">${esc(x.n)}</span><span${bidi(L.q(x), L)}>${esc(L.q(x))}</span></a></li>`).join('')}</ul></nav>` : ''}
   <div class="actions">
     <button type="button" class="btn gold" data-share-image>${ui.share}</button>
@@ -321,12 +324,12 @@ const aS = (L, a) => L.code === 'ar' ? a.summary : (a.summaryEn || a.summary);
 const artCard = (L, pre, a) => `<a class="artcard" href="${link(pre, L.base + 'maqala/' + a.slug + '/')}">
   <small>${L.ui.article}</small><b${bidi(aT(L, a), L)}>${esc(aT(L, a))}</b><span${bidi(aS(L, a), L)}>${esc(aS(L, a))}</span><em>${L.ui.read} ${L.dir === 'rtl' ? '←' : '→'}</em></a>`;
 function citeBlock(L, pre, b) {
-  const it = byN[b.cite], s = citeSrc(it, b.src);
+  const it = b.cite ? byN[b.cite] : null, s = it ? citeSrc(it, b.src) : { ...b.quote, kind: 'ou' };
   const arabic = `<blockquote lang="ar" dir="rtl">${rich(s.x)}</blockquote>`;
   return `<figure class="cite ${s.kind}">
   <figcaption><b${bidi(s.b, L)}>${esc(s.b)}</b><span${bidi(s.a, L)}>${esc(s.a)} · ${esc(s.p)}</span></figcaption>
   ${L.code === 'ar' ? arabic + (s.e ? `<p class="en" lang="en" dir="ltr">${esc(s.e)}</p>` : '') : (s.e ? `<p class="summary">${esc(s.e)}</p>` : '') + `<details><summary>${L.ui.original}</summary>${arabic}</details>`}
-  <a class="fullq" href="${link(pre, L.base + mUrl(it.n))}">${L.ui.fullQ}: <span${bidi(L.q(it), L)}>${esc(L.q(it))}</span></a>
+  ${it ? `<a class="fullq" href="${link(pre, L.base + mUrl(it.n))}">${L.ui.fullQ}: <span${bidi(L.q(it), L)}>${esc(L.q(it))}</span></a>` : ''}
 </figure>`;
 }
 function article(L, a) {
@@ -334,7 +337,7 @@ function article(L, a) {
   const body = a.blocks.map(b => {
     if (b.h) { const t = L.code === 'ar' ? b.h : (b.hEn || b.h); return `<h2${bidi(t, L)}>${esc(t)}</h2>`; }
     if (b.p) { const t = L.code === 'ar' ? b.p : (b.pEn || b.p); return `<p${bidi(t, L)}>${esc(t)}</p>`; }
-    if (b.cite) return citeBlock(L, pre, b);
+    if (b.cite || b.quote) return citeBlock(L, pre, b);
     return '';
   }).join('\n');
   const see = (a.see || []).map(n => byN[n]);
