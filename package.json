@@ -1,0 +1,11 @@
+{
+  "name": "masail-ibadi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "node verify.mjs",
+    "preview": "node build.mjs --preview"
+  },
+  "engines": { "node": ">=18" }
+}

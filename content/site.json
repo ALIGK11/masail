@@ -1,0 +1,38 @@
+{
+  "title": "مسائل وأجوبة",
+  "subtitle": "في المذهب الإباضي",
+  "fullTitle": "مسائل وأجوبة في المذهب الإباضي",
+  "brand": "AHL AL-ISTIQAMA",
+  "brandAr": "أهل الاستقامة",
+  "handle": "@ibadi_en",
+  "instagram": "https://www.instagram.com/ibadi_en/",
+  "tagline": "بالنصوص الموثّقة من مصادر المذاهب الإسلامية",
+  "sourcesNote": "النصوص منقولة بحروفها من المكتبة الشاملة والموسوعة الإباضية",
+  "siteUrl": "https://masail.pages.dev",
+  "sections": [
+    {
+      "id": "A",
+      "label": "القسم الأول",
+      "name": "مسائل العقيدة",
+      "slug": "aqida"
+    },
+    {
+      "id": "B",
+      "label": "القسم الثاني",
+      "name": "مسائل الحديث والرجال والتاريخ",
+      "slug": "hadith"
+    },
+    {
+      "id": "C",
+      "label": "القسم الثالث",
+      "name": "مسائل الفقه",
+      "slug": "fiqh"
+    },
+    {
+      "id": "D",
+      "label": "القسم الرابع",
+      "name": "التجسيم والتشبيه وتعارض أقوالهم",
+      "slug": "tajsim"
+    }
+  ]
+}
