@@ -1,0 +1,104 @@
+{
+  "slug": "madhhab",
+  "order": 1,
+  "title": "المذهب الإباضي في دقائق",
+  "titleEn": "The Ibadi school in a few minutes",
+  "summary": "تعريف مختصر بالمذهب: نشأته، وسبب تسميته، وإمامه، وانتشاره، ومصادر أحكامه، وتعامله مع سائر المسلمين.",
+  "summaryEn": "A short introduction: how the school began, why it is called Ibadi, its imam, how it spread, its sources of rulings, and how it treats other Muslims.",
+  "blocks": [
+    {
+      "h": "النشأة",
+      "hEn": "How it began"
+    },
+    {
+      "p": "المذهب الإباضي مذهب إسلامي نشأ في القرن الأول الهجري، في عصر التابعين، على يد الإمام جابر بن زيد الأزدي (ت ٩٣هـ)، وكان مركزه الأول البصرة. ويذكر الدارسون أنه أسبق المذاهب الإسلامية المعروفة نشأةً.",
+      "pEn": "The Ibadi school is an Islamic school that began in the first century AH, in the generation of the Tabi'in, with Imam Jabir ibn Zayd al-Azdi (d. 93 AH). Its first centre was Basra, and scholars note it was the first of the known Islamic schools to take shape."
+    },
+    {
+      "cite": "i1",
+      "src": 0
+    },
+    {
+      "h": "لماذا سُمّي «الإباضية»؟",
+      "hEn": "Why is it called \"Ibadi\"?"
+    },
+    {
+      "p": "لم يكن هذا الاسم معروفًا في البداية؛ فقد كان أصحاب المذهب يسمّون أنفسهم «أهل الدعوة» و«أهل الحق» و«أهل الاستقامة» و«جماعة المسلمين». ثم نُسبوا إلى عبد الله بن إباض التميمي لشهرة مواقفه ومراسلاته مع عبد الملك بن مروان، فارتضوا الاسم، كما يقول الإمام السالمي في نظمه:",
+      "pEn": "The name was not used at first: the school's people called themselves Ahl al-Da'wa, Ahl al-Haqq, Ahl al-Istiqama and Jama'at al-Muslimin. Later they were attributed to Abdullah ibn Ibad al-Tamimi, known for his stands and his letters to Abd al-Malik ibn Marwan, and they accepted the name, as Imam al-Salimi says in verse:"
+    },
+    {
+      "cite": "i2",
+      "src": 0
+    },
+    {
+      "cite": "i2",
+      "src": 1
+    },
+    {
+      "h": "إمام المذهب: جابر بن زيد",
+      "hEn": "The imam of the school: Jabir ibn Zayd"
+    },
+    {
+      "p": "جابر بن زيد تابعي من أهل عُمان، سكن البصرة وكان مفتيها، وهو من أخص أصحاب ابن عباس رضي الله عنه. ويعدّه الإباضية أصل مذهبهم الذي قام عليه، ويشهد بمكانته علماء من غير الإباضية أيضًا:",
+      "pEn": "Jabir ibn Zayd was a Tabi'i from Oman who lived in Basra and was its mufti, and one of the closest students of Ibn Abbas. The Ibadis regard him as the foundation of their school, and scholars outside the school also attest to his standing:"
+    },
+    {
+      "cite": "25",
+      "src": "th"
+    },
+    {
+      "cite": "i3",
+      "src": 0
+    },
+    {
+      "h": "كيف انتشر المذهب؟",
+      "hEn": "How did the school spread?"
+    },
+    {
+      "p": "حمل أبو عبيدة مسلم بن أبي كريمة (ت ١٤٥هـ) علم جابر من بعده، فدرّس الطلبة في البصرة وبعث الدعاة، ثم رجع تلاميذه إلى المغرب والحجاز واليمن وعُمان، ومن هناك انتشر المذهب.",
+      "pEn": "Abu Ubayda Muslim ibn Abi Karima (d. 145 AH) carried Jabir's knowledge after him: he taught students in Basra and sent out callers, and his students returned to the Maghreb, the Hijaz, Yemen and Oman, from where the school spread."
+    },
+    {
+      "cite": "i4",
+      "src": 0
+    },
+    {
+      "h": "من أين يأخذون أحكامهم؟",
+      "hEn": "Where do they take their rulings from?"
+    },
+    {
+      "p": "يأخذ الإباضية أحكامهم من كتاب الله، وسنة رسوله صلى الله عليه وسلم، وإجماع المسلمين، ثم من الرأي والاجتهاد فيما لا يخالف هذه الأصول. ولهم في الحديث «مسند الربيع بن حبيب»، وهو مطبوع متداول.",
+      "pEn": "The Ibadis take their rulings from the Book of Allah, the Sunnah of His Messenger, and the consensus of the Muslims, then from reasoned opinion and ijtihad that does not contradict these foundations. In hadith they have the Musnad of al-Rabi' ibn Habib, which is printed and widely available."
+    },
+    {
+      "cite": "i5",
+      "src": 0
+    },
+    {
+      "h": "مع سائر المسلمين",
+      "hEn": "With other Muslims"
+    },
+    {
+      "p": "لا يحكم الإباضية على المخالف المتأوّل من أهل القبلة بالشرك، بل يسمّونهم «أهل التوحيد وأهل القبلة»، ويحرّمون دماءهم، ويناكحونهم ويوارثونهم ويصلّون معهم.",
+      "pEn": "The Ibadis do not judge other Muslims who differ with them by interpretation to be polytheists; they call them \"the people of tawhid and the people of the qibla\", hold their blood sacred, and marry, inherit and pray with them."
+    },
+    {
+      "cite": "12",
+      "src": "ou"
+    },
+    {
+      "cite": "s1",
+      "src": 0
+    }
+  ],
+  "see": [
+    "i1",
+    "i2",
+    "i3",
+    "25",
+    "i4",
+    "i5",
+    "23",
+    "s1"
+  ]
+}

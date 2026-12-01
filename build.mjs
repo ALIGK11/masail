@@ -36,6 +36,27 @@ for (const it of items) { if (seen.has(it.n)) errors.push(`الرقم ${it.n} م
 for (const it of items) for (const r of it.see || []) if (!items.some(x => x.n === r)) errors.push(`${it.n}: «see» يشير إلى مسألة غير موجودة ${r}`);
 if (errors.length) { console.error('توقف البناء:\n- ' + errors.join('\n- ')); process.exit(1); }
 
+// ---------- المقالات ----------
+const adir = path.join(ROOT, 'content/maqalat');
+const articles = (fs.existsSync(adir) ? fs.readdirSync(adir) : [])
+  .filter(f => f.endsWith('.json') && !f.startsWith('_'))
+  .map(f => { try { return JSON.parse(fs.readFileSync(path.join(adir, f), 'utf8')); } catch (e) { errors.push(`مقالة ${f}: JSON غير صالح — ${e.message}`); return null; } })
+  .filter(Boolean).sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+for (const a of articles) {
+  if (!a.slug || !/^[a-z0-9-]+$/.test(a.slug)) errors.push(`مقالة: slug غير صالح «${a.slug}»`);
+  for (const b of a.blocks || []) if (b.cite) {
+    const it = items.find(x => x.n === b.cite);
+    if (!it) errors.push(`مقالة ${a.slug}: الاستشهاد بمسألة غير موجودة ${b.cite}`);
+    else if (!citeSrc(it, b.src)) errors.push(`مقالة ${a.slug}: المصدر «${b.src}» غير موجود في المسألة ${b.cite}`);
+  }
+  for (const r of a.see || []) if (!items.some(x => x.n === r)) errors.push(`مقالة ${a.slug}: «see» يشير إلى مسألة غير موجودة ${r}`);
+}
+if (errors.length) { console.error('توقف البناء:\n- ' + errors.join('\n- ')); process.exit(1); }
+function citeSrc(it, src) {
+  if (typeof src === 'number') return (it.src ? it.src.map(s => ({ ...s, kind: s.kind || 'ou', label: s.l || null })) : [it.th && { ...it.th, kind: 'th' }, it.ou && { ...it.ou, kind: 'ou' }])[src];
+  return it[src] ? { ...it[src], kind: src === 'th' || it.l1 ? 'th' : 'ou' } : null;
+}
+
 const bySec = Object.fromEntries(site.sections.map(s => [s.id, items.filter(i => i.sec === s.id)]));
 const secOf = Object.fromEntries(site.sections.map(s => [s.id, s]));
 const byN = Object.fromEntries(items.map(i => [i.n, i]));
@@ -64,7 +85,10 @@ const LANGS = {
       suggestText: 'إن كان عندك سؤال عن المذهب لم تجده هنا، أو نصٌّ يُضاف، أو ملاحظة على مسألة، فراسلنا على إنستغرام.',
       dm: 'راسلنا على إنستغرام', follow: 'تابعنا على إنستغرام',
       dmMsg: it => `بخصوص المسألة ${it.n} («${it.t}»): `, dmGeneral: 'عندي اقتراح لموقع مسائل وأجوبة: ',
-      notFound: 'هذه الصفحة غير موجودة', backHome: 'العودة إلى الرئيسية', original: '', noteLbl: ''
+      notFound: 'هذه الصفحة غير موجودة', backHome: 'العودة إلى الرئيسية', original: '', noteLbl: '',
+      articles: 'مقالات', articlesSub: 'شرحٌ ميسّر لأهم الموضوعات، مبنيٌّ على النصوص الموثّقة', read: 'اقرأ المقالة',
+      fullQ: 'المسألة كاملة', related: 'مسائل ذات صلة', article: 'مقالة',
+      artNote: 'الشرح بأسلوب ميسّر، والنصوص المقتبسة في البطاقات منقولة بحروفها من مصادرها.'
     }
   },
   en: {
@@ -87,7 +111,10 @@ const LANGS = {
       suggestText: "If you have a question about the Ibadi school that isn't here, a text to add, or a note on any answer, message us on Instagram.",
       dm: 'Message us on Instagram', follow: 'Follow us on Instagram',
       dmMsg: it => `About question ${it.n}: `, dmGeneral: 'A suggestion for the Questions & Answers site: ',
-      notFound: 'Page not found', backHome: 'Back to home', original: 'Original Arabic text', noteLbl: 'Note (Arabic)'
+      notFound: 'Page not found', backHome: 'Back to home', original: 'Original Arabic text', noteLbl: 'Note (Arabic)',
+      articles: 'Articles', articlesSub: 'Plain explanations of the main topics, built on the documented texts', read: 'Read the article',
+      fullQ: 'Full question', related: 'Related questions', article: 'Article',
+      artNote: 'The explanation is in plain language; the quoted texts in the cards are reproduced letter for letter from their sources.'
     }
   }
 };
@@ -110,7 +137,7 @@ const IG_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="tru
 
 function layout(L, { pre, rel, title, desc, og, body, active, type = 'website' }) {
   const ui = L.ui, O = LANGS[L.other];
-  const nav = site.sections.map(s =>
+  const nav = `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a>` + site.sections.map(s =>
     `<a href="${link(pre, L.base + sUrl(s))}"${active === s.id ? ' aria-current="page"' : ''}>${esc(L.secName(s))}</a>`).join('');
   const url = L.base + rel, otherUrl = O.base + rel;
   return `<!DOCTYPE html>
@@ -211,6 +238,8 @@ function home(L) {
 </section>
 ${intro.length ? `<div class="block start"><h2>${L.ui.start}</h2><p>${L.ui.startSub}</p></div>
 <div class="secgrid">${intro.map(secCard).join('')}</div>` : ''}
+${articles.length ? `<div class="block"><h2>${L.ui.articles}</h2><p>${L.ui.articlesSub}</p></div>
+<div class="artgrid">${articles.map(a => artCard(L, pre, a)).join('')}</div>` : ''}
 <div class="block"><h2>${L.ui.qa}</h2><p>${L.ui.qaSub}</p></div>
 <div class="secgrid" id="sections">${rest.map(secCard).join('')}</div>
 ${suggestBand(L, L.ui.dmGeneral)}`;
@@ -286,6 +315,48 @@ function masala(L, it, i) {
   write(`${L.base}${mUrl(it.n)}index.html`, layout(L, { pre, rel: mUrl(it.n), title: `${q} · ${L.title}`, desc: plain(k), og: ogFor(it.n), body, active: it.sec, type: 'article' }));
 }
 
+// ---------- المقالات ----------
+const aT = (L, a) => L.code === 'ar' ? a.title : (a.titleEn || a.title);
+const aS = (L, a) => L.code === 'ar' ? a.summary : (a.summaryEn || a.summary);
+const artCard = (L, pre, a) => `<a class="artcard" href="${link(pre, L.base + 'maqala/' + a.slug + '/')}">
+  <small>${L.ui.article}</small><b${bidi(aT(L, a), L)}>${esc(aT(L, a))}</b><span${bidi(aS(L, a), L)}>${esc(aS(L, a))}</span><em>${L.ui.read} ${L.dir === 'rtl' ? '←' : '→'}</em></a>`;
+function citeBlock(L, pre, b) {
+  const it = byN[b.cite], s = citeSrc(it, b.src);
+  const arabic = `<blockquote lang="ar" dir="rtl">${rich(s.x)}</blockquote>`;
+  return `<figure class="cite ${s.kind}">
+  <figcaption><b${bidi(s.b, L)}>${esc(s.b)}</b><span${bidi(s.a, L)}>${esc(s.a)} · ${esc(s.p)}</span></figcaption>
+  ${L.code === 'ar' ? arabic + (s.e ? `<p class="en" lang="en" dir="ltr">${esc(s.e)}</p>` : '') : (s.e ? `<p class="summary">${esc(s.e)}</p>` : '') + `<details><summary>${L.ui.original}</summary>${arabic}</details>`}
+  <a class="fullq" href="${link(pre, L.base + mUrl(it.n))}">${L.ui.fullQ}: <span${bidi(L.q(it), L)}>${esc(L.q(it))}</span></a>
+</figure>`;
+}
+function article(L, a) {
+  const pre = L.base ? '../../../' : '../../';
+  const body = a.blocks.map(b => {
+    if (b.h) { const t = L.code === 'ar' ? b.h : (b.hEn || b.h); return `<h2${bidi(t, L)}>${esc(t)}</h2>`; }
+    if (b.p) { const t = L.code === 'ar' ? b.p : (b.pEn || b.p); return `<p${bidi(t, L)}>${esc(t)}</p>`; }
+    if (b.cite) return citeBlock(L, pre, b);
+    return '';
+  }).join('\n');
+  const see = (a.see || []).map(n => byN[n]);
+  const html = `
+<article class="maqala">
+  <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · <a href="${link(pre, L.base + 'maqalat/')}">${L.ui.articles}</a></p>
+  <header class="arthead"><small>${L.ui.article}</small><h1${bidi(aT(L, a), L)}>${esc(aT(L, a))}</h1><p${bidi(aS(L, a), L)}>${esc(aS(L, a))}</p></header>
+  <div class="artbody">${body}</div>
+  <p class="artnote">${L.ui.artNote}</p>
+  ${see.length ? `<section class="card"><h2 class="relh">${L.ui.related}</h2><ol class="qlist">${see.map(it => qRow(L, pre, it)).join('')}</ol></section>` : ''}
+  <div class="actions"><button type="button" class="btn" data-copy-link="${esc(abs(L.base + 'maqala/' + a.slug + '/'))}">${L.ui.copy}</button>
+  <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(L.ui.dmGeneral + aT(L, a) + ': ')}">${IG_SVG} ${L.ui.suggest}</a></div>
+</article>`;
+  write(`${L.base}maqala/${a.slug}/index.html`, layout(L, { pre, rel: `maqala/${a.slug}/`, title: `${aT(L, a)} · ${L.title}`, desc: aS(L, a), og: 'og/default.png', body: html, active: 'maqalat', type: 'article' }));
+}
+function articlesIndex(L) {
+  const pre = L.base ? '../../' : '../';
+  const body = `<section class="pagehead"><p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a></p><h1>${L.ui.articles}</h1><p class="tag">${L.ui.articlesSub}</p></section>
+<div class="artgrid">${articles.map(a => artCard(L, pre, a)).join('')}</div>${suggestBand(L, L.ui.dmGeneral)}`;
+  write(`${L.base}maqalat/index.html`, layout(L, { pre, rel: 'maqalat/', title: `${L.ui.articles} · ${L.title}`, desc: L.ui.articlesSub, og: 'og/default.png', body, active: 'maqalat' }));
+}
+
 // ---------- فهرس البحث، الخريطة، 404 ----------
 function searchIndex(L) {
   const ui = L.code === 'ar'
@@ -299,10 +370,12 @@ function searchIndex(L) {
       .concat(sourcesOf(it).flatMap(s => [[ui.e, s.e], [ui.src, `${s.b} · ${s.a}`], [ui.x, plain(s.x)], [ui.x, plain(s.x2)]]))
       .filter(([, v]) => v)
   }));
+  for (const a of articles) index.push({ n: a.slug, b: L.ui.article, sec: L.ui.articles, q: aT(L, a), u: L.base + 'maqala/' + a.slug + '/',
+    f: [[L.ui.article, aT(L, a)], [L.ui.article, aS(L, a)], ...a.blocks.filter(b => b.p || b.h).map(b => [L.ui.article, L.code === 'ar' ? (b.p || b.h) : (b.pEn || b.hEn || b.p || b.h)])] });
   write(`${L.base}search.json`, JSON.stringify(index));
 }
 function extras() {
-  const urls = ['', ...site.sections.map(sUrl), ...items.map(i => mUrl(i.n))];
+  const urls = ['', 'maqalat/', ...articles.map(a => `maqala/${a.slug}/`), ...site.sections.map(sUrl), ...items.map(i => mUrl(i.n))];
   const alt = u => Object.values(LANGS).map(L => `<xhtml:link rel="alternate" hreflang="${L.code}" href="${esc(abs(L.base + u))}"/>`).join('');
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${
     Object.values(LANGS).flatMap(L => urls.map(u => `<url><loc>${esc(abs(L.base + u))}</loc>${alt(u)}</url>`)).join('\n')}\n</urlset>\n`);
@@ -319,7 +392,9 @@ for (const L of Object.values(LANGS)) {
   home(L);
   site.sections.forEach(s => section(L, s));
   items.forEach((it, i) => masala(L, it, i));
+  articles.forEach(a => article(L, a));
+  articlesIndex(L);
   searchIndex(L);
 }
 extras();
-console.log(`تم البناء: ${items.length} مسألة في ${site.sections.length} أقسام، بلغتين → dist/${PREVIEW ? ' (معاينة)' : ''}`);
+console.log(`تم البناء: ${articles.length} مقالات، ${items.length} مسألة في ${site.sections.length} أقسام، بلغتين → dist/${PREVIEW ? ' (معاينة)' : ''}`);

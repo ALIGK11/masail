@@ -157,6 +157,33 @@ a.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
 .see .num{margin-top:0}
 .ntl{display:block;font-size:13px;color:var(--muted)}
 
+/* articles */
+.artgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.artcard{display:flex;flex-direction:column;gap:4px;background:var(--green);color:var(--cream);border:2px solid var(--gold);border-radius:16px;padding:16px 18px;text-decoration:none;min-height:150px}
+.artcard:hover{filter:brightness(1.1)}
+.artcard small{color:var(--gold);font-size:14px}
+.artcard b{font-size:24px;line-height:1.35}
+.artcard span{color:#d9e2de;font-size:16px;line-height:1.6;flex:1}
+.artcard em{font-style:normal;color:var(--gold);font-size:16px}
+.maqala{max-width:760px;margin:0 auto}
+.arthead{text-align:center;margin:4px 0 18px}
+.arthead small{color:var(--gold-ink);font-size:16px}
+.arthead h1{margin:0;color:var(--green);font-size:clamp(32px,6vw,46px);line-height:1.25;text-wrap:balance}
+.arthead p{margin:6px auto 0;color:var(--muted);max-width:36em}
+.artbody{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:8px clamp(16px,4vw,32px) 18px;box-shadow:0 6px 22px #1b3b3612}
+.artbody h2{color:var(--green);font-size:26px;margin:22px 0 4px;line-height:1.35}
+.artbody>p{font-size:20px;line-height:1.9;margin:6px 0}
+.cite{margin:14px 0;border:1px solid var(--line);border-inline-start:4px solid var(--brown);border-radius:12px;padding:10px 16px;background:#fffaf2}
+.cite.ou{border-inline-start-color:var(--green);background:#f6faf8}
+.cite figcaption b{display:block;font-size:18px;line-height:1.4}
+.cite figcaption span{font-size:15px;color:var(--gold-ink)}
+.cite blockquote{font-size:20px;margin-top:4px;text-align:start}
+.cite .fullq{display:block;margin-top:6px;font-size:15px;color:var(--gold-ink)}
+.artnote{font-size:15px;color:var(--muted);text-align:center;margin:10px 0 16px}
+.relh{margin:0;padding:14px 20px 0;color:var(--green);font-size:22px}
+.l-en .artcard b,.l-en .arthead h1,.l-en .artbody h2,.l-en .relh{font-family:"Cormorant Garamond",Georgia,serif}
+.l-en .artbody>p{font-size:18px;line-height:1.7}
+
 /* English pages */
 .l-en{font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.65}
 .l-en h1,.l-en h2,.l-en .sec h3,.l-en .mt,.l-en .book h3,.l-en .qt b,.l-en .pager a span{font-family:"Cormorant Garamond",Georgia,serif}
