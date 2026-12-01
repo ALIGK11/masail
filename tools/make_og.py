@@ -34,17 +34,24 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
 def page(body):
     return f'<!DOCTYPE html><html lang="ar"><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="frame"></div>{body}</body></html>'
 
-brand = f'<div class="brand"><img src="file://{S}/logo.png"><div><b>{e(site["brand"])}</b><small>{e(site["title"])} · {e(site["subtitle"])}</small></div></div>'
+brand = f'<div class="brand"><img src="file://{ROOT}/tools/logo-src.png"><div><b>{e(site["brand"])}</b><small>{e(site["title"])} · {e(site["subtitle"])}</small></div></div>'
 
+AR = lambda x: str(x).translate(str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'))
+def badge_of(it):
+    sec = next(x for x in site['sections'] if x['id'] == it['sec'])
+    if not sec.get('badge'): return it['n']
+    same = [x['n'] for x in items if x['sec'] == it['sec']]
+    same.sort(key=lambda n: int(''.join(c for c in n if c.isdigit()) or 0))
+    return f"{sec['badge']} {AR(same.index(it['n']) + 1)}"
 def q_page(it):
     q = it['q']; size = 64 if len(q) < 45 else 56 if len(q) < 70 else 48 if len(q) < 95 else 42
-    return page(f'<div class="top">{brand}<div class="badge">{e(it["t"])}<span>{e(it["n"])}</span></div></div>'
+    return page(f'<div class="top">{brand}<div class="badge">{e(it["t"])}<span style="font-family:{'Amiri' if not it['n'].isdigit() else 'system-ui,Arial'}">{e(badge_of(it))}</span></div></div>'
                 f'<div class="q" style="font-size:{size}px">{e(q)}</div>'
                 f'<div class="foot"><span>{e(secs[it["sec"]])}</span><span dir="ltr" style="font-family:system-ui,Arial">{e(site["handle"])}</span></div>')
 
 def home_page():
     return page(f'<div class="q home" style="top:60px;bottom:60px;flex-direction:column;gap:6px">'
-                f'<img src="file://{S}/logo.png" style="width:150px;border-radius:8px;margin-bottom:10px">'
+                f'<img src="file://{ROOT}/tools/logo-src.png" style="width:150px;border-radius:8px;margin-bottom:10px">'
                 f'<h1>{e(site["title"])}</h1><p>{e(site["subtitle"])}</p>'
                 f'<p style="font-size:26px;font-weight:400;color:#C5A059;margin-top:18px" dir="ltr"><span style="font-family:Cinzel">{e(site["brand"])}</span> · <span style="font-family:system-ui,Arial">{e(site["handle"])}</span></p></div>')
 

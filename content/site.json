@@ -11,28 +11,52 @@
   "siteUrl": "https://ibadi-madhhab.pages.dev",
   "sections": [
     {
+      "id": "I",
+      "label": "مدخل",
+      "badge": "مدخل",
+      "name": "تعرّف على المذهب",
+      "slug": "madkhal",
+      "nameEn": "Getting to know the Ibadi school",
+      "labelEn": "Introduction",
+      "badgeEn": "Intro"
+    },
+    {
       "id": "A",
       "label": "القسم الأول",
       "name": "مسائل العقيدة",
-      "slug": "aqida"
+      "slug": "aqida",
+      "labelEn": "Part one",
+      "nameEn": "Questions of creed"
     },
     {
       "id": "B",
       "label": "القسم الثاني",
       "name": "مسائل الحديث والرجال والتاريخ",
-      "slug": "hadith"
+      "slug": "hadith",
+      "labelEn": "Part two",
+      "nameEn": "Hadith, narrators and history"
     },
     {
       "id": "C",
       "label": "القسم الثالث",
       "name": "مسائل الفقه",
-      "slug": "fiqh"
+      "slug": "fiqh",
+      "labelEn": "Part three",
+      "nameEn": "Questions of fiqh"
     },
     {
       "id": "D",
       "label": "القسم الرابع",
       "name": "التجسيم والتشبيه وتعارض أقوالهم",
-      "slug": "tajsim"
+      "slug": "tajsim",
+      "labelEn": "Part four",
+      "nameEn": "Anthropomorphism and conflicting statements"
     }
-  ]
+  ],
+  "titleEn": "Questions & Answers",
+  "subtitleEn": "on the Ibadi School",
+  "fullTitleEn": "Questions & Answers on the Ibadi School",
+  "taglineEn": "documented from the sources of the Islamic schools",
+  "sourcesNoteEn": "Texts are quoted letter for letter from al-Maktaba al-Shamela and the Ibadi Encyclopedia",
+  "instagramDm": "https://ig.me/m/ibadi_en"
 }

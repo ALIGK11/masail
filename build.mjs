@@ -12,9 +12,8 @@ const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'u
 const dir = path.join(ROOT, 'content/masail');
 
 // ---------- قراءة المسائل والتحقق منها ----------
-const REQUIRED = ['n', 'sec', 't', 'q', 'th', 'ou', 'k'];
 const SRC_REQ = ['b', 'a', 'p', 'x'];
-const secIds = new Set(site.sections.map(s => s.id));
+const secIds = site.sections.map(s => s.id);
 const errors = [];
 const items = fs.readdirSync(dir)
   .filter(f => f.endsWith('.json') && !f.startsWith('_'))
@@ -22,54 +21,112 @@ const items = fs.readdirSync(dir)
     let o;
     try { o = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); }
     catch (e) { errors.push(`${f}: ملف JSON غير صالح — ${e.message}`); return null; }
-    for (const k of REQUIRED) if (o[k] === undefined || o[k] === '') errors.push(`${f}: الحقل «${k}» ناقص`);
-    for (const s of ['th', 'ou']) if (o[s]) for (const k of SRC_REQ) if (!o[s][k]) errors.push(`${f}: الحقل «${s}.${k}» ناقص`);
-    if (o.sec && !secIds.has(o.sec)) errors.push(`${f}: القسم «${o.sec}» غير معروف (المتاح: ${[...secIds].join('، ')})`);
-    if (o.n && !/^[0-9A-Za-z-]+$/.test(o.n)) errors.push(`${f}: الرقم n يجب أن يكون أرقامًا لاتينية مثل "56"`);
+    for (const k of ['n', 'sec', 't', 'q', 'k']) if (!o[k]) errors.push(`${f}: الحقل «${k}» ناقص`);
+    const srcs = o.src || [o.th, o.ou].filter(Boolean);
+    if (!srcs.length) errors.push(`${f}: لا يوجد نص مصدر (th/ou أو src)`);
+    srcs.forEach((s, i) => { for (const k of SRC_REQ) if (!s?.[k]) errors.push(`${f}: الحقل «${k}» ناقص في المصدر ${i + 1}`); });
+    if (o.sec && !secIds.includes(o.sec)) errors.push(`${f}: القسم «${o.sec}» غير معروف (المتاح: ${secIds.join('، ')})`);
+    if (o.n && !/^[0-9A-Za-z-]+$/.test(o.n)) errors.push(`${f}: الرقم n يجب أن يكون أرقامًا أو حروفًا لاتينية مثل "56"`);
     return o;
   })
   .filter(Boolean)
-  .sort((a, b) => String(a.n).localeCompare(String(b.n), 'en', { numeric: true }));
+  .sort((a, b) => secIds.indexOf(a.sec) - secIds.indexOf(b.sec) || String(a.n).localeCompare(String(b.n), 'en', { numeric: true }));
 const seen = new Set();
 for (const it of items) { if (seen.has(it.n)) errors.push(`الرقم ${it.n} مكرر في أكثر من ملف`); seen.add(it.n); }
+for (const it of items) for (const r of it.see || []) if (!items.some(x => x.n === r)) errors.push(`${it.n}: «see» يشير إلى مسألة غير موجودة ${r}`);
 if (errors.length) { console.error('توقف البناء:\n- ' + errors.join('\n- ')); process.exit(1); }
 
 const bySec = Object.fromEntries(site.sections.map(s => [s.id, items.filter(i => i.sec === s.id)]));
 const secOf = Object.fromEntries(site.sections.map(s => [s.id, s]));
+const byN = Object.fromEntries(items.map(i => [i.n, i]));
+const sourcesOf = it => it.src
+  ? it.src.map(s => ({ ...s, kind: 'ou', label: s.l || null }))
+  : [{ ...it.th, kind: 'th', label: it.l1 || null }, { ...it.ou, kind: it.l1 || it.l2 ? 'th' : 'ou', label: it.l2 || null }];
+
+// ---------- اللغات ----------
+const AR = d => String(d).replace(/[0-9]/g, c => '٠١٢٣٤٥٦٧٨٩'[c]);
+const LANGS = {
+  ar: {
+    code: 'ar', dir: 'rtl', base: '', other: 'en', otherName: 'English', locale: 'ar_AR',
+    title: site.title, subtitle: site.subtitle, fullTitle: site.fullTitle, tagline: site.tagline, sourcesNote: site.sourcesNote,
+    secName: s => s.name, secLabel: s => s.label, badge: (it, i) => secOf[it.sec].badge ? `${secOf[it.sec].badge} ${AR(i)}` : it.n,
+    q: it => it.q, t: it => it.t, k: it => it.k, e: s => s.e, nt: it => it.nt,
+    count: n => `${AR(n)} مسألة`, num: AR,
+    ui: {
+      skip: 'تخطَّ إلى المحتوى', search: 'بحث', home: 'الرئيسية', sections: 'الأقسام',
+      searchLabel: 'ابحث في المسائل والنصوص', searchPh: 'مثال: الشفاعة، الاستواء، جابر بن زيد',
+      start: 'ابدأ من هنا', startSub: 'أول ما يُسأل عنه من يتعرّف على المذهب الإباضي',
+      qa: 'مسائل وأجوبة', qaSub: 'مسائل يُسأل عنها، بالنصوص من مصادر المذاهب الإسلامية',
+      question: 'المسألة', answer: 'الجواب', other: 'من مصادر المذاهب الأخرى', otherEn: 'OTHER SCHOOLS',
+      ibadi: 'من مصادر الإباضية', ibadiEn: 'IBADI SOURCES', prev: 'المسألة السابقة', next: 'المسألة التالية',
+      share: 'صورة للمشاركة', copy: 'نسخ رابط المسألة', suggest: 'اقترح إضافة أو تصحيحًا', see: 'انظر أيضًا',
+      suggestTitle: 'عندك سؤال أو إضافة؟',
+      suggestText: 'إن كان عندك سؤال عن المذهب لم تجده هنا، أو نصٌّ يُضاف، أو ملاحظة على مسألة، فراسلنا على إنستغرام.',
+      dm: 'راسلنا على إنستغرام', follow: 'تابعنا على إنستغرام',
+      dmMsg: it => `بخصوص المسألة ${it.n} («${it.t}»): `, dmGeneral: 'عندي اقتراح لموقع مسائل وأجوبة: ',
+      notFound: 'هذه الصفحة غير موجودة', backHome: 'العودة إلى الرئيسية', original: '', noteLbl: ''
+    }
+  },
+  en: {
+    code: 'en', dir: 'ltr', base: 'en/', other: 'ar', otherName: 'العربية', locale: 'en_US',
+    title: site.titleEn, subtitle: site.subtitleEn, fullTitle: site.fullTitleEn, tagline: site.taglineEn, sourcesNote: site.sourcesNoteEn,
+    secName: s => s.nameEn || s.name, secLabel: s => s.labelEn || s.label,
+    badge: (it, i) => secOf[it.sec].badgeEn ? `${secOf[it.sec].badgeEn} ${i}` : it.n,
+    q: it => it.tr?.en?.q || it.qe || it.q, t: it => it.tr?.en?.t || it.qe || it.t, k: it => it.tr?.en?.k || it.ke || it.k,
+    e: s => s.e, nt: it => it.tr?.en?.nt || it.nt,
+    count: n => `${n} ${n === 1 ? 'question' : 'questions'}`, num: String,
+    ui: {
+      skip: 'Skip to content', search: 'Search', home: 'Home', sections: 'Sections',
+      searchLabel: 'Search the questions and texts', searchPh: 'e.g. intercession, Jabir ibn Zayd, istiwa',
+      start: 'Start here', startSub: 'The first things people ask when they meet the Ibadi school',
+      qa: 'Questions & Answers', qaSub: 'Common questions, answered from the sources of the Islamic schools',
+      question: 'The question', answer: 'The answer', other: 'From the sources of other schools', otherEn: '',
+      ibadi: 'From Ibadi sources', ibadiEn: '', prev: 'Previous', next: 'Next',
+      share: 'Share image', copy: 'Copy link', suggest: 'Suggest an addition or correction', see: 'See also',
+      suggestTitle: 'Have a question or something to add?',
+      suggestText: "If you have a question about the Ibadi school that isn't here, a text to add, or a note on any answer, message us on Instagram.",
+      dm: 'Message us on Instagram', follow: 'Follow us on Instagram',
+      dmMsg: it => `About question ${it.n}: `, dmGeneral: 'A suggestion for the Questions & Answers site: ',
+      notFound: 'Page not found', backHome: 'Back to home', original: 'Original Arabic text', noteLbl: 'Note (Arabic)'
+    }
+  }
+};
 
 // ---------- أدوات ----------
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = s => String(s ?? '').replace(/\[\[|\]\]/g, '');
-// [[...]] تصبح تظليلًا، وبقية النص كما هو حرفًا بحرف
-const rich = s => esc(s).replace(/\[\[([\s\S]*?)\]\]/g, '<mark>$1</mark>');
-const AR = d => String(d).replace(/[0-9]/g, c => '٠١٢٣٤٥٦٧٨٩'[c]);
+const rich = s => esc(s).replace(/\[\[([\s\S]*?)\]\]/g, '<mark>$1</mark>'); // [[...]] تظليل، وبقية النص بحروفه
+const isAr = s => /[\u0600-\u06FF]/.test(s || '');
+const bidi = (s, L) => L.dir === 'ltr' && isAr(s) ? ` lang="ar" dir="rtl"` : '';
 const idx = PREVIEW ? 'index.html' : '';
 const link = (pre, p) => pre + p + (p.endsWith('/') || p === '' ? idx : '');
 const abs = p => site.siteUrl.replace(/\/$/, '') + '/' + p;
 const ogFor = n => fs.existsSync(path.join(ROOT, 'static/og', `${n}.png`)) ? `og/${n}.png` : 'og/default.png';
 const mUrl = n => `masala/${n}/`;
 const sUrl = s => `qism/${s.slug}/`;
+const posInSec = it => bySec[it.sec].indexOf(it) + 1;
+const write = (rel, html) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
+const IG_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>';
 
-function write(rel, html) {
-  const f = path.join(OUT, rel);
-  fs.mkdirSync(path.dirname(f), { recursive: true });
-  fs.writeFileSync(f, html);
-}
-
-function layout({ pre, title, desc, url, og, body, active }) {
+function layout(L, { pre, rel, title, desc, og, body, active, type = 'website' }) {
+  const ui = L.ui, O = LANGS[L.other];
   const nav = site.sections.map(s =>
-    `<a href="${link(pre, sUrl(s))}"${active === s.id ? ' aria-current="page"' : ''}>${esc(s.name)}</a>`).join('');
+    `<a href="${link(pre, L.base + sUrl(s))}"${active === s.id ? ' aria-current="page"' : ''}>${esc(L.secName(s))}</a>`).join('');
+  const url = L.base + rel, otherUrl = O.base + rel;
   return `<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="${L.code}" dir="${L.dir}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(abs(url))}">
-<meta property="og:type" content="article">
-<meta property="og:locale" content="ar_AR">
-<meta property="og:site_name" content="${esc(site.title)} · ${esc(site.brand)}">
+<link rel="alternate" hreflang="ar" href="${esc(abs(LANGS.ar.base + rel))}">
+<link rel="alternate" hreflang="en" href="${esc(abs(LANGS.en.base + rel))}">
+<link rel="alternate" hreflang="x-default" href="${esc(abs(LANGS.ar.base + rel))}">
+<meta property="og:type" content="${type}">
+<meta property="og:locale" content="${L.locale}">
+<meta property="og:site_name" content="${esc(L.title)} · ${esc(site.brand)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${esc(abs(url))}">
@@ -78,150 +135,190 @@ function layout({ pre, title, desc, url, og, body, active }) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@ahl_Alistiqama">
 <meta name="theme-color" content="#1B3B36">
-<link rel="icon" href="${pre}logo.png">
-<link rel="preload" href="${pre}fonts/amiri-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="${pre}logo-96.webp" type="image/webp">
+<link rel="apple-touch-icon" href="${pre}logo-192.png">
+${L.code === 'ar' ? `<link rel="preload" href="${pre}fonts/amiri-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>` : `<link rel="preload" href="${pre}fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>`}
 <link rel="stylesheet" href="${pre}style.css">
 </head>
-<body>
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<body class="l-${L.code}">
+<a class="skip" href="#main">${ui.skip}</a>
 <header class="top">
-  <a class="brand" href="${link(pre, '')}">
-    <img src="${pre}logo.png" alt="" width="48" height="43">
-    <span><b lang="en" dir="ltr">${esc(site.brand)}</b><small>${esc(site.title)} · ${esc(site.subtitle)}</small></span>
+  <a class="brand" href="${link(pre, L.base)}">
+    <img src="${pre}logo-96.webp" alt="" width="48" height="43">
+    <span><b lang="en" dir="ltr">${esc(site.brand)}</b><small>${esc(L.title)} · ${esc(L.subtitle)}</small></span>
   </a>
-  <a class="tosearch" href="${link(pre, '')}#search">بحث</a>
+  <nav class="tools" aria-label="${ui.sections}">
+    <a class="pillbtn" href="${link(pre, L.base)}#search">${ui.search}</a>
+    <a class="pillbtn" href="${link(pre, otherUrl)}" hreflang="${O.code}" lang="${O.code}">${O.otherName === 'English' ? 'العربية' : 'English'}</a>
+    <a class="pillbtn ig" href="${esc(site.instagram)}" target="_blank" rel="noopener" aria-label="Instagram ${esc(site.handle)}">${IG_SVG}</a>
+  </nav>
 </header>
-<nav class="secs scroll" aria-label="الأقسام">${nav}</nav>
+<nav class="secs scroll" aria-label="${ui.sections}">${nav}</nav>
 <main id="main">
 ${body}
 </main>
 <footer class="foot">
-  <p>${esc(site.sourcesNote)}</p>
-  <p><a href="${esc(site.instagram)}" lang="en" dir="ltr">${esc(site.handle)}</a> · <span lang="en" dir="ltr">${esc(site.brand)}</span></p>
+  <p>${esc(L.sourcesNote)}</p>
+  <p><a href="${esc(site.instagram)}" target="_blank" rel="noopener" lang="en" dir="ltr">${IG_SVG} ${esc(site.handle)}</a> · <span lang="en" dir="ltr">${esc(site.brand)}</span></p>
 </footer>
-<script>window.SITE_ROOT=${JSON.stringify(pre)};window.LINK_IDX=${JSON.stringify(idx)};</script>
+<script>window.SITE_ROOT=${JSON.stringify(pre)};window.LINK_IDX=${JSON.stringify(idx)};window.LANG=${JSON.stringify(L.code)};</script>
 <script src="${pre}app.js" defer></script>
 </body>
 </html>
 `;
 }
 
-const qRow = (pre, it) => `<li><a class="qrow" href="${link(pre, mUrl(it.n))}">
-  <span class="num" lang="en">${esc(it.n)}</span>
-  <span class="qt"><b>${esc(it.q)}</b><small>${esc(it.t)}</small></span>
+const qRow = (L, pre, it) => `<li><a class="qrow" href="${link(pre, L.base + mUrl(it.n))}">
+  <span class="num${secOf[it.sec].badge ? ' intro' : ''}" lang="en">${secOf[it.sec].badge ? L.num(posInSec(it)) : esc(it.n)}</span>
+  <span class="qt"><b${bidi(L.q(it), L)}>${esc(L.q(it))}</b>${L.code === 'ar' ? `<small>${esc(it.t)}</small>` : ''}</span>
 </a></li>`;
 
+const suggestBand = (L, msg) => `
+<section class="suggest card">
+  <h2>${L.ui.suggestTitle}</h2>
+  <p>${L.ui.suggestText}</p>
+  <div class="actions">
+    <a class="btn gold" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(msg)}">${IG_SVG} ${L.ui.dm}</a>
+    <a class="btn" href="${esc(site.instagram)}" target="_blank" rel="noopener">${L.ui.follow} <span lang="en" dir="ltr">${esc(site.handle)}</span></a>
+  </div>
+</section>`;
+
 // ---------- الصفحة الرئيسية ----------
-function home() {
-  const pre = '';
-  const secs = site.sections.map(s => `
+function home(L) {
+  const pre = L.base ? '../' : '';
+  const intro = site.sections.filter(s => s.badge), rest = site.sections.filter(s => !s.badge);
+  const secCard = s => `
 <section class="sec card">
   <header>
-    <a href="${link(pre, sUrl(s))}"><small>${esc(s.label)}</small><h2>${esc(s.name)}</h2></a>
-    <span class="count">${AR(bySec[s.id].length)} مسألة</span>
+    <a href="${link(pre, L.base + sUrl(s))}"><small>${esc(L.secLabel(s))}</small><h3>${esc(L.secName(s))}</h3></a>
+    <span class="count">${L.count(bySec[s.id].length)}</span>
   </header>
-  <ol class="qlist">${bySec[s.id].map(it => qRow(pre, it)).join('')}</ol>
-</section>`).join('');
+  <ol class="qlist">${bySec[s.id].map(it => qRow(L, pre, it)).join('')}</ol>
+</section>`;
+  const qaCount = rest.reduce((n, s) => n + bySec[s.id].length, 0);
   const body = `
 <section class="hero">
-  <img src="logo.png" alt="شعار أهل الاستقامة" width="132" height="119">
-  <h1>${esc(site.title)}</h1>
-  <p class="sub">${esc(site.subtitle)}</p>
-  <p class="tag">${AR(items.length)} مسألة ${esc(site.tagline)}</p>
+  <img src="${pre}logo.webp" alt="${L.code === 'ar' ? 'شعار أهل الاستقامة' : 'AHL AL-ISTIQAMA logo'}" width="132" height="119">
+  <h1>${esc(L.title)}</h1>
+  <p class="sub">${esc(L.subtitle)}</p>
+  <p class="tag">${L.count(qaCount)} ${esc(L.tagline)}</p>
   <form class="search" id="search" role="search" onsubmit="return false">
-    <label for="q">ابحث في المسائل والنصوص</label>
-    <input id="q" type="search" autocomplete="off" placeholder="مثال: الشفاعة، الاستواء، جابر بن زيد">
+    <label for="q">${L.ui.searchLabel}</label>
+    <input id="q" type="search" autocomplete="off" placeholder="${esc(L.ui.searchPh)}">
   </form>
   <div id="results" aria-live="polite"></div>
 </section>
-<div class="secgrid" id="sections">${secs}</div>`;
-  write('index.html', layout({ pre, title: site.fullTitle, desc: `${AR(items.length)} مسألة ${site.tagline}`, url: '', og: 'og/default.png', body }));
+${intro.length ? `<div class="block start"><h2>${L.ui.start}</h2><p>${L.ui.startSub}</p></div>
+<div class="secgrid">${intro.map(secCard).join('')}</div>` : ''}
+<div class="block"><h2>${L.ui.qa}</h2><p>${L.ui.qaSub}</p></div>
+<div class="secgrid" id="sections">${rest.map(secCard).join('')}</div>
+${suggestBand(L, L.ui.dmGeneral)}`;
+  write(`${L.base}index.html`, layout(L, { pre, rel: '', title: L.fullTitle, desc: `${L.count(qaCount)} ${L.tagline}`, og: 'og/default.png', body }));
 }
 
 // ---------- صفحة القسم ----------
-function section(s) {
-  const pre = '../../';
+function section(L, s) {
+  const pre = L.base ? '../../../' : '../../';
   const body = `
 <section class="pagehead">
-  <p class="crumb"><a href="${link(pre, '')}">الرئيسية</a> · ${esc(s.label)}</p>
-  <h1>${esc(s.name)}</h1>
-  <p class="tag">${AR(bySec[s.id].length)} مسألة</p>
+  <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · ${esc(L.secLabel(s))}</p>
+  <h1>${esc(L.secName(s))}</h1>
+  <p class="tag">${L.count(bySec[s.id].length)}</p>
 </section>
-<section class="card"><ol class="qlist">${bySec[s.id].map(it => qRow(pre, it)).join('')}</ol></section>`;
-  write(`${sUrl(s)}index.html`, layout({ pre, title: `${s.name} · ${site.title}`, desc: `${s.label}: ${s.name} — ${site.fullTitle}`, url: sUrl(s), og: 'og/default.png', body, active: s.id }));
+<section class="card"><ol class="qlist">${bySec[s.id].map(it => qRow(L, pre, it)).join('')}</ol></section>
+${suggestBand(L, L.ui.dmGeneral)}`;
+  write(`${L.base}${sUrl(s)}index.html`, layout(L, { pre, rel: sUrl(s), title: `${L.secName(s)} · ${L.title}`, desc: `${L.secLabel(s)}: ${L.secName(s)} — ${L.fullTitle}`, og: 'og/default.png', body, active: s.id }));
 }
 
 // ---------- صفحة المسألة ----------
-function srcCard(src, label, en, kind) {
-  return `<article class="src ${kind}">
-  <header>
-    <span class="pill${en ? '' : ' custom'}">${esc(label)}${en ? ` · <span lang="en">${esc(en)}</span>` : ''}</span>
-    <div class="book"><h3>${esc(src.b)}</h3><p>${esc(src.a)} · ${esc(src.p)}</p></div>
-  </header>
-  <blockquote>${rich(src.x)}</blockquote>
-  ${src.x2 ? `<p class="x2">${rich(src.x2)}</p>` : ''}
-  ${src.e ? `<p class="en" lang="en" dir="ltr">${esc(src.e)}</p>` : ''}
-</article>`;
+function srcCard(L, s) {
+  const ui = L.ui;
+  const lbl = s.label || (s.kind === 'th' ? ui.other : ui.ibadi);
+  const en = s.label ? '' : (s.kind === 'th' ? ui.otherEn : ui.ibadiEn);
+  const head = `<header>
+    <span class="pill${s.label ? ' custom' : ''}"${bidi(lbl, L)}>${esc(lbl)}${en ? ` · <span lang="en">${esc(en)}</span>` : ''}</span>
+    <div class="book"><h3${bidi(s.b, L)}>${esc(s.b)}</h3><p${bidi(s.a, L)}>${esc(s.a)} · ${esc(s.p)}</p></div>
+  </header>`;
+  const arabic = `<blockquote lang="ar" dir="rtl">${rich(s.x)}</blockquote>${s.x2 ? `<p class="x2" lang="ar" dir="rtl">${rich(s.x2)}</p>` : ''}`;
+  if (L.code === 'ar') return `<article class="src ${s.kind}">${head}${arabic}${s.e ? `<p class="en" lang="en" dir="ltr">${esc(s.e)}</p>` : ''}</article>`;
+  return `<article class="src ${s.kind}">${head}${s.e ? `<p class="summary">${esc(L.e(s))}</p>` : ''}
+  <details${s.e ? '' : ' open'}><summary>${ui.original}</summary>${arabic}</details></article>`;
 }
 
-function masala(it, i) {
-  const pre = '../../';
-  const s = secOf[it.sec];
+function masala(L, it, i) {
+  const pre = L.base ? '../../../' : '../../';
+  const ui = L.ui, s = secOf[it.sec];
   const prev = items[i - 1], next = items[i + 1];
-  const custom = it.l1 || it.l2;
-  const share = { n: it.n, t: it.t, q: it.q, qe: it.qe || '', k: it.k, url: abs(mUrl(it.n)), sec: s.name };
+  const q = L.q(it), k = L.k(it);
+  const share = L.code === 'ar'
+    ? { n: secOf[it.sec].badge ? L.badge(it, posInSec(it)) : it.n, t: it.t, q: it.q, qe: it.qe || '', k: it.k, url: abs(L.base + mUrl(it.n)), dir: 'rtl' }
+    : { n: secOf[it.sec].badgeEn ? L.badge(it, posInSec(it)) : it.n, t: '', q, qe: '', k, url: abs(L.base + mUrl(it.n)), dir: 'ltr' };
+  const see = (it.see || []).map(n => byN[n]).filter(Boolean);
   const body = `
 <article class="masala">
-  <p class="crumb"><a href="${link(pre, '')}">الرئيسية</a> · <a href="${link(pre, sUrl(s))}">${esc(s.name)}</a></p>
-  <div class="mhead"><span class="badge" lang="en">${esc(it.n)}</span><span class="mt">${esc(it.t)}</span></div>
+  <p class="crumb"><a href="${link(pre, L.base)}">${ui.home}</a> · <a href="${link(pre, L.base + sUrl(s))}">${esc(L.secName(s))}</a></p>
+  <div class="mhead"><span class="badge${s.badge ? ' intro' : ''}">${esc(L.badge(it, posInSec(it)))}</span>${L.code === 'ar' ? `<span class="mt">${esc(it.t)}</span>` : ''}</div>
   <section class="qbox">
-    <p class="lbl">المسألة · <span lang="en">THE QUESTION</span></p>
-    <h1>${esc(it.q)}</h1>
-    ${it.qe ? `<p class="en" lang="en" dir="ltr">${esc(it.qe)}</p>` : ''}
+    <p class="lbl">${ui.question}${L.code === 'ar' ? ' · <span lang="en">THE QUESTION</span>' : ''}</p>
+    <h1${bidi(q, L)}>${esc(q)}</h1>
+    ${L.code === 'ar' && it.qe ? `<p class="en" lang="en" dir="ltr">${esc(it.qe)}</p>` : ''}
   </section>
-  ${srcCard(it.th, custom ? (it.l1 || '') : 'من مصادر المذاهب الأخرى', custom ? '' : 'OTHER SCHOOLS', 'th')}
-  ${srcCard(it.ou, custom ? (it.l2 || '') : 'من مصادر الإباضية', custom ? '' : 'IBADI SOURCES', custom ? 'th' : 'ou')}
+  ${sourcesOf(it).map(src => srcCard(L, src)).join('\n  ')}
   <section class="answer">
-    <h2>الجواب</h2>
-    <p>${rich(it.k)}</p>
-    ${it.ke ? `<p class="en" lang="en" dir="ltr">${esc(it.ke)}</p>` : ''}
+    <h2>${ui.answer}</h2>
+    <p${bidi(k, L)}>${rich(k)}</p>
+    ${L.code === 'ar' && it.ke ? `<p class="en" lang="en" dir="ltr">${esc(it.ke)}</p>` : ''}
   </section>
-  ${it.nt ? `<aside class="note">${rich(it.nt)}</aside>` : ''}
+  ${L.nt(it) ? `<aside class="note"${bidi(L.nt(it), L)}>${L.code !== 'ar' && isAr(L.nt(it)) ? `<b class="ntl" lang="en" dir="ltr">${ui.noteLbl}</b>` : ''}${rich(L.nt(it))}</aside>` : ''}
+  ${see.length ? `<nav class="see"><h2>${ui.see}</h2><ul>${see.map(x => `<li><a href="${link(pre, L.base + mUrl(x.n))}"><span class="num" lang="en">${esc(x.n)}</span><span${bidi(L.q(x), L)}>${esc(L.q(x))}</span></a></li>`).join('')}</ul></nav>` : ''}
   <div class="actions">
-    <button type="button" class="btn gold" data-share-image>صورة للمشاركة</button>
-    <button type="button" class="btn" data-copy-link="${esc(abs(mUrl(it.n)))}">نسخ رابط المسألة</button>
+    <button type="button" class="btn gold" data-share-image>${ui.share}</button>
+    <button type="button" class="btn" data-copy-link="${esc(abs(L.base + mUrl(it.n)))}">${ui.copy}</button>
+    <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(ui.dmMsg(it))}">${IG_SVG} ${ui.suggest}</a>
   </div>
-  <nav class="pager" aria-label="التنقل بين المسائل">
-    ${prev ? `<a class="prev" href="${link(pre, mUrl(prev.n))}"><small>المسألة السابقة · ${esc(prev.n)}</small>${esc(prev.t)}</a>` : '<span></span>'}
-    ${next ? `<a class="next" href="${link(pre, mUrl(next.n))}"><small>المسألة التالية · ${esc(next.n)}</small>${esc(next.t)}</a>` : '<span></span>'}
+  <nav class="pager" aria-label="${ui.prev} / ${ui.next}">
+    ${prev ? `<a class="prev" href="${link(pre, L.base + mUrl(prev.n))}"><small>${ui.prev} · ${esc(L.badge(prev, posInSec(prev)))}</small><span${bidi(L.code === 'ar' ? prev.t : L.t(prev), L)}>${esc(L.code === 'ar' ? prev.t : L.t(prev))}</span></a>` : '<span></span>'}
+    ${next ? `<a class="next" href="${link(pre, L.base + mUrl(next.n))}"><small>${ui.next} · ${esc(L.badge(next, posInSec(next)))}</small><span${bidi(L.code === 'ar' ? next.t : L.t(next), L)}>${esc(L.code === 'ar' ? next.t : L.t(next))}</span></a>` : '<span></span>'}
   </nav>
 </article>
 <script type="application/json" id="share-data">${JSON.stringify(share).replace(/</g, '\\u003c')}</script>`;
-  write(`${mUrl(it.n)}index.html`, layout({ pre, title: `${it.q} · ${site.title}`, desc: plain(it.k), url: mUrl(it.n), og: ogFor(it.n), body, active: it.sec }));
+  write(`${L.base}${mUrl(it.n)}index.html`, layout(L, { pre, rel: mUrl(it.n), title: `${q} · ${L.title}`, desc: plain(k), og: ogFor(it.n), body, active: it.sec, type: 'article' }));
 }
 
 // ---------- فهرس البحث، الخريطة، 404 ----------
-function extras() {
+function searchIndex(L) {
+  const ui = L.code === 'ar'
+    ? { q: 'السؤال', t: 'العنوان', k: 'الجواب', qe: 'السؤال بالإنجليزية', ke: 'الجواب بالإنجليزية', nt: 'التنبيه', src: 'المصدر', x: 'النص', e: 'الترجمة' }
+    : { q: 'Question', t: 'Title', k: 'Answer', qe: 'Question', ke: 'Answer', nt: 'Note', src: 'Source', x: 'Text', e: 'Summary' };
   const index = items.map(it => ({
-    n: it.n, sec: secOf[it.sec].name, t: it.t, q: it.q, u: mUrl(it.n),
-    f: [['السؤال', it.q], ['العنوان', it.t], ['الجواب', plain(it.k)], ['السؤال بالإنجليزية', it.qe], ['الجواب بالإنجليزية', it.ke],
-        ['التنبيه', plain(it.nt)],
-        ...['th', 'ou'].flatMap(k => [['المصدر', `${it[k].b} · ${it[k].a}`], ['النص', plain(it[k].x)], ['النص', plain(it[k].x2)], ['الترجمة', it[k].e]])]
+    n: it.n, b: L.badge(it, posInSec(it)), sec: L.secName(secOf[it.sec]), q: L.q(it), u: L.base + mUrl(it.n),
+    f: (L.code === 'ar'
+      ? [[ui.q, it.q], [ui.t, it.t], [ui.k, plain(it.k)], [ui.qe, it.qe], [ui.ke, it.ke], [ui.nt, plain(it.nt)]]
+      : [[ui.q, L.q(it)], [ui.k, plain(L.k(it))], [ui.q, it.q], [ui.nt, plain(L.nt(it))]])
+      .concat(sourcesOf(it).flatMap(s => [[ui.e, s.e], [ui.src, `${s.b} · ${s.a}`], [ui.x, plain(s.x)], [ui.x, plain(s.x2)]]))
       .filter(([, v]) => v)
   }));
-  write('search.json', JSON.stringify(index));
+  write(`${L.base}search.json`, JSON.stringify(index));
+}
+function extras() {
   const urls = ['', ...site.sections.map(sUrl), ...items.map(i => mUrl(i.n))];
-  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${esc(abs(u))}</loc></url>`).join('\n')}\n</urlset>\n`);
+  const alt = u => Object.values(LANGS).map(L => `<xhtml:link rel="alternate" hreflang="${L.code}" href="${esc(abs(L.base + u))}"/>`).join('');
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${
+    Object.values(LANGS).flatMap(L => urls.map(u => `<url><loc>${esc(abs(L.base + u))}</loc>${alt(u)}</url>`)).join('\n')}\n</urlset>\n`);
   write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\n`);
-  write('404.html', layout({ pre: '/', title: `الصفحة غير موجودة · ${site.title}`, desc: site.fullTitle, url: '', og: 'og/default.png',
-    body: `<section class="pagehead"><h1>هذه الصفحة غير موجودة</h1><p class="tag"><a href="/">العودة إلى الرئيسية</a></p></section>` }));
+  const L = LANGS.ar;
+  write('404.html', layout(L, { pre: '/', rel: '', title: `${L.ui.notFound} · ${L.title}`, desc: L.fullTitle, og: 'og/default.png',
+    body: `<section class="pagehead"><h1>${L.ui.notFound}</h1><p class="tag"><a href="/">${L.ui.backHome}</a> · <a href="/en/">${LANGS.en.ui.backHome}</a></p></section>` }));
 }
 
 // ---------- التنفيذ ----------
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync(path.join(ROOT, 'static'), OUT, { recursive: true });
-home();
-site.sections.forEach(section);
-items.forEach(masala);
+for (const L of Object.values(LANGS)) {
+  home(L);
+  site.sections.forEach(s => section(L, s));
+  items.forEach((it, i) => masala(L, it, i));
+  searchIndex(L);
+}
 extras();
-console.log(`تم البناء: ${items.length} مسألة في ${site.sections.length} أقسام → dist/${PREVIEW ? ' (معاينة)' : ''}`);
+console.log(`تم البناء: ${items.length} مسألة في ${site.sections.length} أقسام، بلغتين → dist/${PREVIEW ? ' (معاينة)' : ''}`);
