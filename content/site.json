@@ -18,7 +18,28 @@
       "slug": "madkhal",
       "nameEn": "Getting to know the Ibadi school",
       "labelEn": "Introduction",
-      "badgeEn": "Intro"
+      "badgeEn": "Intro",
+      "head": "start"
+    },
+    {
+      "id": "S",
+      "label": "الإباضية وإخوانهم",
+      "badge": "سماحة",
+      "name": "الإباضية وإخوانهم من المسلمين",
+      "slug": "salam",
+      "nameEn": "The Ibadis and their fellow Muslims",
+      "labelEn": "Fellow Muslims",
+      "badgeEn": "Peace"
+    },
+    {
+      "id": "P",
+      "label": "فقه الصلاة",
+      "badge": "صلاة",
+      "name": "صفة الصلاة عند الإباضية",
+      "slug": "salat",
+      "nameEn": "How the Ibadis pray",
+      "labelEn": "Prayer",
+      "badgeEn": "Prayer"
     },
     {
       "id": "A",
@@ -26,7 +47,8 @@
       "name": "مسائل العقيدة",
       "slug": "aqida",
       "labelEn": "Part one",
-      "nameEn": "Questions of creed"
+      "nameEn": "Questions of creed",
+      "head": "qa"
     },
     {
       "id": "B",
@@ -51,6 +73,16 @@
       "slug": "tajsim",
       "labelEn": "Part four",
       "nameEn": "Anthropomorphism and conflicting statements"
+    },
+    {
+      "id": "R",
+      "label": "أسئلة وردود",
+      "badge": "سؤال",
+      "name": "أسئلة تتكرر عن الإباضية",
+      "slug": "asila",
+      "nameEn": "Frequently asked questions",
+      "labelEn": "FAQ",
+      "badgeEn": "FAQ"
     }
   ],
   "titleEn": "Questions & Answers",

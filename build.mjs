@@ -40,7 +40,7 @@ const bySec = Object.fromEntries(site.sections.map(s => [s.id, items.filter(i =>
 const secOf = Object.fromEntries(site.sections.map(s => [s.id, s]));
 const byN = Object.fromEntries(items.map(i => [i.n, i]));
 const sourcesOf = it => it.src
-  ? it.src.map(s => ({ ...s, kind: 'ou', label: s.l || null }))
+  ? it.src.map(s => ({ ...s, kind: s.kind || 'ou', label: s.l || null }))
   : [{ ...it.th, kind: 'th', label: it.l1 || null }, { ...it.ou, kind: it.l1 || it.l2 ? 'th' : 'ou', label: it.l2 || null }];
 
 // ---------- اللغات ----------
@@ -186,7 +186,8 @@ const suggestBand = (L, msg) => `
 // ---------- الصفحة الرئيسية ----------
 function home(L) {
   const pre = L.base ? '../' : '';
-  const intro = site.sections.filter(s => s.badge), rest = site.sections.filter(s => !s.badge);
+  const qaAt = site.sections.findIndex(s => s.head === 'qa');
+  const intro = site.sections.slice(0, qaAt), rest = site.sections.slice(qaAt);
   const secCard = s => `
 <section class="sec card">
   <header>
@@ -195,7 +196,7 @@ function home(L) {
   </header>
   <ol class="qlist">${bySec[s.id].map(it => qRow(L, pre, it)).join('')}</ol>
 </section>`;
-  const qaCount = rest.reduce((n, s) => n + bySec[s.id].length, 0);
+  const qaCount = items.length;
   const body = `
 <section class="hero">
   <img src="${pre}logo.webp" alt="${L.code === 'ar' ? 'شعار أهل الاستقامة' : 'AHL AL-ISTIQAMA logo'}" width="132" height="119">
