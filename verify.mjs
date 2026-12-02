@@ -75,9 +75,11 @@ for (const f of (fs.existsSync(adir) ? fs.readdirSync(adir) : []).filter(f => f.
     const b = JSON.parse(fs.readFileSync(path.join(kdir, bf), 'utf8'));
     for (const lf of fs.readdirSync(path.join(kdir, b.slug)).filter(f => f.endsWith('.json'))) {
       const l = JSON.parse(fs.readFileSync(path.join(kdir, b.slug, lf), 'utf8'));
-      for (const lang of ['', 'en/']) {
-        const text = unesc(fs.readFileSync(path.join(ROOT, 'dist', lang, 'kitab', b.slug, l.n, 'index.html'), 'utf8').replace(/<[^>]+>/g, ''));
-        for (const x of l.body) for (const v of [x.ar, x.en, lang ? x.hEn : x.h].filter(Boolean)) { checked++; if (!text.includes(v)) { bad++; console.error(`✗ درس ${lang}${b.slug}/${l.n}`); } }
+      for (const [lang, tk, hk] of [['', 'en', 'h'], ['en/', 'en', 'hEn'], ['ur/', 'ur', 'hUr'], ['fr/', 'fr', 'hFr'], ['sw/', 'sw', 'hSw']]) {
+        const f = path.join(ROOT, 'dist', lang, 'kitab', b.slug, l.n, 'index.html');
+        if (!fs.existsSync(f)) { if (lang.length < 4 && lang !== 'ur/' && lang !== 'fr/' && lang !== 'sw/') { bad++; console.error(`✗ صفحة ناقصة ${lang}${l.n}`); } continue; }
+        const text = unesc(fs.readFileSync(f, 'utf8').replace(/<[^>]+>/g, ''));
+        for (const x of l.body) for (const v of [x.ar, x[tk], x[hk]].filter(Boolean)) { checked++; if (!text.includes(v)) { bad++; console.error(`✗ درس ${lang}${b.slug}/${l.n}`); } }
       }
     }
   }

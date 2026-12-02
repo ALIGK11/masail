@@ -12,17 +12,38 @@
     {
       "id": "muqaddima",
       "h": "مقدمة الكتاب",
-      "hEn": "The Author's Preface"
+      "hEn": "The Author's Preface",
+      "hUr": "مقدمۂ کتاب",
+      "hFr": "Préface de l'auteur",
+      "hSw": "Utangulizi wa mwandishi"
     },
     {
       "id": "aqida",
       "h": "المقصد الأول: ما يجب على الإنسان من الاعتقاد",
-      "hEn": "Part One: What a Person Must Believe"
+      "hEn": "Part One: What a Person Must Believe",
+      "hUr": "پہلا حصہ: انسان پر لازم عقائد",
+      "hFr": "Première partie : ce que l'on doit croire",
+      "hSw": "Sehemu ya kwanza: Yale ambayo mtu lazima ayaamini"
     },
     {
       "id": "amal",
       "h": "المقصد الثاني: ما يجب على الإنسان من العمل — الصلاة",
-      "hEn": "Part Two: What a Person Must Do — Prayer"
+      "hEn": "Part Two: What a Person Must Do — Prayer",
+      "hUr": "دوسرا حصہ: انسان پر لازم اعمال — نماز",
+      "hFr": "Deuxième partie : ce que l'on doit accomplir — la prière",
+      "hSw": "Sehemu ya pili: Yale ambayo mtu lazima ayatende — Swala"
     }
-  ]
+  ],
+  "titleUr": "تلقین الصبیان: ہر انسان پر لازم بنیادی باتیں",
+  "titleFr": "Talqin al-Subyan : enseigner aux jeunes ce que toute personne doit savoir",
+  "titleSw": "Talqin al-Subyan: Kuwafundisha Vijana Yale Yanayomlazimu Kila Mtu",
+  "authorUr": "امام نور الدین عبد اللہ بن حمید السالمی (وفات ۱۳۳۲ھ / ۱۹۱۴ء)",
+  "authorFr": "L'imam Nur al-Din Abdallah ibn Humayd al-Salimi (m. 1332 H / 1914)",
+  "authorSw": "Imamu Nur al-Din Abdullah bin Humayd al-Salimi (aliyefariki 1332 H / 1914 M)",
+  "aboutUr": "امام نور الدین سالمی کا ایک مختصر رسالہ، جسے انہوں نے ربیع الاول ۱۳۱۸ھ (۱۹۰۰ء) کے آغاز میں مکمل کیا۔ یہ ایک صاحب کی درخواست پر لکھا گیا جنہوں نے چاہا کہ آسان الفاظ میں وہ باتیں بیان ہوں جو بالغ ہوتے ہی انسان پر لازم ہو جاتی ہیں۔ اس میں عقیدہ، عبادات اور آداب یکجا ہیں، اور یہ آج تک عمان میں تعلیم کی مشہور ترین کتابوں میں شمار ہوتی ہے جسے چھوٹے بڑے سب پڑھتے ہیں۔",
+  "aboutFr": "Un court traité de l'imam Nur al-Din al-Salimi, achevé au début de Rabi al-Awwal 1318 H (1900), écrit pour quelqu'un qui lui avait demandé d'exposer en termes simples ce qu'une personne doit savoir et accomplir dès qu'elle atteint l'âge de la responsabilité. Il réunit la croyance, les actes d'adoration et les bonnes mœurs, et demeure l'un des livres d'enseignement les plus connus d'Oman, lu par les jeunes comme par les aînés.",
+  "aboutSw": "Ni risala fupi ya Imamu Nur al-Din al-Salimi, aliyoikamilisha mwanzoni mwa Rabiul Awwal 1318 H (1900 M). Aliiandika kwa ajili ya mtu aliyemwomba aeleze kwa maneno rahisi yale ambayo mtu anapaswa kuyajua na kuyatenda pale anapobaleghe. Inakusanya itikadi, ibada na adabu, na hadi leo ni miongoni mwa vitabu vya kufundishia vinavyojulikana zaidi nchini Oman, kinachosomwa na wadogo na wakubwa.",
+  "noteUr": "عربی متن اباضی انسائیکلوپیڈیا سے حرف بہ حرف نقل کیا گیا ہے اور کتاب ہی کے عنوانات کے مطابق اسباق میں تقسیم کیا گیا ہے۔ ترجمہ مفہوم کی وضاحت کے لیے ہے، اصل عربی متن ہی ہے۔",
+  "noteFr": "Le texte arabe est reproduit lettre pour lettre de l'Encyclopédie ibadite et découpé en leçons selon les titres du livre lui-même. La traduction rend le sens ; l'arabe demeure l'original.",
+  "noteSw": "Maandishi ya Kiarabu yamenakiliwa herufi kwa herufi kutoka Ensaiklopidia ya Ibadhi na kugawanywa katika masomo kufuata vichwa vya kitabu chenyewe. Tafsiri inaeleza maana; asili ni maandishi ya Kiarabu."
 }
