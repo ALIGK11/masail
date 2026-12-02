@@ -13,7 +13,7 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.starts
   const html = fs.readFileSync(path.join(ROOT, 'dist/masala', it.n, 'index.html'), 'utf8');
   // نعيد الصفحة إلى نص: التظليل <mark> يرجع إلى [[ ]] كما في الملف
   const text = unesc(html.replace(/<mark>/g, '[[').replace(/<\/mark>/g, ']]').replace(/<[^>]+>/g, ''));
-  const fields = [['t', it.t], ['q', it.q], ['qe', it.qe], ['l1', it.l1], ['l2', it.l2], ['k', it.k], ['ke', it.ke], ['nt', it.nt]];
+  const fields = [['t', it.t], ['q', it.q], ['qe', it.qe], ['l1', it.l1], ['l2', it.l2], ['k', it.k], ['ke', it.ke], ['nt', it.nt], ['sh', it.sh]];
   for (const s of ['th', 'ou']) for (const k of ['b', 'a', 'p', 'x', 'x2', 'e']) fields.push([`${s}.${k}`, it[s]?.[k]]);
   (it.src || []).forEach((s, i) => { for (const k of ['b', 'a', 'p', 'x', 'x2', 'e', 'l']) fields.push([`src${i + 1}.${k}`, s[k]]); });
   for (const [name, val] of fields) {
@@ -24,8 +24,9 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.starts
   // الصفحة الإنجليزية: كل النصوص العربية المنقولة والملخصات الإنجليزية
   const htmlEn = fs.readFileSync(path.join(ROOT, 'dist/en/masala', it.n, 'index.html'), 'utf8');
   const textEn = unesc(htmlEn.replace(/<mark>/g, '[[').replace(/<\/mark>/g, ']]').replace(/<[^>]+>/g, ''));
+  if (it.she) { checked++; if (!textEn.includes(it.she)) { bad++; console.error(`✗ en ${it.n} · she`); } }
   for (const [name, val] of fields) {
-    if (!val || name === 't' || name === 'k' || name === 'q' && it.qe) continue;
+    if (!val || name === 'sh' || name === 't' || name === 'k' || name === 'q' && it.qe) continue;
     if (name === 'ke' || name === 'qe' || /\.(b|a|p|x|x2|e|l)$/.test(name)) {
       checked++;
       if (!textEn.includes(val)) { bad++; console.error(`✗ en ${it.n} · ${name}`); }

@@ -73,7 +73,7 @@ const LANGS = {
     code: 'ar', dir: 'rtl', base: '', other: 'en', otherName: 'English', locale: 'ar_AR',
     title: site.title, subtitle: site.subtitle, fullTitle: site.fullTitle, tagline: site.tagline, sourcesNote: site.sourcesNote,
     secName: s => s.name, secLabel: s => s.label, badge: (it, i) => secOf[it.sec].badge ? `${secOf[it.sec].badge} ${AR(i)}` : it.n,
-    q: it => it.q, t: it => it.t, k: it => it.k, e: s => s.e, nt: it => it.nt,
+    q: it => it.q, t: it => it.t, k: it => it.k, e: s => s.e, nt: it => it.nt, sh: it => it.sh,
     count: n => `${AR(n)} مسألة`, num: AR,
     ui: {
       skip: 'تخطَّ إلى المحتوى', search: 'بحث', home: 'الرئيسية', sections: 'الأقسام',
@@ -89,7 +89,7 @@ const LANGS = {
       dmMsg: it => `بخصوص المسألة ${it.n} («${it.t}»): `, dmGeneral: 'عندي اقتراح لموقع مسائل وأجوبة: ',
       notFound: 'هذه الصفحة غير موجودة', backHome: 'العودة إلى الرئيسية', original: '', noteLbl: '',
       articles: 'مقالات', articlesSub: 'شرحٌ ميسّر لأهم الموضوعات، مبنيٌّ على النصوص الموثّقة', read: 'اقرأ المقالة',
-      fullQ: 'المسألة كاملة', explain: 'شرحٌ أوسع في مقالة', related: 'مسائل ذات صلة', article: 'مقالة',
+      fullQ: 'المسألة كاملة', shLbl: 'شرح المسألة', explain: 'شرحٌ أوسع في مقالة', related: 'مسائل ذات صلة', article: 'مقالة',
       artNote: 'الشرح بأسلوب ميسّر، والنصوص المقتبسة في البطاقات منقولة بحروفها من مصادرها.'
     }
   },
@@ -99,7 +99,7 @@ const LANGS = {
     secName: s => s.nameEn || s.name, secLabel: s => s.labelEn || s.label,
     badge: (it, i) => secOf[it.sec].badgeEn ? `${secOf[it.sec].badgeEn} ${i}` : it.n,
     q: it => it.tr?.en?.q || it.qe || it.q, t: it => it.tr?.en?.t || it.qe || it.t, k: it => it.tr?.en?.k || it.ke || it.k,
-    e: s => s.e, nt: it => it.tr?.en?.nt || it.nt,
+    e: s => s.e, nt: it => it.tr?.en?.nt || it.nt, sh: it => it.she || it.sh,
     count: n => `${n} ${n === 1 ? 'question' : 'questions'}`, num: String,
     ui: {
       skip: 'Skip to content', search: 'Search', home: 'Home', sections: 'Sections',
@@ -115,7 +115,7 @@ const LANGS = {
       dmMsg: it => `About question ${it.n}: `, dmGeneral: 'A suggestion for the Questions & Answers site: ',
       notFound: 'Page not found', backHome: 'Back to home', original: 'Original Arabic text', noteLbl: 'Note (Arabic)',
       articles: 'Articles', articlesSub: 'Plain explanations of the main topics, built on the documented texts', read: 'Read the article',
-      fullQ: 'Full question', explain: 'Read more in an article', related: 'Related questions', article: 'Article',
+      fullQ: 'Full question', shLbl: 'Explanation', explain: 'Read more in an article', related: 'Related questions', article: 'Article',
       artNote: 'The explanation is in plain language; the quoted texts in the cards are reproduced letter for letter from their sources.'
     }
   }
@@ -221,17 +221,15 @@ function home(L) {
 <section class="sec card">
   <header>
     <a href="${link(pre, L.base + sUrl(s))}"><small>${esc(L.secLabel(s))}</small><h3>${esc(L.secName(s))}</h3></a>
-    <span class="count">${L.count(bySec[s.id].length)}</span>
   </header>
   <ol class="qlist">${bySec[s.id].map(it => qRow(L, pre, it)).join('')}</ol>
 </section>`;
-  const qaCount = items.length;
   const body = `
 <section class="hero">
   <img src="${pre}logo.webp" alt="${L.code === 'ar' ? 'شعار أهل الاستقامة' : 'AHL AL-ISTIQAMA logo'}" width="132" height="119">
   <h1>${esc(L.title)}</h1>
   <p class="sub">${esc(L.subtitle)}</p>
-  <p class="tag">${L.count(qaCount)} ${esc(L.tagline)}</p>
+  <p class="tag">${esc(L.tagline)}</p>
   <form class="search" id="search" role="search" onsubmit="return false">
     <label for="q">${L.ui.searchLabel}</label>
     <input id="q" type="search" autocomplete="off" placeholder="${esc(L.ui.searchPh)}">
@@ -245,7 +243,7 @@ ${articles.length ? `<div class="block"><h2>${L.ui.articles}</h2><p>${L.ui.artic
 <div class="block"><h2>${L.ui.qa}</h2><p>${L.ui.qaSub}</p></div>
 <div class="secgrid" id="sections">${rest.map(secCard).join('')}</div>
 ${suggestBand(L, L.ui.dmGeneral)}`;
-  write(`${L.base}index.html`, layout(L, { pre, rel: '', title: L.fullTitle, desc: `${L.count(qaCount)} ${L.tagline}`, og: 'og/default.png', body }));
+  write(`${L.base}index.html`, layout(L, { pre, rel: '', title: L.fullTitle, desc: L.tagline, og: 'og/default.png', body }));
 }
 
 // ---------- صفحة القسم ----------
@@ -255,7 +253,6 @@ function section(L, s) {
 <section class="pagehead">
   <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · ${esc(L.secLabel(s))}</p>
   <h1>${esc(L.secName(s))}</h1>
-  <p class="tag">${L.count(bySec[s.id].length)}</p>
 </section>
 <section class="card"><ol class="qlist">${bySec[s.id].map(it => qRow(L, pre, it)).join('')}</ol></section>
 ${suggestBand(L, L.ui.dmGeneral)}`;
@@ -301,6 +298,7 @@ function masala(L, it, i) {
     <p${bidi(k, L)}>${rich(k)}</p>
     ${L.code === 'ar' && it.ke ? `<p class="en" lang="en" dir="ltr">${esc(it.ke)}</p>` : ''}
   </section>
+  ${L.sh(it) ? `<section class="sharh"><h2>${ui.shLbl}</h2><p${bidi(L.sh(it), L)}>${esc(L.sh(it))}</p></section>` : ''}
   ${L.nt(it) ? `<aside class="note"${bidi(L.nt(it), L)}>${L.code !== 'ar' && isAr(L.nt(it)) ? `<b class="ntl" lang="en" dir="ltr">${ui.noteLbl}</b>` : ''}${rich(L.nt(it))}</aside>` : ''}
   ${artsFor(it.n).length ? `<nav class="see arts"><h2>${ui.explain}</h2><ul>${artsFor(it.n).map(a => `<li><a href="${link(pre, L.base + 'maqala/' + a.slug + '/')}"><span class="num" lang="en">✦</span><span${bidi(aT(L, a), L)}>${esc(aT(L, a))}</span></a></li>`).join('')}</ul></nav>` : ''}
   ${see.length ? `<nav class="see"><h2>${ui.see}</h2><ul>${see.map(x => `<li><a href="${link(pre, L.base + mUrl(x.n))}"><span class="num" lang="en">${esc(x.n)}</span><span${bidi(L.q(x), L)}>${esc(L.q(x))}</span></a></li>`).join('')}</ul></nav>` : ''}
@@ -363,13 +361,13 @@ function articlesIndex(L) {
 // ---------- فهرس البحث، الخريطة، 404 ----------
 function searchIndex(L) {
   const ui = L.code === 'ar'
-    ? { q: 'السؤال', t: 'العنوان', k: 'الجواب', qe: 'السؤال بالإنجليزية', ke: 'الجواب بالإنجليزية', nt: 'التنبيه', src: 'المصدر', x: 'النص', e: 'الترجمة' }
-    : { q: 'Question', t: 'Title', k: 'Answer', qe: 'Question', ke: 'Answer', nt: 'Note', src: 'Source', x: 'Text', e: 'Summary' };
+    ? { q: 'السؤال', t: 'العنوان', k: 'الجواب', qe: 'السؤال بالإنجليزية', ke: 'الجواب بالإنجليزية', nt: 'التنبيه', sh: 'الشرح', src: 'المصدر', x: 'النص', e: 'الترجمة' }
+    : { q: 'Question', t: 'Title', k: 'Answer', qe: 'Question', ke: 'Answer', nt: 'Note', sh: 'Explanation', src: 'Source', x: 'Text', e: 'Summary' };
   const index = items.map(it => ({
     n: it.n, b: L.badge(it, posInSec(it)), sec: L.secName(secOf[it.sec]), q: L.q(it), u: L.base + mUrl(it.n),
     f: (L.code === 'ar'
-      ? [[ui.q, it.q], [ui.t, it.t], [ui.k, plain(it.k)], [ui.qe, it.qe], [ui.ke, it.ke], [ui.nt, plain(it.nt)]]
-      : [[ui.q, L.q(it)], [ui.k, plain(L.k(it))], [ui.q, it.q], [ui.nt, plain(L.nt(it))]])
+      ? [[ui.q, it.q], [ui.t, it.t], [ui.k, plain(it.k)], [ui.qe, it.qe], [ui.ke, it.ke], [ui.nt, plain(it.nt)], [ui.sh, it.sh]]
+      : [[ui.q, L.q(it)], [ui.k, plain(L.k(it))], [ui.q, it.q], [ui.nt, plain(L.nt(it))], [ui.sh, L.sh(it)]])
       .concat(sourcesOf(it).flatMap(s => [[ui.e, s.e], [ui.src, `${s.b} · ${s.a}`], [ui.x, plain(s.x)], [ui.x, plain(s.x2)]]))
       .filter(([, v]) => v)
   }));

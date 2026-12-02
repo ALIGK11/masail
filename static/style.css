@@ -123,6 +123,10 @@ mark{background:var(--mark);color:inherit;padding:0 3px;border-radius:3px;-webki
 .answer h2{margin:0;font-size:19px;color:var(--green)}
 .answer p{margin:2px 0 0;font-size:23px;line-height:1.9}
 .answer .en{font:600 15px/1.5 var(--sans);color:#3d4a46;margin-top:8px}
+.sharh{background:#fff;border:1px solid #e2d8c6;border-radius:16px;padding:14px 20px 16px;margin-bottom:16px}
+.sharh h2{margin:0 0 4px;font-size:19px;color:var(--green)}
+.sharh p{margin:0;font-size:20px;line-height:2}
+.l-en .sharh p{font:400 16px/1.75 var(--sans)}
 .note{background:#fff8e6;border:1px solid #e6cf97;border-inline-start:4px solid var(--gold);border-radius:12px;padding:10px 16px;font-size:18px;margin-bottom:16px}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 20px}
 .btn{font:inherit;font-size:18px;min-height:46px;padding:6px 20px;border-radius:999px;border:1.5px solid var(--green);background:var(--paper);color:var(--green);cursor:pointer}
