@@ -1,0 +1,23 @@
+{
+  "slug": "talqin",
+  "title": "تلقين الصبيان فيما يلزم الإنسان",
+  "titleEn": "Talqin al-Subyan: Instructing the Young in What Every Person Must Know",
+  "author": "الإمام نور الدين عبد الله بن حميد السالمي (ت ١٣٣٢هـ)",
+  "authorEn": "Imam Nur al-Din Abdullah ibn Humayd al-Salimi (d. 1332 AH / 1914 CE)",
+  "about": "رسالة قصيرة كتبها الإمام نور الدين السالمي وفرغ منها في غرة ربيع الأول سنة ١٣١٨هـ، جوابًا لمن سأله أن يكتب له ما يجب على الإنسان أول ما يبلغ، بعبارة سهلة. جمع فيها العقيدة والعبادات والآداب، وهي من أشهر كتب التعليم في عُمان، يتعلّمها الصغير والكبير.",
+  "aboutEn": "A short treatise by Imam Nur al-Din al-Salimi, completed at the start of Rabi al-Awwal 1318 AH (1900 CE), written for someone who asked him to set down, in plain words, what a person must know and do from the moment he comes of age. It brings together belief, worship and manners, and it remains one of the best-known teaching books in Oman, read by young and old alike.",
+  "note": "النص العربي منقول بحروفه من الموسوعة الإباضية، مقسّمًا على دروس بحسب عناوين الكتاب. والترجمة الإنجليزية لبيان المعنى، والنص العربي هو الأصل.",
+  "noteEn": "The Arabic text is reproduced letter for letter from the Ibadi Encyclopedia and divided into lessons following the book's own headings. The English translation conveys the meaning; the Arabic remains the original.",
+  "parts": [
+    {
+      "id": "muqaddima",
+      "h": "مقدمة الكتاب",
+      "hEn": "The Author's Preface"
+    },
+    {
+      "id": "aqida",
+      "h": "المقصد الأول: ما يجب على الإنسان من الاعتقاد",
+      "hEn": "Part One: What a Person Must Believe"
+    }
+  ]
+}

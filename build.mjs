@@ -58,6 +58,15 @@ function citeSrc(it, src) {
   return it[src] ? { ...it[src], kind: src === 'th' || it.l1 ? 'th' : 'ou' } : null;
 }
 
+const kdir = path.join(ROOT, 'content/kutub');
+const books = (fs.existsSync(kdir) ? fs.readdirSync(kdir) : []).filter(f => f.endsWith('.json')).map(f => {
+  const b = JSON.parse(fs.readFileSync(path.join(kdir, f), 'utf8'));
+  const ld = path.join(kdir, b.slug);
+  b.lessons = fs.readdirSync(ld).filter(x => x.endsWith('.json')).sort().map(x => JSON.parse(fs.readFileSync(path.join(ld, x), 'utf8')));
+  for (const l of b.lessons) for (const r of l.see || []) if (!items.some(x => x.n === r)) errors.push(`${b.slug}/${l.n}: «see» يشير إلى مسألة غير موجودة ${r}`);
+  return b;
+});
+if (errors.length) { console.error('توقف البناء:\n- ' + errors.join('\n- ')); process.exit(1); }
 const artsFor = n => articles.filter(a => (a.see || []).includes(n) || (a.blocks || []).some(b => b.cite === n));
 const bySec = Object.fromEntries(site.sections.map(s => [s.id, items.filter(i => i.sec === s.id)]));
 const secOf = Object.fromEntries(site.sections.map(s => [s.id, s]));
@@ -89,7 +98,7 @@ const LANGS = {
       dmMsg: it => `بخصوص المسألة ${it.n} («${it.t}»): `, dmGeneral: 'عندي اقتراح لموقع مسائل وأجوبة: ',
       notFound: 'هذه الصفحة غير موجودة', backHome: 'العودة إلى الرئيسية', original: '', noteLbl: '',
       articles: 'مقالات', articlesSub: 'شرحٌ ميسّر لأهم الموضوعات، مبنيٌّ على النصوص الموثّقة', read: 'اقرأ المقالة',
-      fullQ: 'المسألة كاملة', shLbl: 'شرح المسألة', explain: 'شرحٌ أوسع في مقالة', related: 'مسائل ذات صلة', article: 'مقالة',
+      books: 'كتب', booksSub: 'كتب قصيرة من تراث المذهب، مقسّمة على دروس، مع ترجمتها', lesson: 'الدرس', lessons: 'دروس', author: 'تأليف', startBook: 'ابدأ الدرس الأول', prevL: 'الدرس السابق', nextL: 'الدرس التالي', translation: 'الترجمة الإنجليزية', origText: '', fullQ: 'المسألة كاملة', shLbl: 'شرح المسألة', explain: 'شرحٌ أوسع في مقالة', related: 'مسائل ذات صلة', article: 'مقالة',
       artNote: 'الشرح بأسلوب ميسّر، والنصوص المقتبسة في البطاقات منقولة بحروفها من مصادرها.'
     }
   },
@@ -115,7 +124,7 @@ const LANGS = {
       dmMsg: it => `About question ${it.n}: `, dmGeneral: 'A suggestion for the Questions & Answers site: ',
       notFound: 'Page not found', backHome: 'Back to home', original: 'Original Arabic text', noteLbl: 'Note (Arabic)',
       articles: 'Articles', articlesSub: 'Plain explanations of the main topics, built on the documented texts', read: 'Read the article',
-      fullQ: 'Full question', shLbl: 'Explanation', explain: 'Read more in an article', related: 'Related questions', article: 'Article',
+      books: 'Books', booksSub: 'Short classic works of the Ibadi tradition, divided into lessons, with translation', lesson: 'Lesson', lessons: 'lessons', author: 'By', startBook: 'Start the first lesson', prevL: 'Previous lesson', nextL: 'Next lesson', translation: '', origText: 'Arabic original', fullQ: 'Full question', shLbl: 'Explanation', explain: 'Read more in an article', related: 'Related questions', article: 'Article',
       artNote: 'The explanation is in plain language; the quoted texts in the cards are reproduced letter for letter from their sources.'
     }
   }
@@ -139,7 +148,7 @@ const IG_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="tru
 
 function layout(L, { pre, rel, title, desc, og, body, active, type = 'website' }) {
   const ui = L.ui, O = LANGS[L.other];
-  const nav = `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a>` + site.sections.map(s =>
+  const nav = `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a>` + (books.length ? `<a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a>` : '') + site.sections.map(s =>
     `<a href="${link(pre, L.base + sUrl(s))}"${active === s.id ? ' aria-current="page"' : ''}>${esc(L.secName(s))}</a>`).join('');
   const url = L.base + rel, otherUrl = O.base + rel;
   return `<!DOCTYPE html>
@@ -240,6 +249,8 @@ ${intro.length ? `<div class="block start"><h2>${L.ui.start}</h2><p>${L.ui.start
 <div class="secgrid">${intro.map(secCard).join('')}</div>` : ''}
 ${articles.length ? `<div class="block"><h2>${L.ui.articles}</h2><p>${L.ui.articlesSub}</p></div>
 <div class="artgrid">${articles.map(a => artCard(L, pre, a)).join('')}</div>` : ''}
+${books.length ? `<div class="block"><h2>${L.ui.books}</h2><p>${L.ui.booksSub}</p></div>
+<div class="artgrid">${books.map(b => bookCard(L, pre, b)).join('')}</div>` : ''}
 <div class="block"><h2>${L.ui.qa}</h2><p>${L.ui.qaSub}</p></div>
 <div class="secgrid" id="sections">${rest.map(secCard).join('')}</div>
 ${suggestBand(L, L.ui.dmGeneral)}`;
@@ -358,6 +369,60 @@ function articlesIndex(L) {
   write(`${L.base}maqalat/index.html`, layout(L, { pre, rel: 'maqalat/', title: `${L.ui.articles} · ${L.title}`, desc: L.ui.articlesSub, og: 'og/default.png', body, active: 'maqalat' }));
 }
 
+// ---------- الكتب والدروس ----------
+const bT = (L, b) => L.code === 'ar' ? b.title : b.titleEn;
+const lT = (L, l) => L.code === 'ar' ? l.t : l.tEn;
+const lS = (L, l) => L.code === 'ar' ? l.sum : l.sumEn;
+const lNum = (L, l) => `${L.ui.lesson} ${L.num(+l.n)}`;
+const bUrl = b => `kitab/${b.slug}/`;
+const lUrl = (b, l) => `kitab/${b.slug}/${l.n}/`;
+const bookCard = (L, pre, b) => `<a class="artcard" href="${link(pre, L.base + bUrl(b))}">
+  <small>${L.code === 'ar' ? 'كتاب' : 'Book'}</small><b${bidi(bT(L, b), L)}>${esc(bT(L, b))}</b><span>${esc(L.code === 'ar' ? b.author : b.authorEn)}</span><em>${L.ui.read.replace(/المقالة|article/, L.code === 'ar' ? 'الكتاب' : 'book')} ${L.dir === 'rtl' ? '←' : '→'}</em></a>`;
+const lRow = (L, pre, b, l) => `<li><a class="qrow" href="${link(pre, L.base + lUrl(b, l))}"><span class="num">${L.num(+l.n)}</span><span class="qt"><b>${esc(lT(L, l))}</b><small>${esc(lS(L, l))}</small></span></a></li>`;
+function booksIndex(L) {
+  const pre = L.base ? '../../' : '../';
+  const body = `<section class="pagehead"><p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a></p><h1>${L.ui.books}</h1><p class="tag">${L.ui.booksSub}</p></section>
+<div class="artgrid">${books.map(b => bookCard(L, pre, b)).join('')}</div>${suggestBand(L, L.ui.dmGeneral)}`;
+  write(`${L.base}kutub/index.html`, layout(L, { pre, rel: 'kutub/', title: `${L.ui.books} · ${L.title}`, desc: L.ui.booksSub, og: 'og/default.png', body, active: 'kutub' }));
+}
+function bookPage(L, b) {
+  const pre = L.base ? '../../../' : '../../';
+  const parts = b.parts.map(pt => {
+    const ls = b.lessons.filter(l => l.part === pt.id);
+    return ls.length ? `<section class="card"><h2 class="relh">${esc(L.code === 'ar' ? pt.h : pt.hEn)}</h2><ol class="qlist lessons">${ls.map(l => lRow(L, pre, b, l)).join('')}</ol></section>` : '';
+  }).join('\n');
+  const body = `<article class="maqala kitab">
+  <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · <a href="${link(pre, L.base + 'kutub/')}">${L.ui.books}</a></p>
+  <header class="arthead"><small>${L.ui.author}: ${esc(L.code === 'ar' ? b.author : b.authorEn)}</small><h1>${esc(bT(L, b))}</h1>${L.code !== 'ar' ? `<p class="ar" lang="ar" dir="rtl">${esc(b.title)}</p>` : `<p class="en" lang="en" dir="ltr">${esc(b.titleEn)}</p>`}</header>
+  <div class="artbody"><p>${esc(L.code === 'ar' ? b.about : b.aboutEn)}</p><p class="artnote">${esc(L.code === 'ar' ? b.note : b.noteEn)}</p>
+  <p><a class="btn" href="${link(pre, L.base + lUrl(b, b.lessons[0]))}">${L.ui.startBook} ${L.dir === 'rtl' ? '←' : '→'}</a></p></div>
+  ${parts}
+</article>${suggestBand(L, L.ui.dmGeneral + bT(L, b) + ': ')}`;
+  write(`${L.base}${bUrl(b)}index.html`, layout(L, { pre, rel: bUrl(b), title: `${bT(L, b)} · ${L.title}`, desc: L.code === 'ar' ? b.about : b.aboutEn, og: 'og/default.png', body, active: 'kutub', type: 'book' }));
+}
+function lessonPage(L, b, l, i) {
+  const pre = L.base ? '../../../../' : '../../../';
+  const prev = b.lessons[i - 1], next = b.lessons[i + 1];
+  const blocks = l.body.map(x => {
+    if (x.h) return `<h2${L.code === 'ar' ? '' : ''}>${esc(L.code === 'ar' ? x.h : x.hEn)}</h2>`;
+    const ar = `<p class="matn" lang="ar" dir="rtl">${esc(x.ar)}</p>`, en = `<p class="tarjama" lang="en" dir="ltr">${esc(x.en)}</p>`;
+    return `<div class="para">${L.code === 'ar' ? ar + en : en + ar}</div>`;
+  }).join('\n');
+  const see = (l.see || []).map(n => byN[n]);
+  const pt = b.parts.find(p => p.id === l.part);
+  const body = `<article class="maqala dars">
+  <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · <a href="${link(pre, L.base + 'kutub/')}">${L.ui.books}</a> · <a href="${link(pre, L.base + bUrl(b))}">${esc(bT(L, b))}</a></p>
+  <header class="arthead"><small>${lNum(L, l)} · ${esc(L.code === 'ar' ? pt.h : pt.hEn)}</small><h1>${esc(lT(L, l))}</h1>${L.code !== 'ar' ? `<p class="ar" lang="ar" dir="rtl">${esc(l.t)}</p>` : `<p class="en" lang="en" dir="ltr">${esc(l.tEn)}</p>`}</header>
+  <div class="artbody">${blocks}</div>
+  <p class="artnote">${esc(L.code === 'ar' ? b.note : b.noteEn)}</p>
+  ${see.length ? `<section class="card"><h2 class="relh">${L.ui.related}</h2><ol class="qlist">${see.map(it => qRow(L, pre, it)).join('')}</ol></section>` : ''}
+  <div class="actions"><button type="button" class="btn" data-copy-link="${esc(abs(L.base + lUrl(b, l)))}">${L.ui.copy}</button>
+  <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(L.ui.dmGeneral + bT(L, b) + ' · ' + lNum(L, l) + ': ')}">${IG_SVG} ${L.ui.suggest}</a></div>
+  <nav class="pager">${prev ? `<a href="${link(pre, L.base + lUrl(b, prev))}">${L.dir === 'rtl' ? '→' : '←'} ${L.ui.prevL}<small>${esc(lT(L, prev))}</small></a>` : '<span></span>'}${next ? `<a class="next" href="${link(pre, L.base + lUrl(b, next))}">${L.ui.nextL} ${L.dir === 'rtl' ? '←' : '→'}<small>${esc(lT(L, next))}</small></a>` : '<span></span>'}</nav>
+</article>`;
+  write(`${L.base}${lUrl(b, l)}index.html`, layout(L, { pre, rel: lUrl(b, l), title: `${lT(L, l)} · ${bT(L, b)}`, desc: `${lNum(L, l)}: ${lS(L, l)}`, og: 'og/default.png', body, active: 'kutub', type: 'article' }));
+}
+
 // ---------- فهرس البحث، الخريطة، 404 ----------
 function searchIndex(L) {
   const ui = L.code === 'ar'
@@ -373,10 +438,12 @@ function searchIndex(L) {
   }));
   for (const a of articles) index.push({ n: a.slug, b: L.ui.article, sec: L.ui.articles, q: aT(L, a), u: L.base + 'maqala/' + a.slug + '/',
     f: [[L.ui.article, aT(L, a)], [L.ui.article, aS(L, a)], ...a.blocks.filter(b => b.p || b.h).map(b => [L.ui.article, L.code === 'ar' ? (b.p || b.h) : (b.pEn || b.hEn || b.p || b.h)])] });
+  for (const b of books) for (const l of b.lessons) index.push({ n: l.n, b: lNum(L, l), sec: bT(L, b), q: lT(L, l), u: L.base + lUrl(b, l),
+    f: [[L.ui.lesson, lT(L, l)], [L.ui.lesson, lS(L, l)], ...l.body.filter(x => x.ar).flatMap(x => [[L.ui.lesson, x.ar], [L.ui.lesson, x.en]])] });
   write(`${L.base}search.json`, JSON.stringify(index));
 }
 function extras() {
-  const urls = ['', 'maqalat/', ...articles.map(a => `maqala/${a.slug}/`), ...site.sections.map(sUrl), ...items.map(i => mUrl(i.n))];
+  const urls = ['', 'maqalat/', ...articles.map(a => `maqala/${a.slug}/`), ...(books.length ? ['kutub/'] : []), ...books.flatMap(b => [bUrl(b), ...b.lessons.map(l => lUrl(b, l))]), ...site.sections.map(sUrl), ...items.map(i => mUrl(i.n))];
   const alt = u => Object.values(LANGS).map(L => `<xhtml:link rel="alternate" hreflang="${L.code}" href="${esc(abs(L.base + u))}"/>`).join('');
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${
     Object.values(LANGS).flatMap(L => urls.map(u => `<url><loc>${esc(abs(L.base + u))}</loc>${alt(u)}</url>`)).join('\n')}\n</urlset>\n`);
@@ -395,6 +462,7 @@ for (const L of Object.values(LANGS)) {
   items.forEach((it, i) => masala(L, it, i));
   articles.forEach(a => article(L, a));
   articlesIndex(L);
+  if (books.length) { booksIndex(L); books.forEach(b => { bookPage(L, b); b.lessons.forEach((l, i) => lessonPage(L, b, l, i)); }); }
   searchIndex(L);
 }
 extras();

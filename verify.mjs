@@ -68,5 +68,19 @@ for (const f of (fs.existsSync(adir) ? fs.readdirSync(adir) : []).filter(f => f.
     for (const b of a.blocks.filter(b => b.p)) for (const fr of frags(b.p)) { checked++; if (!pool.includes(fr)) { bad++; console.error(`✗ مقالة ${a.slug}: «${fr}» ليس في نصوص المصادر`); } }
   }
 }
+// الكتب: كل فقرة عربية وترجمتها تظهر في صفحتي الدرس
+{
+  const kdir = path.join(ROOT, 'content/kutub');
+  for (const bf of (fs.existsSync(kdir) ? fs.readdirSync(kdir) : []).filter(f => f.endsWith('.json'))) {
+    const b = JSON.parse(fs.readFileSync(path.join(kdir, bf), 'utf8'));
+    for (const lf of fs.readdirSync(path.join(kdir, b.slug)).filter(f => f.endsWith('.json'))) {
+      const l = JSON.parse(fs.readFileSync(path.join(kdir, b.slug, lf), 'utf8'));
+      for (const lang of ['', 'en/']) {
+        const text = unesc(fs.readFileSync(path.join(ROOT, 'dist', lang, 'kitab', b.slug, l.n, 'index.html'), 'utf8').replace(/<[^>]+>/g, ''));
+        for (const x of l.body) for (const v of [x.ar, x.en, lang ? x.hEn : x.h].filter(Boolean)) { checked++; if (!text.includes(v)) { bad++; console.error(`✗ درس ${lang}${b.slug}/${l.n}`); } }
+      }
+    }
+  }
+}
 console.log(bad ? `فشل: ${bad} نص لم يطابق` : `✓ ${checked} نصًّا مطابقًا للملفات حرفًا بحرف`);
 process.exit(bad ? 1 : 0);

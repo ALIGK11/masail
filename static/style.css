@@ -237,3 +237,16 @@ dialog.sharebox::backdrop{background:#0b1a17bb}
 }
 @media (prefers-reduced-motion:no-preference){.qrow,.btn,.pager a{transition:background .15s,border-color .15s}}
 @media print{body{background:#fff}.top,.secs,.actions,.pager,.foot,.crumb{display:none}.src,.answer,.qbox{break-inside:avoid;box-shadow:none}}
+
+/* الكتب والدروس */
+.dars .artbody h2{font-size:22px;margin:18px 0 2px}
+.para{padding:10px 0;border-bottom:1px solid var(--line)}
+.para:last-child{border-bottom:0}
+.matn{font-size:23px;line-height:2.05;margin:0}
+.tarjama{font:400 16px/1.7 var(--sans);color:#3d4a46;margin:8px 0 0}
+.l-en .tarjama{font:400 19px/1.75 "Cormorant Garamond",Georgia,serif;color:var(--ink);margin:0}
+.l-en .matn{font-size:20px;line-height:1.95;color:#3d4a46;margin-top:8px}
+.arthead .en{font:600 15px/1.5 var(--sans);color:var(--gold);margin:4px 0 0}
+.arthead .ar{font-size:22px;color:var(--gold);margin:4px 0 0}
+.kitab .artbody .btn{display:inline-block;margin-top:6px}
+.lessons .num{font-size:14px}
