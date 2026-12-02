@@ -1,0 +1,30 @@
+{
+  "part": "amal",
+  "t": "الركعة الثانية والتشهد الأول",
+  "tEn": "The Second Unit and the First Tashahhud",
+  "sum": "القيام إلى الركعة الثانية، ونص التحيات.",
+  "sumEn": "Rising for the second unit, and the words of the tashahhud.",
+  "pages": "١٥",
+  "see": [
+    "42"
+  ],
+  "body": [
+    {
+      "h": "الركعةُ الثانية",
+      "hEn": "The second unit"
+    },
+    {
+      "ar": "ثُمَّ يَقُومُ إلى الرَّكْعَةِ الثَّانِيَةِ بِتَكْبِيرَةٍ يَقْطَعُهَا قَبْلَ أَنْ يَسْتَوِيَ قَائِماً ، ويُقَدِّمُ جَبْهَتَهُ ، ثُمَّ يَدَيْهِ ، ثُمَّ رُكْبَتَيْهِ ، ثُمَّ يُبَسْمِلُ ، وَيَقْرأُ الْفَاتِحَةَ ، ثُمَّ يَسْكُتُ سَكْتَةً خَفِيفَةً ، ثُمَّ يَركَعُ وَيَسْجُدُ عَلَى حَسَبِ مَامَرَّ فِي الرَّكْعَةِ اْلأُولى ، ثُمَّ يَرْفَعُ رَأْسَهُ مِنَ السَّجْدَةِ الثَّانِيَةِ إِلى الْجُلُوسِ ، فَيَقْعُدُ لِلتَّحِيَّاتِ وَهِيَ التَّشَهُدُ اْلأَوّلُ فَيَقُولُ :",
+      "en": "Then he rises for the second unit with a takbir, which he finishes before he is fully upright, lifting first his forehead, then his hands, then his knees. He says the basmala, recites al-Fatiha and pauses briefly; then he bows and prostrates as in the first unit. Then he raises his head from the second prostration to sit, and sits for the greetings, al-tahiyyat, which is the first tashahhud, saying:"
+    },
+    {
+      "h": "التشهدُ الأول",
+      "hEn": "The first tashahhud"
+    },
+    {
+      "ar": "(( التَّحِيَّاتُ الْمبَارَكَاتُ لِلّهِ ، والصَّلَوَاتُ والطَّيِّبَاتُ ، السَّلاَمُ عَلَى النَّبِيِّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، والسَّلاَمُ عَلَيْنَا وَعَلىَ عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لاَ إِلهَ إلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ ، وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ )) .",
+      "en": "\"All blessed greetings belong to Allah, and all prayers and all good things. Peace be upon the Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, alone, without partner, and I bear witness that Muhammad is His servant and His Messenger.\""
+    }
+  ],
+  "n": "20"
+}

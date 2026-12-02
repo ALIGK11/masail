@@ -1,0 +1,52 @@
+{
+  "part": "amal",
+  "t": "أوقات الصلاة",
+  "tEn": "The Times of Prayer",
+  "sum": "أول وقت كل صلاة وآخره، والأوقات التي تُنهى فيها الصلاة.",
+  "sumEn": "When each prayer's time begins and ends, and the times when prayer is not allowed.",
+  "pages": "١١–١٢",
+  "see": [],
+  "body": [
+    {
+      "h": "بيان أوقات الصلاة",
+      "hEn": "The times of prayer"
+    },
+    {
+      "ar": "وَ أوَّلُ وَقْتِ الظُّهْرِ : إِذَا زَالَتِ الشَّمْسُ ، وَآخِرُهَا إذا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلُهُ بعدَ الْقَدْرِ الَّذِي زَالَتْ عليهِ الشَّمْسُ .",
+      "en": "The time of Zuhr begins when the sun passes its zenith, and ends when the shadow of anything equals its own length, beyond the shadow it had when the sun passed the zenith."
+    },
+    {
+      "ar": "وَ أوَّلُ وَقْتِ الْعَصْرِ : إِذَا زَادَ الْفَيْءُ قَلِيلاً عَنْ وَقْتِ آخِرِ الظُّهْرِ ، وَآخِرُ وَقْتِهَا إِذَا غَابَ مِنَ الشَّمْسِ قَرْنٌ وقِيلَ إِذَا أصْفَرَّتِ الشَّمْسُ .",
+      "en": "The time of Asr begins when the shadow grows a little beyond its length at the end of Zuhr, and ends when the edge of the sun begins to set; some say, when the sun turns yellow."
+    },
+    {
+      "ar": "وَ أوَّلُ وَقْتِ الْمَغْرِبِ : إِذَا غَابَتِ الشَّمْسُ كُلُّهَا وَآخِرُهَا إِذَا غَابَ الشَّفَقُ اْلأَحْمَرُ ، وقِيلَ الأَبْيَضُ .",
+      "en": "The time of Maghrib begins when the whole disc of the sun has set, and ends when the red twilight has gone; some say, the white twilight."
+    },
+    {
+      "ar": "وَ أوَّلُ وَقْتِ الْعِشَاءِ الآخِرَةِ : إسْتِكْمَالُ غَيْبُوبَةِ الشَّفَقِ الأَحْمَرِ ، وَقِيلَ الأَبْيضُ ، وآخِرُهَا إِلى ثُلُثِ الَّليْلِ ، وَقِيلَ إِلى نِصْفِ الَّليْلِ .",
+      "en": "The time of the later evening prayer begins once the red twilight has completely gone, or some say the white, and lasts until a third of the night has passed; some say, until midnight."
+    },
+    {
+      "ar": "وَ أوَّلُ وَقْتِ الْفَجْرِ : إِذَا طَلَعَ الْفَجْرُ الثَّانِي ، وآخِرُه إِذَا طَلَعَ مِنَ الشَّمْسِ قَرْنٌ .",
+      "en": "The time of Fajr begins when the second, true dawn appears, and ends when the edge of the sun rises."
+    },
+    {
+      "h": "الأوقاتُ الَّتي لا يجوزُ فيها الصَّلاةُ",
+      "hEn": "Times when prayer is not allowed"
+    },
+    {
+      "ar": "وَيُنْهَى عَنْ أَدَاءِ الصَّلاَةِ وَعَنْ قَضَائِهَا في ثَلاَثَةِ أَوْقَاتٍ : (أَحَدُهَا) إِذَا طَلَعَ مِنَ الشَّمْسِ قَرْنٌ فَإِنَّهُ يُؤَخِّرُ الصَّلاَةَ حَتَّى تَسْتَكْمِلَ طُلُوعَهَا ، ( وثََانِيَهَا) إِذَا غَابَ مِنَ الشَّمْسِ قَرْنٌ فَلاَ تَجُوزُ الصَّلاَةُ حَتَّى تَغْرُبَ كُلُّهَا ، (وَثَالِثُهَا) إِذَا وَقَفَتِ الشَّمْسُ في كَبِدِ السَّمَاءِ ، وذَلِكَ في الْحَرِّ الشَّدِيدِ فَلاَ يُصَلِّيَ حَتَّى تَزُولَ الشَّمْسُ ، وَمَنْ صَلَّى في هَذِهِ اْلأَوْقَاتِ الثَّلاثَةِ شَيْئاً مِنَ الْفَرَائِضِ أَوِ النَّوافِلِ فَلاَ تَتِمُّ صَلاَتُهُ .",
+      "en": "It is forbidden to pray, whether on time or making up a missed prayer, at three times. The first is when the edge of the sun rises: one delays the prayer until the sun has fully risen. The second is when the edge of the sun begins to set: prayer is not allowed until it has set completely. The third is when the sun stands at the height of the sky, in the fierce heat: one does not pray until the sun has passed the zenith. Whoever offers any obligatory or voluntary prayer at these three times, his prayer is not complete."
+    },
+    {
+      "ar": "وَيُنْهَى عَنْ صَلاَةِ التَّطَوُّعِ بَعْدَ صَلاَةِ الْفَجْرِ إِلى طُلُوعِ الشَّمْسِ ، وَبَعْدَ صَلاَةِ الْعَصْرِ إِلى غُرُوبِ الشَّمْسِ .",
+      "en": "Voluntary prayer is forbidden after the Fajr prayer until sunrise, and after the Asr prayer until sunset."
+    },
+    {
+      "ar": "وَتُكْرَهُ صَلاةُ التَّطَوُّعِ بَعْدَ طُلُوعِ الْفَجْرِ إِلاَّ رَكْعَتَيِ الْفَجْرِ وَاللّهُ أعْلَمُ .",
+      "en": "Voluntary prayer is disliked after dawn has broken, except for the two units of Fajr. And Allah knows best."
+    }
+  ],
+  "n": "16"
+}
