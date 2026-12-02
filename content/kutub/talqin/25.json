@@ -1,0 +1,44 @@
+{
+  "part": "amal",
+  "t": "صلاة الخوف",
+  "tEn": "The Prayer of Fear",
+  "sum": "ما لا يُقصر من الصلوات، وأنواع صلاة الخوف الثلاثة.",
+  "sumEn": "Which prayers may not be shortened, and the three kinds of prayer in fear.",
+  "pages": "٢٠–٢٢",
+  "see": [],
+  "body": [
+    {
+      "h": "ما لا يجوز قصرُه من الصلوات وما يجوز",
+      "hEn": "Prayers that may not be shortened"
+    },
+    {
+      "ar": "وَلاَ يجُوزُ قَصْرُ شَيْءٍ مِنْ فَرِيضَةِ الْمِغْرِبِ ، وَلاَ مِنْ فَرِيضَةِ الْفَجْرِ ، إِلاَّ لِخَوْفٍ أِوْ مَرَضٍ لاَ تَسْتَطِيعُ مَعَهُ عَلى تَمَامِها ، فَأَمَّا صَلاَةُ الْخَوْفِ فَهِيَ على أنْواعٍ :",
+      "en": "Nothing may be shortened from the obligatory Maghrib or Fajr prayers, except in fear, or in an illness that leaves you unable to complete them. The prayer of fear is of several kinds:"
+    },
+    {
+      "h": "صلاة المواقفة",
+      "hEn": "Prayer when facing the enemy"
+    },
+    {
+      "ar": "النوع الأول :صَلاَةُ الْمُواقَفَةِ : وَهِيَ أَنْ يُوَاقِفَ وَاحِدٌ مِنَ الزَّحْفَيْنِ الآخَرَ ، وَصِفَتُهَا أَنْ يَقَوْمَ الإِمَامُ وَيَنْقَسِمَ الزَّحْفُ إِلى طَائِفَتَيْنِ فَتُصَلِّي طَائِفَةٌ مِنْهُمَا خَلْفَ الإِمَامِ رَكْعَةً ثُمَّ تَنْصَرِفُ وَتُوَاجِهُ الْعَدُوَّ ، وَتَأْتِيَ الطَّائِفَةُ اْلأُخرَى فَيُصَلِّيَ بِهِمُ الإِمَامُ الرَّكْعَةَ الثَّانِيَةَ ثُمَّ يُسَلِّمُ فَتُسَلِّمُ الطَّائِفَتَانِ مَعاً ، فَيَكُونُ رَكْعَتَانِ لِلإِمَامِ وَلُكُلِّ طَائِفَةٍ رَكْعَةٌ ، وَلَيْسَ عَلى الَّذِينَ هُمْ في وَجهِ الْعَدُّوِّ تَحِيَّاتٌ وَلاَ تَشَهُّدٌ، وَلكِنْ إِذَا سَلَّمَ الإِمَامُ سَلَّمَ الجَمِيعُ مَعاً ، وَهِيَ في الْمَغْرِبِ وَغَيْرِهَا والْحَضَرِ والسَّفَرِ سَوَاءٌ .",
+      "en": "The first kind is the prayer of standing face to face, when two armies confront each other. The imam stands and the army divides into two groups. One group prays one unit behind the imam, then withdraws to face the enemy; the other group comes, and the imam leads them in the second unit, then gives the salam, and both groups give the salam together. So the imam prays two units and each group one. Those facing the enemy recite neither the greetings nor the tashahhud, but when the imam gives the salam, all give it together. It is the same in Maghrib and the other prayers, at home and on a journey."
+    },
+    {
+      "h": "صلاةُ الْمُسَايَفَةُ",
+      "hEn": "Prayer in the thick of battle"
+    },
+    {
+      "ar": "النوع الثاني : صَلاةُ الْمُسَايَفَةُ ، وََذَلِكَ أَنْ يَتَداخَلَ الزَّحْفَانِ بِالسُّيُوفِ أَوْ نَحْوَهَا مِنَ اْلأَسْلِحَةِ ، فَلاَ يَجِدُ كُلُّ وَاحِدِ مِنْهُمُ انْفِكَاكاً مِنْ عَدُوِّهِ حَتَّى يُصَلِّي ، فَإِنَّهُ إِنْ لَمْ يُمْكِنْهُ أَنْ يُصَلِّي بالْفِعْلِ وَلاَ بِاْلإِيمَاءِ كَبَّرَ لِكُلِّ فَرِيضَةٍ خَمْسَ تَكْبِيرَاتٍ ، وَكَانَ ذَلِكَ مُجْزِياً عَنْهُ .",
+      "en": "The second kind is the prayer in the clash of swords, when the two armies are locked together with swords or similar weapons and none of them can break free from his enemy long enough to pray. If he cannot pray with actions, or even by gestures, he says five takbirs for each obligatory prayer, and that suffices him."
+    },
+    {
+      "h": "صلاة مطلق الخوف",
+      "hEn": "Prayer in general fear"
+    },
+    {
+      "ar": "النوع الثالث : صَلاَةُ مُطْلَقُ الْخَوْفِ ، وَذَلِكَ أَنْ يَشْتَدَّ الْخَوْفُ في مُقَابَلَةِ الْعَدُوِّ ، أَوْ مُدَاخَلَتِهِ ، أَوْ غَيْرِ ذَلِكَ وَلَمْ يُمْكِنْهُمْ أَنْ يُصَلُّوا صَلاَةَ الْمُوَاقَفَةِ ، فَإِنَّهُمْ يُصَلُّونَ كَيْفَ مَا أَمْكَنَهُم كَمَا قَالَ اللّهُ تَعَالَى : ( فَإِنْ خِفْتُمْ فَرِجَالاً أَوْ رُكْبَاناً ) وَحَيْثُمَا تَوَجَّهَتْ بِهِ رَاحِلَتُهُ ، والْخَائِفُ عَلى دَمِهِ وَمَالِهِ ، يَجُوزُ لَهُ أَنْ يُقَصِّرَ مِنْ صَلاَتِهِ عَلى قَدَرِ مَا وَجَدَ وَيُقَصِّرَ مِنْ وَظَائِفَهَا مَا لَمْ يُمْكِنْهُ أَنْ يَأْتِي بِهِ ، وَيُقَصِّرَ مِنْ نَفْسِ صَلاَتِهِ مَا لَمْ يُمْكِنْهُ مِنْهَا مِنَ الرُّكُوعِ والسُّجُودِ إِلى الإِيمَاءِ قَائِماً ، وَمِنَ الْقِيَامِ إِلى الإِيمَاءِ قَاعِداً أَوْ رَاكِباً عَلى دَابَّتِهِ مُتَوَجِّهاً إِلى سَبِيلِهِ .",
+      "en": "The third kind is the prayer in general fear, when fear grows intense, whether facing the enemy, in their midst, or in some other way, and they cannot pray the prayer of standing face to face. They pray however they are able, as Allah, exalted is He, says: \"If you are in fear, then pray on foot or riding,\" in whatever direction one's mount carries him. Whoever fears for his life or his property may shorten his prayer as his situation requires: he leaves out those parts of it he cannot perform, and reduces what he cannot do of the prayer itself, so that bowing and prostration become gestures while standing, and standing becomes gestures while sitting, or while riding his mount in the direction he is travelling."
+    }
+  ],
+  "n": "25"
+}
