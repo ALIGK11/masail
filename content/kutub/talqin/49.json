@@ -9,20 +9,38 @@
   "body": [
     {
       "h": "زكاة التجارة",
-      "hEn": "The zakat of trade"
+      "hEn": "The zakat of trade",
+      "hUr": "تجارت کی زکوٰۃ",
+      "hFr": "La zakât du commerce",
+      "hSw": "Zaka ya biashara"
     },
     {
       "ar": "وَأَمَّا التِّجَارَةُ فَإِنَّهَا تَجِبُ فِيهَا الزَّكَاةُ إِذَا كَانَتْ قِيمَتُهَا تَبْلُغُ قَدْرَ عِشْرِينَ دِينَاراً مِنَ الذَّهَبِ أَوْ مِائَتَيْ دِرْهَمٍ مِنَ الْفِضَّةِ ، وَحَالَ عَلَيْهَا الْحَوْلُ وَهِي كَذَلِكَ فَإِنَّهُ يَجِبُ فِيهَا مِثْلُ زَكَاةِ الذَّهَبِ والْفِضَّةِ فَيُخْرِجُ مِنْهَا رُبْعَ عِشْرِ قِيمَتِهَا ، فَإِنْ زَادَ عَلى ذَلِكَ الْقَدْرُ الْمَذْكُورِ قِيمَةُ أَرْبَعِينَ دِرْهَماً وَجَبَ فِيهِ دِرْهَمٌ وَاحِدٌ ، وَهَكَذَا تَعْتَبِرُ الزِّيَادَةَ فِي التِّجَارَةِ كَمَا تَعْتَبِرُهَا فِي الذَّهَبِ والْفِضَّةِ ، فَهَذِهِ زَكَاةُ اْلأَمْوَالِ",
-      "en": "As for trade goods, zakat is due on them when their value reaches twenty gold dinars or two hundred silver dirhams and a full year has passed with them at that value. The same zakat is due on them as on gold and silver: he pays a quarter of a tenth of their value. If the value exceeds that amount by forty dirhams' worth, one more dirham is due; and so the increase in trade goods is reckoned just as it is in gold and silver. This is the zakat of wealth."
+      "en": "As for trade goods, zakat is due on them when their value reaches twenty gold dinars or two hundred silver dirhams and a full year has passed with them at that value. The same zakat is due on them as on gold and silver: he pays a quarter of a tenth of their value. If the value exceeds that amount by forty dirhams' worth, one more dirham is due; and so the increase in trade goods is reckoned just as it is in gold and silver. This is the zakat of wealth.",
+      "ur": "رہا مالِ تجارت، تو اس پر زکوٰۃ اس وقت واجب ہے جب اس کی قیمت بیس دینار سونے یا دو سو درہم چاندی کے برابر ہو اور اسی حالت میں اس پر سال گزر جائے۔ اس پر سونے چاندی جیسی زکوٰۃ واجب ہے: اس کی قیمت کا چالیسواں حصہ نکالے۔ اگر قیمت اس مقدار سے چالیس درہم کے برابر زیادہ ہو تو اس میں ایک درہم واجب ہے؛ اور یوں تجارت میں اضافے کا حساب اسی طرح ہوتا ہے جیسے سونے چاندی میں۔ یہ اموال کی زکوٰۃ ہے۔",
+      "fr": "Quant aux marchandises, la zakât y est due lorsque leur valeur atteint vingt dinars d'or ou deux cents dirhams d'argent et qu'une année entière s'est écoulée en restant à ce niveau. On leur applique la même zakât qu'à l'or et à l'argent : il verse le quart du dixième de leur valeur. Si la valeur dépasse ce montant de l'équivalent de quarante dirhams, un dirham de plus est dû ; et l'on compte ainsi l'augmentation dans le commerce comme dans l'or et l'argent. Telle est la zakât des biens.",
+      "sw": "Ama biashara, zaka huwajibika ndani yake thamani yake inapofikia kiasi cha dinari ishirini za dhahabu au dirhamu mia mbili za fedha, na ukapita mwaka ikiwa hivyo. Huwajibika ndani yake mfano wa zaka ya dhahabu na fedha: hutoa robo ya sehemu ya kumi ya thamani yake. Ikizidi juu ya kiasi hicho thamani ya dirhamu arobaini, huwajibika dirhamu moja; na hivyo nyongeza katika biashara huhesabiwa kama inavyohesabiwa katika dhahabu na fedha. Hii ndiyo zaka ya mali."
     },
     {
       "h": "زكاة الفطر ووقتها",
-      "hEn": "The zakat of Eid al-Fitr and its time"
+      "hEn": "The zakat of Eid al-Fitr and its time",
+      "hUr": "صدقۂ فطر اور اس کا وقت",
+      "hFr": "La zakât de la fin du Ramadan et son moment",
+      "hSw": "Zakatul-Fitri na wakati wake"
     },
     {
       "ar": "وَأَمَّا زَكَاةُ الأَبْدَانِ وَهِي الْمُعَبَّرُ عَنْهَا بِفِطْرِةِ اْلأبْدَانِ فَإِنَّهَا تَجِبُ عَلى الْغَنِيِّ مِنْ أَهْلِ الإِسْلاَمِ وَهِيَ صَاعٌ مِنْ بُرٍّ أَوْ صَاعٌ مِنْ ذُرَةٍ أَوْ صَاعٌ مِنْ تَمْرٍ أَوْ صَاعٌ مِنْ زَبِيبٍ ، يُخْرَجُ عَنْ كُلِّ نَفْسٍ مِمَّنْ وَجَبَتْ عَليْهِ فَيُخْرِجُهَا الْغَنِيُّ عَنْ نَفْسِهِ ، وَعَنْ وَلَدِهِ وَعَنْ عَبْدِهِ وَعَنْ كُلِّ مَنْ يَلْزَمُهُ قُوتُهُ ، إِلاَّ الزَّوْجَةَ فَفِيهَا قَوْلان : قِيلَ يَلْزَمُهُ أَنْ يُفَطِّرَ عَنْهَا و قِيلَ لاَ يَلْزَمُهُ ، وَوَقْتُ إِخْراجِهَا بَعْدَ طُلُوعِ الْفَجْرِ مِنْ يِوْمِ الْفِطْرِ إِلى وَقْتِ خُرُجِهِمْ إِلى الْمُصَلَّى حَتَّى يَخْرُجَ النَّاسُ إِلى صَلاَةِ الْعِيدِ ، وَكَلٌّ مِنْهُم عِنْدَهُ قُوتُ يَوْمِهِ وَزِيَادَةٌ ، وَإِنْ أَخْرَجَهَا بَعْدَ ذلِكَ أَجْزَاهُ. وَتُعْطَى الْفُقَرَاءَ والْمَسَاكِينَ .",
-      "en": "As for the zakat of persons, called the fitra of persons, it is due from every Muslim of means. It is one sa' of wheat, or of sorghum, or of dates, or of raisins, paid for each person for whom it is due: the one of means pays it for himself, his child, his slave and everyone whose upkeep he is bound to provide. For the wife there are two views: some say he must pay it for her, others that he need not. Its time is after the break of dawn on the day of Eid al-Fitr until people set out for the place of the Eid prayer, so that everyone goes out to the Eid prayer with that day's food and more. If he pays it after that, it still counts. It is given to the poor and the needy."
+      "en": "As for the zakat of persons, called the fitra of persons, it is due from every Muslim of means. It is one sa' of wheat, or of sorghum, or of dates, or of raisins, paid for each person for whom it is due: the one of means pays it for himself, his child, his slave and everyone whose upkeep he is bound to provide. For the wife there are two views: some say he must pay it for her, others that he need not. Its time is after the break of dawn on the day of Eid al-Fitr until people set out for the place of the Eid prayer, so that everyone goes out to the Eid prayer with that day's food and more. If he pays it after that, it still counts. It is given to the poor and the needy.",
+      "ur": "رہی جانوں کی زکوٰۃ، جسے فطرۂ ابدان کہا جاتا ہے، تو وہ اہلِ اسلام میں سے ہر مالدار پر واجب ہے۔ وہ ایک صاع گیہوں، یا ایک صاع جوار، یا ایک صاع کھجور، یا ایک صاع کشمش ہے، ہر اس شخص کی طرف سے جس کی طرف سے واجب ہو: مالدار اسے اپنی طرف سے، اپنی اولاد، اپنے غلام اور ہر اس شخص کی طرف سے نکالے جس کا نفقہ اس پر لازم ہے۔ بیوی کے بارے میں دو قول ہیں: کہا گیا کہ اس کی طرف سے ادا کرنا لازم ہے، اور کہا گیا کہ لازم نہیں۔ اس کے نکالنے کا وقت عید الفطر کے دن طلوعِ فجر کے بعد سے لوگوں کے عیدگاہ کی طرف نکلنے تک ہے، تاکہ لوگ نمازِ عید کو جائیں تو ہر ایک کے پاس اس دن کی خوراک اور کچھ زیادہ ہو۔ اگر اس کے بعد نکالے تب بھی ادا ہو جائے گا۔ یہ فقراء اور مساکین کو دیا جاتا ہے۔",
+      "fr": "Quant à la zakât des personnes, appelée la fitra des personnes, elle est due par tout musulman aisé. Elle est d'un sâ' de blé, ou de sorgho, ou de dattes, ou de raisins secs, versé pour chaque personne pour qui elle est due : l'homme aisé la verse pour lui-même, son enfant, son esclave et toute personne dont l'entretien lui incombe. Pour l'épouse, il y a deux avis : on a dit qu'il doit la verser pour elle, et on a dit qu'il n'y est pas tenu. Son moment va de l'aube du jour de la fête de la rupture jusqu'au départ des gens vers le lieu de prière, afin que chacun se rende à la prière de la fête ayant la nourriture du jour et davantage. S'il la verse après cela, elle est valable. On la donne aux pauvres et aux nécessiteux.",
+      "sw": "Ama zaka ya nafsi, inayoitwa fitra ya nafsi, ni wajibu juu ya kila tajiri miongoni mwa Waislamu. Nayo ni pishi moja ya ngano, au pishi moja ya mtama, au pishi moja ya tende, au pishi moja ya zabibu kavu, hutolewa kwa kila nafsi iliyowajibikiwa: tajiri huitoa kwa ajili yake mwenyewe, mtoto wake, mtumwa wake na kila ambaye ni lazima kwake kumlisha, isipokuwa mke, kuna kauli mbili: imesemwa ni lazima kumtolea, na imesemwa si lazima. Wakati wa kuitoa ni baada ya kuchomoza alfajiri siku ya Idi ya kufungua mpaka wakati watu wanapotoka kwenda uwanjani, ili watu watoke kwenda swala ya Idi kila mmoja akiwa na chakula cha siku yake na ziada. Akiitoa baada ya hapo, inatosha. Na hupewa mafakiri na masikini."
     }
   ],
-  "n": "49"
+  "n": "49",
+  "tUr": "تجارت اور عید الفطر کی زکوٰۃ",
+  "sumUr": "مالِ تجارت کی قیمت لگانا اور اس کی زکوٰۃ، اور صدقۂ فطر: مقدار، کن کی طرف سے، اور وقت۔",
+  "tFr": "La zakât du commerce et de la fin du Ramadan",
+  "sumFr": "Évaluer les marchandises et leur zakât, et la zakât des personnes à la fin du Ramadan : combien, pour qui et quand.",
+  "tSw": "Zaka ya Biashara na Zakatul-Fitri",
+  "sumSw": "Kuthamini bidhaa za biashara na zaka yake, na zaka ya nafsi mwishoni mwa Ramadhani: kiasi, kwa ajili ya nani, na wakati wake."
 }

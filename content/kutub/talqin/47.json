@@ -9,36 +9,66 @@
   "body": [
     {
       "h": "الزكاة",
-      "hEn": "Zakat"
+      "hEn": "Zakat",
+      "hUr": "زکوٰۃ",
+      "hFr": "La zakât",
+      "hSw": "Zaka"
     },
     {
       "ar": "وَأَمَّا الزَّكَاةُ فَهِيَ عِبَادةٌ مَالِيَّةٌ خَالِصَةٌ ، وَذَلِكَ أَنَّ اللَّهَ سُبْحَانَهُ وَتَعَالَى فَرَضَ عَلى كُلِّ مُسْلِمٍ فِي مَالِهِ حَقّاً يُخْرِجُهُ فِي أَصْنَافٍ مَخْصُوصَةٍ إَذَا بَلَغَ الْمَالُ قَدْراً مَعْلُوماً .",
-      "en": "Zakat is a purely financial act of worship. Allah, glorified and exalted is He, has made obligatory upon every Muslim a due in his wealth, which he pays out to particular categories of people once his wealth reaches a known amount."
+      "en": "Zakat is a purely financial act of worship. Allah, glorified and exalted is He, has made obligatory upon every Muslim a due in his wealth, which he pays out to particular categories of people once his wealth reaches a known amount.",
+      "ur": "زکوٰۃ خالص مالی عبادت ہے۔ اللہ سبحانہ و تعالیٰ نے ہر مسلمان کے مال میں ایک حق فرض کیا ہے جسے وہ مخصوص قسم کے لوگوں کو ادا کرتا ہے جب اس کا مال ایک معلوم مقدار کو پہنچ جائے۔",
+      "fr": "La zakât est un acte d'adoration purement financier. Allah, gloire à Lui le Très-Haut, a imposé à tout musulman un dû sur ses biens, qu'il verse à des catégories déterminées de personnes lorsque ses biens atteignent une quantité connue.",
+      "sw": "Zaka ni ibada ya kimali tupu. Allah, Ametukuka na kuwa juu, amefaradhisha juu ya kila Muislamu haki katika mali yake, anayoitoa kwa makundi maalumu ya watu pale mali inapofikia kiwango kinachojulikana."
     },
     {
       "ar": "ما تجب الزكاة فيه : فَيَجِبُ الزَّكَاةُ فِي الذَّهَبِ ، والْفِضَّةِ ، والتَّمْرِ والزَّبِيبِ ، والْحُبُوبِ الْمُقْتَاتِ بِهَا ، كَالْبُرِّ وَالشَّعِيرِ وَالذَُرَةِ ، وَفِي اْلإِبِلِِ وَالبقَرِ وَالغَنَمِ ، وَأَنْوَاع التِّجَارَةِ .",
-      "en": "What zakat is due on. Zakat is due on gold, silver, dates, raisins, and grains eaten as staple food, such as wheat, barley and sorghum; on camels, cattle, sheep and goats; and on every kind of trade goods."
+      "en": "What zakat is due on. Zakat is due on gold, silver, dates, raisins, and grains eaten as staple food, such as wheat, barley and sorghum; on camels, cattle, sheep and goats; and on every kind of trade goods.",
+      "ur": "جن چیزوں پر زکوٰۃ واجب ہے۔ زکوٰۃ سونے، چاندی، کھجور، کشمش، اور ان غلوں پر واجب ہے جو بطور خوراک کھائے جاتے ہیں جیسے گیہوں، جو اور جوار؛ اور اونٹ، گائے اور بکریوں پر؛ اور ہر قسم کے مالِ تجارت پر۔",
+      "fr": "Ce sur quoi la zakât est due. La zakât est due sur l'or, l'argent, les dattes, les raisins secs et les grains consommés comme aliment de base, tels que le blé, l'orge et le sorgho ; sur les chameaux, les bovins, les moutons et les chèvres ; et sur toute sorte de marchandises.",
+      "sw": "Vinavyowajibikiwa na zaka. Zaka ni wajibu katika dhahabu, fedha, tende, zabibu kavu, na nafaka zinazoliwa kama chakula kikuu, kama ngano, shayiri na mtama; na katika ngamia, ng'ombe na mbuzi na kondoo; na katika aina zote za bidhaa za biashara."
     },
     {
       "ar": "ما لا تجب فيه الزكاة : وَلاَ زَكَاةَ فِي الْعَبِيدِ وَلاَ فِي الْحَمِيرِ وَلاَ فِي الْخَيْلِ ، وَلاَ فِي الصُّفْرِ وَأَنوْاعِ النُّحَاسِ وَلاَ فِي الْمَعَادِنِ مِنْ غَيْرِ الذَّهَبِ والْفِضَّةِ إِلاَّ إِذا اتُّخِذَ ذَلِكَ لِلتِّجَارَةِ فَإِنَّهُ تَجِبُ فِيهِ زَكَاةُ الْمَتْجَرِ .",
-      "en": "What zakat is not due on. There is no zakat on slaves, donkeys or horses, nor on brass and the kinds of copper, nor on metals other than gold and silver, unless these are held for trade, in which case the zakat on trade goods is due on them."
+      "en": "What zakat is not due on. There is no zakat on slaves, donkeys or horses, nor on brass and the kinds of copper, nor on metals other than gold and silver, unless these are held for trade, in which case the zakat on trade goods is due on them.",
+      "ur": "جن چیزوں پر زکوٰۃ واجب نہیں۔ غلاموں، گدھوں اور گھوڑوں پر زکوٰۃ نہیں، نہ پیتل اور تانبے کی قسموں پر، نہ سونے چاندی کے علاوہ دیگر معدنیات پر، سوائے اس کے کہ وہ تجارت کے لیے رکھی گئی ہوں، تو ان پر تجارت کی زکوٰۃ واجب ہے۔",
+      "fr": "Ce sur quoi la zakât n'est pas due. Pas de zakât sur les esclaves, les ânes ni les chevaux, ni sur le laiton et les sortes de cuivre, ni sur les métaux autres que l'or et l'argent, sauf s'ils sont détenus pour le commerce : la zakât des marchandises est alors due sur eux.",
+      "sw": "Visivyowajibikiwa na zaka. Hakuna zaka katika watumwa, punda wala farasi, wala katika shaba nyeupe na aina za shaba, wala katika madini yasiyokuwa dhahabu na fedha, isipokuwa vikiwekwa kwa ajili ya biashara, hapo huwajibikiwa na zaka ya biashara."
     },
     {
       "h": "زكاة الذهب",
-      "hEn": "The zakat of gold"
+      "hEn": "The zakat of gold",
+      "hUr": "سونے کی زکوٰۃ",
+      "hFr": "La zakât de l'or",
+      "hSw": "Zaka ya dhahabu"
     },
     {
       "ar": "فَأَمَّا الذَّهَبُ فَتَجِبُ الزَّكَاةُ فِيهِ إِذَا بَلَغَ عِشْرِينَ دِينَاراً فَصَاعِداً ، فَمَنْ مَلَكَ عِشْرِينَ دِينَاراً وَحَالَ عَلَيْهَا مَعَهُ الْحَوْلَ فَإِنَّهُ يَجِبُ عَلَيْهِ أَنْ يُخْرِجَ نِصْفَ دِينَارٍ ، فَإِنْ زَادَ فَوْقَ الْعِشْرِينَ أَرْبَعَةُ دَنَانِيرَ أَخْرَجَ نِصْفَ دِينَارٍ عَنِ الْعِشْرِينَ ، وَعُشْرَ دِينَارٍ عَنِ اْلأَرْبَعَةِ ، وَهَكَذَا إِذَا زَادَتْ أُخَرَ فَإِنَّهُ يُخْرِجُ مِنْهَا عُشْرَ دِينَارٍ آخَرَ إِلى مَا لاَ غَايَةَ لَهُ ، وَلَيْسَ عَلَيْهِ إِنْ لَمْ يَبْلُغْ الذَّهَبُ عِشْرِينَ دِينَاراً شِيءٌ إِلاَّ إِذَا كَانَ مَعَهُ مِنَ الْفِضَّةِ مَا يَكْمُلُ بِهِ النِّصَابُ فَإِنَّهُ يَلْزَمُهُ أَنْ يَحْمِلَ الذَّهَبَ عَلى الْفِضَّةِ ، وَيُخْرِجَ الزَّكَاةَ مِنْهُمَا جَمِيعاً .",
-      "en": "As for gold, zakat is due on it when it reaches twenty dinars or more. Whoever owns twenty dinars and has held them a full year must pay half a dinar. If he has four dinars more than twenty, he pays half a dinar for the twenty and a tenth of a dinar for the four; and so on, for every further four he pays another tenth of a dinar, without limit. If his gold does not reach twenty dinars he owes nothing, unless he also has silver enough to complete the threshold; then he must add the gold to the silver and pay zakat on the two together."
+      "en": "As for gold, zakat is due on it when it reaches twenty dinars or more. Whoever owns twenty dinars and has held them a full year must pay half a dinar. If he has four dinars more than twenty, he pays half a dinar for the twenty and a tenth of a dinar for the four; and so on, for every further four he pays another tenth of a dinar, without limit. If his gold does not reach twenty dinars he owes nothing, unless he also has silver enough to complete the threshold; then he must add the gold to the silver and pay zakat on the two together.",
+      "ur": "رہا سونا، تو اس پر زکوٰۃ اس وقت واجب ہے جب وہ بیس دینار یا اس سے زیادہ ہو۔ جو بیس دینار کا مالک ہو اور اس پر سال گزر جائے، اس پر آدھا دینار نکالنا واجب ہے۔ اگر بیس سے چار دینار زیادہ ہوں تو بیس کا آدھا دینار اور چار کا دسواں حصہ دینار نکالے؛ اور اسی طرح ہر مزید چار پر ایک اور دسواں حصہ دینار، بلا کسی انتہا کے۔ اگر سونا بیس دینار کو نہ پہنچے تو اس پر کچھ نہیں، سوائے اس کے کہ اس کے پاس اتنی چاندی ہو جس سے نصاب پورا ہو جائے؛ تب اس پر لازم ہے کہ سونے کو چاندی کے ساتھ ملائے اور دونوں کی اکٹھی زکوٰۃ نکالے۔",
+      "fr": "Quant à l'or, la zakât y est due lorsqu'il atteint vingt dinars ou plus. Celui qui possède vingt dinars et les a gardés une année entière doit verser un demi-dinar. S'il a quatre dinars de plus que vingt, il verse un demi-dinar pour les vingt et un dixième de dinar pour les quatre ; et ainsi de suite, pour chaque quatre de plus, un dixième de dinar supplémentaire, sans limite. Si son or n'atteint pas vingt dinars, il ne doit rien, à moins qu'il n'ait aussi assez d'argent pour compléter le seuil ; il doit alors ajouter l'or à l'argent et verser la zakât sur les deux ensemble.",
+      "sw": "Ama dhahabu, zaka huwajibika ndani yake inapofika dinari ishirini au zaidi. Anayemiliki dinari ishirini na ukapita mwaka zikiwa naye, ni wajibu kwake kutoa nusu dinari. Zikizidi juu ya ishirini dinari nne, hutoa nusu dinari kwa ishirini na sehemu ya kumi ya dinari kwa zile nne; na hivyo hivyo, kila zikizidi nne nyingine hutoa sehemu ya kumi ya dinari nyingine, bila kikomo. Dhahabu isipofika dinari ishirini, hana kitu juu yake, isipokuwa akiwa na fedha inayokamilisha nisabu; hapo lazima aiunganishe dhahabu na fedha na atoe zaka ya vyote viwili pamoja."
     },
     {
       "h": "زكاة الفضة",
-      "hEn": "The zakat of silver"
+      "hEn": "The zakat of silver",
+      "hUr": "چاندی کی زکوٰۃ",
+      "hFr": "La zakât de l'argent",
+      "hSw": "Zaka ya fedha"
     },
     {
       "ar": "وَأَمَّا الْفِضَّةُ فَإِنَّهُ إِنَّمَا تَجِبُ الزَّكَاةُ فِيهَا إِذَا بَلَغَتْ مَائَتَيْ دِرْهَمٍ وَلَيْسَ فِيهَا إِنْ لَمْ تَبْلُغْ مَائَتيْ دَرْهَمٍ شَيْءٌ ، فَإِنْ مَلَكَ مَائَتَيْ دِرْهَمٍ وَحَالَ عَلَيْهَا الْحَوْلُ وَهِيَ مَعَهُ ، فَإِنَّهُ يُخْرِجُ مِنْهَا خَمْسَةَ دَرَاهِمَ ، فَإِنْ زَادَ فَوْقَ الْمَائَتَيْنِ أَرْبَعُونَ دِرْهَماً أَخْرَجَ مِنَ الْمَائَتَيْنِ خَمْسَةَ دَرَاهِمَ ، وَمِنَ الأَرْبَعِينَ دِرْهَماً واحِداً ، وَهَكَذَا يَصْنَعُ فِي كُلِّ أَرْبَعِينَ دِرْهَماً زَادَتْ فَإِنْ مَلَكَ عَشْرَةَ دَنَانِيرَ ذَهَباً وَمَائَةَ دِرَْهَمٍ فِضَّةً َجَعَلَ عَشَرَةَ الدَنَانِيرَ مَكَانَ مَائَةِ الدِّرْهَمِ وَأَخْرَجَ مِنَ الْجَمِيعِ خَمْسَةَ دَرَاهِمَ ، وَكَذَلِكَ يَجْعَلُ أرْبَعَةَ الدَنَانِيرَ مَكَانَ الأَرْبَعِينَ دِرْهَماً فَيَحْمِلُ الذَّهَبَ عَلى الفِضَّةِ ، والفِضَّةَ عَلى الذَّهَبِ وَيُزَكِّيهِمَا زَكَاةً وَاحِدةً ، و اللُّهُ أَعْلَمُ .",
-      "en": "As for silver, zakat is due on it only when it reaches two hundred dirhams; below two hundred dirhams nothing is due. If he owns two hundred dirhams and has held them a full year, he pays five dirhams. If he has forty dirhams more than the two hundred, he pays five dirhams for the two hundred and one dirham for the forty, and so for every further forty. If he owns ten gold dinars and a hundred silver dirhams, he counts the ten dinars in place of a hundred dirhams and pays five dirhams on the whole; likewise he counts four dinars in place of forty dirhams. So he adds gold to silver and silver to gold and pays a single zakat on them both. And Allah knows best."
+      "en": "As for silver, zakat is due on it only when it reaches two hundred dirhams; below two hundred dirhams nothing is due. If he owns two hundred dirhams and has held them a full year, he pays five dirhams. If he has forty dirhams more than the two hundred, he pays five dirhams for the two hundred and one dirham for the forty, and so for every further forty. If he owns ten gold dinars and a hundred silver dirhams, he counts the ten dinars in place of a hundred dirhams and pays five dirhams on the whole; likewise he counts four dinars in place of forty dirhams. So he adds gold to silver and silver to gold and pays a single zakat on them both. And Allah knows best.",
+      "ur": "رہی چاندی، تو اس پر زکوٰۃ اسی وقت واجب ہے جب وہ دو سو درہم کو پہنچے؛ دو سو درہم سے کم میں کچھ نہیں۔ اگر دو سو درہم کا مالک ہو اور اس پر سال گزر جائے تو اس میں سے پانچ درہم نکالے۔ اگر دو سو سے چالیس درہم زیادہ ہوں تو دو سو کے پانچ درہم اور چالیس کا ایک درہم نکالے، اور ہر مزید چالیس درہم میں یہی کرے۔ اگر دس دینار سونا اور سو درہم چاندی کا مالک ہو تو دس دیناروں کو سو درہم کی جگہ رکھے اور مجموعے سے پانچ درہم نکالے؛ اسی طرح چار دیناروں کو چالیس درہم کی جگہ رکھے۔ یوں سونے کو چاندی کے ساتھ اور چاندی کو سونے کے ساتھ ملا کر دونوں کی ایک ہی زکوٰۃ دے۔ واللہ اعلم۔",
+      "fr": "Quant à l'argent, la zakât n'y est due que lorsqu'il atteint deux cents dirhams ; en deçà de deux cents dirhams, rien n'est dû. S'il possède deux cents dirhams et les a gardés une année entière, il en verse cinq dirhams. S'il a quarante dirhams de plus que deux cents, il verse cinq dirhams pour les deux cents et un dirham pour les quarante, et ainsi pour chaque quarante de plus. S'il possède dix dinars d'or et cent dirhams d'argent, il compte les dix dinars pour cent dirhams et verse cinq dirhams sur le tout ; de même, il compte quatre dinars pour quarante dirhams. Il ajoute ainsi l'or à l'argent et l'argent à l'or et verse sur les deux une seule zakât. Et Allah est plus savant.",
+      "sw": "Ama fedha, zaka huwajibika ndani yake tu inapofika dirhamu mia mbili; chini ya dirhamu mia mbili hakuna kitu. Akimiliki dirhamu mia mbili na ukapita mwaka zikiwa naye, hutoa dirhamu tano. Zikizidi juu ya mia mbili dirhamu arobaini, hutoa dirhamu tano kwa mia mbili na dirhamu moja kwa arobaini, na hivyo hufanya kwa kila arobaini zinazozidi. Akimiliki dinari kumi za dhahabu na dirhamu mia moja za fedha, huzihesabu dinari kumi badala ya dirhamu mia moja na hutoa dirhamu tano kwa jumla yote; vivyo hivyo huhesabu dinari nne badala ya dirhamu arobaini. Hivyo huiunganisha dhahabu na fedha na fedha na dhahabu na kuzitolea zaka moja. Na Allah ndiye mjuzi zaidi."
     }
   ],
-  "n": "47"
+  "n": "47",
+  "tUr": "زکوٰۃ اور سونے چاندی کی زکوٰۃ",
+  "sumUr": "زکوٰۃ کیا ہے، کن چیزوں پر واجب ہے اور کن پر نہیں، اور سونے چاندی کا نصاب اور مقدار۔",
+  "tFr": "La zakât, et la zakât de l'or et de l'argent",
+  "sumFr": "Ce qu'est la zakât, ce sur quoi elle est due ou non, et le seuil et le taux pour l'or et l'argent.",
+  "tSw": "Zaka, na Zaka ya Dhahabu na Fedha",
+  "sumSw": "Zaka ni nini, inawajibika juu ya nini na isivyowajibika, na nisabu na kiwango cha dhahabu na fedha."
 }
