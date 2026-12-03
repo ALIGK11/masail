@@ -9,12 +9,24 @@
   "body": [
     {
       "h": "الشرط السادس: البقاعُ الَّتي تجوزُ الصَّلاةُ فِيهَا والَّتِي لاَ تَجُوزُ",
-      "hEn": "The sixth condition: places where prayer is and is not allowed"
+      "hEn": "The sixth condition: places where prayer is and is not allowed",
+      "hUr": "چھٹی شرط: وہ جگہیں جہاں نماز جائز ہے اور جہاں نہیں",
+      "hFr": "La sixième condition : lieux où la prière est permise ou non",
+      "hSw": "Sharti la sita: mahali swala inapojuzu na isipojuzu"
     },
     {
       "ar": "أَنْ يَخْتَارَ لِصَلاَتِهِ بُقْعَةً طَاهِرَةً ، وَلاَ تَكُونُ تِلْكَ الْبُقْعَةُ قَارِعَةَ الطَّرِيقَ وَلاَ مَعْطِناً لِْلإِبِلِ فَإِنَّ الصَّلاَةَ فِي قاَرِعَةِ الطَّرِيقِ وَفِي مَعْطِنِ اْلإِبِلِ مَنْهِيٌّ عَنْهَا ، وَلاَ تَجُوزُ الصَّلاَةُ فِي الأَرْضِ الْمَغْصُوبَةِ ، وَلاَ فِي مَوْضِعٍ قَدْ أَحْرَقَتْهُ النَّارُ ، مِثْلُ الْجِصِّ وَالنُّورَةِ وَالصَّارُوجِ و الرَّمَادِ وَلاَ تَجُوزُ عَلى ظَهْرِ الْكَعْبَةِ ِلأَنَّ الْمُصَلِّي عَلى ظَهْرِ الْكَعْبَةِ لَمْ يَسْتَقْبِلْ بِصَلاَتِهِ الْقِبْلَةَ .",
-      "en": "That he choose a clean spot for his prayer, and that this spot be neither the middle of a road nor a resting place of camels, for prayer in the middle of the road and where camels rest is forbidden. Prayer is not permitted on land taken by force, nor on ground that fire has burned, such as gypsum, quicklime, mortar and ashes. Nor is it permitted on top of the Kaaba, because one who prays on top of the Kaaba does not face the qibla in his prayer."
+      "en": "That he choose a clean spot for his prayer, and that this spot be neither the middle of a road nor a resting place of camels, for prayer in the middle of the road and where camels rest is forbidden. Prayer is not permitted on land taken by force, nor on ground that fire has burned, such as gypsum, quicklime, mortar and ashes. Nor is it permitted on top of the Kaaba, because one who prays on top of the Kaaba does not face the qibla in his prayer.",
+      "ur": "یہ کہ اپنی نماز کے لیے پاک جگہ چنے، اور وہ جگہ نہ راستے کا بیچ ہو اور نہ اونٹوں کے بیٹھنے کی جگہ، کیونکہ راستے کے بیچ اور اونٹوں کے باڑے میں نماز سے منع کیا گیا ہے۔ غصب کی ہوئی زمین پر نماز جائز نہیں، اور نہ ایسی جگہ پر جسے آگ نے جلایا ہو، جیسے چونا گچ، کلی کا چونا، صاروج اور راکھ۔ اور نہ کعبہ کی چھت پر جائز ہے، کیونکہ کعبہ کی چھت پر نماز پڑھنے والا اپنی نماز میں قبلہ کی طرف رخ نہیں کرتا۔",
+      "fr": "Qu'il choisisse pour sa prière un endroit pur, et que cet endroit ne soit ni le milieu d'un chemin ni un enclos où se reposent les chameaux, car la prière au milieu du chemin et dans l'enclos des chameaux est interdite. La prière n'est pas permise sur une terre usurpée, ni sur un sol que le feu a brûlé, comme le gypse, la chaux vive, le mortier et la cendre. Elle n'est pas permise non plus sur le toit de la Kaaba, car celui qui prie sur le toit de la Kaaba ne fait pas face à la qibla dans sa prière.",
+      "sw": "Achague mahali safi kwa ajili ya swala yake, na mahali hapo pasiwe katikati ya njia wala mahali pa kupumzikia ngamia, kwa sababu swala katikati ya njia na mahali pa ngamia imekatazwa. Swala haijuzu katika ardhi iliyonyang'anywa, wala mahali palipochomwa na moto, kama jasi, chokaa, saruji na majivu. Wala haijuzu juu ya paa la Al-Kaaba, kwa sababu anayeswali juu ya Al-Kaaba hakielekei kibla katika swala yake."
     }
   ],
-  "n": "38"
+  "n": "38",
+  "tUr": "نماز کہاں جائز ہے",
+  "sumUr": "چھٹی شرط: پاک جگہ، اور وہ مقامات جہاں نماز جائز نہیں۔",
+  "tFr": "Où la prière est permise",
+  "sumFr": "La sixième condition : un endroit pur, et les lieux où la prière n'est pas permise.",
+  "tSw": "Mahali Swala Inapojuzu",
+  "sumSw": "Sharti la sita: mahali safi, na mahali ambapo swala haijuzu."
 }
