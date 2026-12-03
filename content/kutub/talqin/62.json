@@ -9,28 +9,52 @@
   "body": [
     {
       "h": "ما يجب على المكلف تركه",
-      "hEn": "What the accountable person must abandon"
+      "hEn": "What the accountable person must abandon",
+      "hUr": "مکلف پر کیا چھوڑنا واجب ہے",
+      "hFr": "Ce que la personne responsable doit délaisser",
+      "hSw": "Yanayompasa mukallaf kuyaacha"
     },
     {
       "ar": "فيما يَجِبُ عَلى الْمُكَلَّفِ تَرْكُهُ مِنْ عَمَلٍ بَدَنِيٍّ وَخُلُقٍ نَفسَانِيٍّ وَأَوَّلُ ذَلِكَ الْكُفْرُ بِنِعْمَتِهِ .",
-      "en": "On what the accountable person must abandon, whether deeds of the body or traits of the soul; and first of all, unbelief and ingratitude toward His blessings."
+      "en": "On what the accountable person must abandon, whether deeds of the body or traits of the soul; and first of all, unbelief and ingratitude toward His blessings.",
+      "ur": "ان چیزوں کے بیان میں جن کا چھوڑنا مکلف پر واجب ہے، خواہ بدنی عمل ہوں یا نفسانی اخلاق؛ اور ان میں سب سے پہلے اس کی نعمت کا کفر۔",
+      "fr": "De ce que la personne responsable doit délaisser, actes du corps ou traits de l'âme ; et en premier lieu, la mécréance envers Son bienfait.",
+      "sw": "Kuhusu yanayompasa mukallaf kuyaacha, katika matendo ya mwili na tabia za nafsi; na la kwanza ni kuikufuru neema yake."
     },
     {
       "h": "كفر الشرك",
-      "hEn": "The unbelief of shirk"
+      "hEn": "The unbelief of shirk",
+      "hUr": "شرک کا کفر",
+      "hFr": "La mécréance d'associationnisme",
+      "hSw": "Kufru ya shirki"
     },
     {
       "ar": "فأَمَّا الْكُفْرُ بِاللّهِ فَهُوَ الشِّرْكُ بِاللَّهِ وَذَلِكَ كَالتَّكْذِيِبِ لِشَيْءٍ مِنْ كُتُبِ اللَّهِ الْمُنَزَّلَةِ وَكَالْتَّكْذِيبِ لِنَبِيِّ مِنْ أَنْبِيَاءِ اللَّهِ ، أَوْ رَدِّ حَرْفٍ مِنْ كُتُبِ اللَّهِ ، أَوْ إِنْكَارِ نَبِيٍّ مِنْ أَنْبِيَائِهِ ، وَكَالشَّكِ فِي وُجُودِ اللَّهِ ، وَكَالْجَهْلِ بِمَعْرِفَةِ اللّهِ وَكَالْجَهْلِ بِمَعْرِفَةِ رَسُولِهِ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ ، والْجَهْلِ بِمَعْرِفَةِ صِفَاتِ اللَّهِ تَعَالَى الْواجِبُ إِعْتِقَادُهَا مِنَ الْكَمَالاَتِ الذَّاتِيَّةِ الَّتِي لاَ يَسَعُ مُؤْمِناً الشَّكُّ فِيهَا وَلاَ الْجَهْلُ بِهَا وَكَإِنْكَارِ الْمَوْتِ أَوِ الْبَعْثِ وَالْحَشْرِ أَوِ الْحِسَابِ أَوِ الْجَنَّةِ أَوِ النَّارِ ، أَوْ إنْكَارِ حُكْمِ مِنْ أَحْكَامِ اللَّهِ الْمَنْصُوصِ عَلَيْهَا ، فَإِنَّ هَذَا كُلُّهُ وَالعِيَاذُ بِاللَّهِ شِرْكٌ .",
-      "en": "Unbelief in Allah is shirk, associating others with Allah. Examples are denying any of Allah's revealed scriptures, denying any of Allah's prophets, rejecting a single letter of Allah's scriptures, or disowning one of His prophets; doubting the existence of Allah; not knowing Allah; not knowing His Messenger Muhammad, peace and blessings be upon him; not knowing those attributes of Allah the Exalted that must be believed, the essential perfections about which no believer may doubt or be ignorant; denying death, the resurrection and the gathering, the reckoning, Paradise or the Fire; or denying any of Allah's rulings that are explicitly stated. All of this, Allah protect us, is shirk."
+      "en": "Unbelief in Allah is shirk, associating others with Allah. Examples are denying any of Allah's revealed scriptures, denying any of Allah's prophets, rejecting a single letter of Allah's scriptures, or disowning one of His prophets; doubting the existence of Allah; not knowing Allah; not knowing His Messenger Muhammad, peace and blessings be upon him; not knowing those attributes of Allah the Exalted that must be believed, the essential perfections about which no believer may doubt or be ignorant; denying death, the resurrection and the gathering, the reckoning, Paradise or the Fire; or denying any of Allah's rulings that are explicitly stated. All of this, Allah protect us, is shirk.",
+      "ur": "رہا اللہ کے ساتھ کفر، تو وہ اللہ کے ساتھ شرک ہے۔ جیسے اللہ کی نازل کردہ کتابوں میں سے کسی کو جھٹلانا، اللہ کے انبیاء میں سے کسی نبی کو جھٹلانا، اللہ کی کتابوں کا ایک حرف بھی رد کرنا، یا اس کے نبیوں میں سے کسی نبی کا انکار؛ اور جیسے اللہ کے وجود میں شک، اللہ کی معرفت سے جہالت، اس کے رسول محمد صلی اللہ علیہ وسلم کی معرفت سے جہالت، اور اللہ تعالیٰ کی ان صفات کی معرفت سے جہالت جن کا اعتقاد واجب ہے، یعنی وہ ذاتی کمالات جن میں کسی مومن کے لیے شک یا جہالت کی گنجائش نہیں؛ اور جیسے موت، یا بعث و حشر، یا حساب، یا جنت، یا دوزخ کا انکار، یا اللہ کے منصوص احکام میں سے کسی حکم کا انکار؛ پس یہ سب، اللہ کی پناہ، شرک ہے۔",
+      "fr": "La mécréance envers Allah est l'associationnisme (chirk). Ainsi : démentir l'une des Écritures révélées d'Allah, démentir l'un des prophètes d'Allah, rejeter une seule lettre des Écritures d'Allah ou renier l'un de Ses prophètes ; douter de l'existence d'Allah ; ignorer Allah ; ignorer Son Messager Muhammad, qu'Allah le bénisse et le salue ; ignorer les attributs d'Allah le Très-Haut qu'il faut croire, les perfections essentielles sur lesquelles nul croyant ne peut douter ni rester ignorant ; nier la mort, la résurrection et le rassemblement, le jugement, le Paradis ou le Feu ; ou nier l'un des statuts d'Allah explicitement établis. Tout cela, qu'Allah nous en préserve, est associationnisme.",
+      "sw": "Ama kumkufuru Allah, ni kumshirikisha Allah. Mfano wake ni kukadhibisha chochote katika vitabu vya Allah vilivyoteremshwa, kumkadhibisha nabii yeyote katika manabii wa Allah, kukataa hata herufi moja katika vitabu vya Allah, au kumkana nabii yeyote katika manabii wake; na kama kutia shaka juu ya kuwepo kwa Allah, kutomjua Allah, kutomjua Mtume wake Muhammad, rehema na amani ya Allah ziwe juu yake, na kutojua sifa za Allah Ta'ala ambazo ni wajibu kuziamini, nazo ni ukamilifu wa dhati ambao haumpi nafasi muumini kuutilia shaka wala kuujahili; na kama kukana kifo, au kufufuliwa na kukusanywa, au hesabu, au Pepo, au Moto, au kukana hukumu yoyote katika hukumu za Allah zilizotajwa wazi. Hayo yote, Allah atukinge, ni shirki."
     },
     {
       "h": "كفر النعمة",
-      "hEn": "The unbelief of ingratitude"
+      "hEn": "The unbelief of ingratitude",
+      "hUr": "نعمت کا کفر",
+      "hFr": "La mécréance d'ingratitude",
+      "hSw": "Kufru ya neema"
     },
     {
       "ar": "وَهِيَ إرْتِكَابُ شَيْءٍ مِنْ كَبَائِرِ الذُّنُوبِ مِنَ الْمَعَاصِي الظَّاهِرَةِ أَوِ الْبَاطِنَةِ .",
-      "en": "It is committing any of the major sins, whether outward sins or inward ones."
+      "en": "It is committing any of the major sins, whether outward sins or inward ones.",
+      "ur": "اور وہ ظاہری یا باطنی گناہوں میں سے کسی کبیرہ گناہ کا ارتکاب ہے۔",
+      "fr": "C'est commettre l'un des péchés majeurs, que ce soient des désobéissances apparentes ou cachées.",
+      "sw": "Nayo ni kufanya chochote katika madhambi makubwa, ya maasi ya dhahiri au ya ndani."
     }
   ],
-  "n": "62"
+  "n": "62",
+  "tUr": "شرک کا کفر اور نعمت کا کفر",
+  "sumUr": "جن چیزوں کو چھوڑنا واجب ہے: شرک کی صورتیں، اور کفرانِ نعمت یعنی ظاہری یا باطنی کبیرہ گناہوں کا ارتکاب۔",
+  "tFr": "La mécréance d'associationnisme et la mécréance d'ingratitude",
+  "sumFr": "Ce qu'il faut délaisser : les formes de l'associationnisme, et le kufr ni'ma, défini comme la commission de péchés majeurs, apparents ou cachés.",
+  "tSw": "Kufru ya Shirki na Kufru ya Neema",
+  "sumSw": "Yanayopasa kuachwa: sura za shirki, na kufru ya neema, yaani kufanya madhambi makubwa ya dhahiri au ya ndani."
 }
