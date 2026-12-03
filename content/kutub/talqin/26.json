@@ -9,12 +9,24 @@
   "body": [
     {
       "h": "صلاة المريض",
-      "hEn": "The prayer of the sick"
+      "hEn": "The prayer of the sick",
+      "hUr": "مریض کی نماز",
+      "hFr": "La prière du malade",
+      "hSw": "Swala ya mgonjwa"
     },
     {
       "ar": "وَأَمَّا الْمَرِيضُ فَلَهُ ، أِنْ يُقَصِّرَ مِنْ صَلاَتِهِ ، وَمِنْ وَظَائِفَهَا مَالاَ يُمْكِنْهُ فِعْلُهُ ، فَإِذَا لَمْ يِسْتَطِعْ التَّطَهُرَ بِالْماءِ تَيَمَمَّ وَصَلَّى قَائِماً ، وّإِذَا لَمْ يَسْتَطِعْ الْقِيَامَ صَلَّى قَاعِداً ، فَإِذَا لَمْ يَسْتَطِعِ الْقُعُودَ صَلَّى مُضْطَجِعاً عَلى يَمِينِهِ ، وَوَجْهُهُ إِلى الْقِبْلَةِ وَيُؤْمِيءُ بِرَأْسِهِ لِمَا لَمْ يَسْتَطِعْ أَنْ يَفْعَلَهُ مِنَ الرُّكُوعِ والسُّجُودِ ، وَيَقْرَأُ الصَّلاَةَ بِلِسَانِهِ ، وَإِنْ لَمْ يِسْتَطِعْ قِرَاءَتَهَا وَلاَ الإِيمَاءَ كَبَّرَ لِلْفَرْيْضَةِ خَمْسَ تَكْبِيرَاتٍ ، ثُمَّ يُسَلِّمُ بَعْدَ ذَلِكَ ، وَإِنْ لَمْ يَسْتَطِعِ التَّكْبِيرَ كَانَ مَعْذُوراً وَلاَ شَيْءَ عَلَيْهِ ْلأَنَّ اللَّهَ سُبْحَانَهُ وتَعَالَى لاَ يُكَلِّفُ نَفْساً إِلاَّ وُسْعَهَا .",
-      "en": "The sick person may reduce his prayer and its parts by whatever he is unable to do. If he cannot purify himself with water, he performs tayammum and prays standing. If he cannot stand, he prays sitting. If he cannot sit, he prays lying on his right side with his face towards the qibla, nodding his head for the bowing and prostration he cannot perform, and reciting the prayer with his tongue. If he can neither recite nor make gestures, he says five takbirs for the obligatory prayer and then gives the salam. And if he cannot even say the takbirs, he is excused and owes nothing, for Allah, glorified and exalted, does not burden any soul beyond its capacity."
+      "en": "The sick person may reduce his prayer and its parts by whatever he is unable to do. If he cannot purify himself with water, he performs tayammum and prays standing. If he cannot stand, he prays sitting. If he cannot sit, he prays lying on his right side with his face towards the qibla, nodding his head for the bowing and prostration he cannot perform, and reciting the prayer with his tongue. If he can neither recite nor make gestures, he says five takbirs for the obligatory prayer and then gives the salam. And if he cannot even say the takbirs, he is excused and owes nothing, for Allah, glorified and exalted, does not burden any soul beyond its capacity.",
+      "ur": "مریض اپنی نماز اور اس کے اجزاء میں سے جو نہ کر سکے اس میں کمی کر سکتا ہے۔ اگر پانی سے طہارت نہ کر سکے تو تیمم کرے اور کھڑے ہو کر نماز پڑھے؛ اگر کھڑا نہ ہو سکے تو بیٹھ کر پڑھے؛ اگر بیٹھ نہ سکے تو دائیں کروٹ لیٹ کر قبلہ رخ ہو کر پڑھے، اور جو رکوع اور سجدہ نہ کر سکے اس کے لیے سر سے اشارہ کرے، اور نماز زبان سے پڑھے۔ اگر نہ پڑھ سکے نہ اشارہ کر سکے تو فرض نماز کے لیے پانچ تکبیریں کہے، پھر سلام پھیرے۔ اور اگر تکبیر بھی نہ کہہ سکے تو وہ معذور ہے اور اس پر کچھ نہیں، کیونکہ اللہ سبحانہ و تعالیٰ کسی جان پر اس کی وسعت سے زیادہ بوجھ نہیں ڈالتا۔",
+      "fr": "Le malade peut réduire sa prière et ses éléments de ce qu'il est incapable d'accomplir. S'il ne peut se purifier avec l'eau, il fait le tayammum et prie debout. S'il ne peut se tenir debout, il prie assis. S'il ne peut s'asseoir, il prie couché sur le côté droit, le visage tourné vers la qibla, faisant de la tête des signes pour l'inclinaison et la prosternation qu'il ne peut accomplir, et récitant la prière avec sa langue. S'il ne peut ni réciter ni faire de signes, il prononce cinq takbirs pour la prière obligatoire, puis fait la salutation. Et s'il ne peut même pas prononcer les takbirs, il est excusé et rien ne lui incombe, car Allah, gloire à Lui, Très-Haut, n'impose à aucune âme que selon sa capacité.",
+      "sw": "Mgonjwa anaweza kupunguza katika Swala yake na sehemu zake kile asichoweza kukifanya. Asipoweza kujitwaharisha kwa maji, hutayamamu na kuswali amesimama; asipoweza kusimama, huswali amekaa; asipoweza kukaa, huswali amelala kwa ubavu wa kulia, uso wake ukielekea kibla, akiashiria kwa kichwa rukuu na sijda asizoweza kuzifanya, na kusoma Swala kwa ulimi wake. Asipoweza kusoma wala kuashiria, huleta takbira tano kwa Swala ya faradhi, kisha hutoa salamu. Na asipoweza hata kuleta takbira, yeye ana udhuru na hakuna kinachomlazimu, kwa sababu Mwenyezi Mungu, Aliyetakasika na Aliyetukuka, haikalifishi nafsi isipokuwa kwa uwezo wake."
     }
   ],
-  "n": "26"
+  "n": "26",
+  "tUr": "مریض کی نماز",
+  "sumUr": "مریض اپنی طاقت کے مطابق نماز پڑھے، اللہ کسی جان پر اس کی وسعت سے زیادہ بوجھ نہیں ڈالتا۔",
+  "tFr": "La prière du malade",
+  "sumFr": "Le malade prie selon ses capacités, car Allah n'impose à aucune âme plus qu'elle ne peut.",
+  "tSw": "Swala ya Mgonjwa",
+  "sumSw": "Mgonjwa huswali kwa kadiri ya uwezo wake, kwani Mwenyezi Mungu haikalifishi nafsi isipokuwa kwa uwezo wake."
 }

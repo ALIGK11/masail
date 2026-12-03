@@ -12,40 +12,73 @@
   "body": [
     {
       "h": "باب في صلاةُ السفر ونيةُ الجمع",
-      "hEn": "The traveller's prayer and the intention for combining"
+      "hEn": "The traveller's prayer and the intention for combining",
+      "hUr": "سفر کی نماز اور جمع کی نیت",
+      "hFr": "La prière du voyageur et l'intention du regroupement",
+      "hSw": "Swala ya safari na nia ya kujumuisha"
     },
     {
       "ar": "إِذَا كنت مُسَافِراً وَجَبَ عَلَيْكَ أَنْ تَقْصِرَ مِنْ صَلاَةِ الظّهْرِ والْعَصْرِ والعِشَاءِ الآخِرَةِ رَكْعَتَيْنِ رَكْعَتَيْنِ ، فَتُصَلِّي الظُّهْرَ رَكْعَتَيْنِ والعَصْرَ رَكْعَتَيْنِ والعِشَاءَ الآخِرَةِ رَكْعَتَيْنِ فإِذَا شِئْتَ صَلَّيْتَ كَلَّ صَلاَةٍ مِنْ هَذِهِ الصَّلَوَاتِ فِي وَقْتِهَا .",
-      "en": "When you are travelling, you must shorten the Zuhr, Asr and later evening prayers to two units each: you pray Zuhr in two units, Asr in two and Isha in two. If you wish, you may pray each of these prayers in its own time."
+      "en": "When you are travelling, you must shorten the Zuhr, Asr and later evening prayers to two units each: you pray Zuhr in two units, Asr in two and Isha in two. If you wish, you may pray each of these prayers in its own time.",
+      "ur": "جب تم مسافر ہو تو تم پر لازم ہے کہ ظہر، عصر اور عشاء کی نماز دو دو رکعت قصر کرو: ظہر دو رکعت، عصر دو رکعت اور عشاء دو رکعت پڑھو۔ اور چاہو تو ان میں سے ہر نماز اس کے اپنے وقت میں پڑھو۔",
+      "fr": "Lorsque tu es en voyage, tu dois raccourcir les prières de Zuhr, de Asr et du soir à deux unités chacune : tu pries Zuhr en deux unités, Asr en deux et Isha en deux. Si tu le veux, tu peux prier chacune de ces prières en son temps.",
+      "sw": "Ukiwa msafiri, ni lazima upunguze Swala ya Adhuhuri, Alasiri na Isha kuwa rakaa mbili mbili: unaswali Adhuhuri rakaa mbili, Alasiri rakaa mbili na Isha rakaa mbili. Ukipenda, unaweza kuswali kila mojawapo ya Swala hizi kwa wakati wake."
     },
     {
       "ar": "وَإِنْ شِئْتَ جَمَعْتَ بَيْنَ الظُّهْرِ والْعَصْرِ في وَقْتٍ واحِدٍ ، وبَيْنَ الْمَغْرِبِ والعِشَاءِ الآخِرَةِ في وَقْتٍ وَاحِدٍ ، وَأنْتَ مُخَيَّرٌ فِي تأْخِيرِ الأُولى إلى وَقْتِ الثَّانِيَةِ ، وفي تَقْدِيمِ الثَّانِيَةِ إِلى وَقْتِ الأُولى .",
-      "en": "Or, if you wish, you may combine Zuhr and Asr at one time, and Maghrib and the later evening prayer at one time. You are free either to delay the first to the time of the second or to bring the second forward to the time of the first."
+      "en": "Or, if you wish, you may combine Zuhr and Asr at one time, and Maghrib and the later evening prayer at one time. You are free either to delay the first to the time of the second or to bring the second forward to the time of the first.",
+      "ur": "اور چاہو تو ظہر اور عصر کو ایک وقت میں، اور مغرب اور عشاء کو ایک وقت میں جمع کر لو۔ تمہیں اختیار ہے کہ پہلی کو دوسری کے وقت تک مؤخر کرو یا دوسری کو پہلی کے وقت میں مقدم کرو۔",
+      "fr": "Ou, si tu le veux, tu peux regrouper Zuhr et Asr en un seul temps, et Maghrib et la prière du soir en un seul temps. Tu as le choix de retarder la première jusqu'au temps de la seconde, ou d'avancer la seconde au temps de la première.",
+      "sw": "Na ukipenda, unaweza kujumuisha Adhuhuri na Alasiri katika wakati mmoja, na Magharibi na Isha katika wakati mmoja. Una hiyari ya kuichelewesha ya kwanza mpaka wakati wa ya pili, au kuitanguliza ya pili katika wakati wa ya kwanza."
     },
     {
       "h": "نيةُ صلاة السفر",
-      "hEn": "The intention for the traveller's prayer"
+      "hEn": "The intention for the traveller's prayer",
+      "hUr": "سفر کی نماز کی نیت",
+      "hFr": "L'intention de la prière du voyageur",
+      "hSw": "Nia ya Swala ya safari"
     },
     {
       "ar": "فَإِنْ صَلَّيْتَ كُلَّ وَاحِدَةٍ في وَقْتِهَا قُلْتَ : أُصَلِّي لِلّهِ فَرِيضَةَ الظُّهْرِ أَوِ الْعَصْرِ أَوِ الْعِشَاءِ الآخِرَةِ رَكْعَتَيْنِ قَصْراً صَلاَةَ سَفَرٍ ، وَيُسْتَحَبُّ لَكَ أَنْ تُصَلِّي بَعْدَهَا السُّنَنَ والنَّوَافِلَ الَّتِي كُنْتَ تُصَلِّيَهَا فِي الْحَضَرِ ، وَإِنْ تَرَكْتَهَا في السَّفَرِ فَلاَ بَأْسَ إِلاَّ سُنَّةَ الْمَغْرِبِ فَيَنْبَغِي أَنْ لاَ تُتْرَكَ إِلاَّ لِحَالِ الْجَمْعِ بِينَ الصَّلاَتَيْنَ .",
-      "en": "If you pray each one in its own time, you say: \"I pray to Allah the obligatory Zuhr (or Asr, or later evening) prayer, two units shortened, as a traveller's prayer.\" It is recommended that afterwards you pray the sunna and voluntary prayers you used to pray at home; if you leave them while travelling there is no harm, except for the sunna of Maghrib, which should not be left unless you are combining the two prayers."
+      "en": "If you pray each one in its own time, you say: \"I pray to Allah the obligatory Zuhr (or Asr, or later evening) prayer, two units shortened, as a traveller's prayer.\" It is recommended that afterwards you pray the sunna and voluntary prayers you used to pray at home; if you leave them while travelling there is no harm, except for the sunna of Maghrib, which should not be left unless you are combining the two prayers.",
+      "ur": "اگر تم ہر نماز اس کے وقت میں پڑھو تو یوں کہو: \"میں اللہ کے لیے ظہر (یا عصر یا عشاء) کی فرض نماز دو رکعت قصر، سفر کی نماز پڑھتا ہوں۔\" اور تمہارے لیے مستحب ہے کہ اس کے بعد وہ سنتیں اور نوافل پڑھو جو گھر پر پڑھا کرتے تھے؛ اور اگر سفر میں انہیں چھوڑ دو تو کوئی حرج نہیں، سوائے مغرب کی سنت کے، کہ اسے دو نمازیں جمع کرنے کی حالت کے سوا نہیں چھوڑنا چاہیے۔",
+      "fr": "Si tu pries chacune en son temps, tu dis : « Je prie pour Allah la prière obligatoire de Zuhr (ou de Asr, ou du soir), deux unités raccourcies, en prière de voyage. » Il t'est recommandé de prier ensuite les prières sunna et surérogatoires que tu priais chez toi ; si tu les délaisses en voyage, il n'y a pas de mal, sauf la sunna de Maghrib, qu'il ne convient de délaisser que lorsqu'on regroupe les deux prières.",
+      "sw": "Ukiswali kila moja kwa wakati wake, sema: \"Naswali kwa ajili ya Allah faradhi ya Adhuhuri (au Alasiri, au Isha) rakaa mbili kwa kupunguza, Swala ya safari.\" Inapendeza uswali baada yake sunna na nafila ulizokuwa ukiziswali nyumbani; na ukiziacha safarini hakuna ubaya, isipokuwa sunna ya Magharibi, ambayo haifai kuachwa isipokuwa katika hali ya kujumuisha Swala mbili."
     },
     {
       "h": "الجمع",
-      "hEn": "Combining prayers"
+      "hEn": "Combining prayers",
+      "hUr": "جمع",
+      "hFr": "Le regroupement",
+      "hSw": "Kujumuisha"
     },
     {
       "ar": "وَإِنْ جَمَعْتَ قُلْتَ أُصَلِّي لِلّهِ تَعَالَى : فَرِيضَةَ الظُّهْرِ رَكْعَتَيْنِ :وَأُصَلِّي فَرِيضَةَ الْعَصْرِِ رَكْعَتَيْنِ أُصَلِّيهِمَا جَمْعاً صَلاَتيْ سَفَرٍ ، فَإِذَا صَلَّيْتَ رَكْعَتَيِ الظُّهْرِ سَلَّمْتَ ، ثُمَّ قُمْ لِفَرِيضَةِ الْعَصْرِ بِإِقَامَةٍ وَتَوْجِيهٍ وَإِحْرَامٍ ، وَلَكَ أَنْ تَجْمَعَ مَعَ الْعِشَاءَيْنِ الْوَتْرَ فَتُصَلِّيهِ مَعَهُمَا في وَقْتِ الأُولى ، فَإِنْ شِئْتَ صَلَّيْتَهُ مَعَهُمَا رَكْعَةً ، وإِنْ شِئْتَ صَلَّيْتَهُ ثَلاثاً ، وَلَكَ أَنْ تُؤَخِّرَهُ إِلى وَقْتِ الْعِشَاءَ الآخِرَةِ أَوْ إلى مَا بْعَدَ ذَلِكَ مِنَ الْوَقْتِ مَا لَمْ يَطْلُعِ الْفَجْرُ .",
-      "en": "If you combine, you say: \"I pray to Allah, exalted is He, the obligatory Zuhr prayer of two units, and I pray the obligatory Asr prayer of two units, praying them combined as a traveller's prayers.\" When you have prayed the two units of Zuhr you give the salam, then stand for the obligatory Asr with an iqama, the opening supplication and the opening takbir. You may also join the witr to the two evening prayers, praying it with them at the time of the first, as a single unit or, if you wish, as three. Or you may delay it to the time of the later evening prayer, or later still, so long as dawn has not broken."
+      "en": "If you combine, you say: \"I pray to Allah, exalted is He, the obligatory Zuhr prayer of two units, and I pray the obligatory Asr prayer of two units, praying them combined as a traveller's prayers.\" When you have prayed the two units of Zuhr you give the salam, then stand for the obligatory Asr with an iqama, the opening supplication and the opening takbir. You may also join the witr to the two evening prayers, praying it with them at the time of the first, as a single unit or, if you wish, as three. Or you may delay it to the time of the later evening prayer, or later still, so long as dawn has not broken.",
+      "ur": "اور اگر جمع کرو تو یوں کہو: \"میں اللہ تعالیٰ کے لیے ظہر کی فرض نماز دو رکعت، اور عصر کی فرض نماز دو رکعت پڑھتا ہوں، دونوں کو سفر کی نمازوں کے طور پر جمع کر کے۔\" جب ظہر کی دو رکعتیں پڑھ لو تو سلام پھیرو، پھر عصر کی فرض نماز کے لیے اقامت، دعائے توجیہ اور تکبیرِ تحریمہ کے ساتھ کھڑے ہو جاؤ۔ اور تم وتر کو بھی مغرب اور عشاء کے ساتھ جمع کر سکتے ہو، کہ پہلی نماز کے وقت میں ان کے ساتھ پڑھ لو، چاہو تو ایک رکعت اور چاہو تو تین رکعت۔ اور تم اسے عشاء کے وقت تک یا اس کے بعد تک مؤخر بھی کر سکتے ہو، جب تک فجر طلوع نہ ہو۔",
+      "fr": "Si tu regroupes, tu dis : « Je prie pour Allah, Très-Haut, la prière obligatoire de Zuhr, deux unités, et je prie la prière obligatoire de Asr, deux unités ; je les prie regroupées, en prières de voyage. » Après avoir prié les deux unités de Zuhr, tu fais la salutation, puis tu te lèves pour la prière obligatoire de Asr avec l'iqama, l'invocation d'ouverture et le takbir d'ouverture. Tu peux aussi joindre le witr aux deux prières du soir et le prier avec elles au temps de la première, en une unité ou, si tu le veux, en trois. Tu peux aussi le retarder au temps de la prière du soir ou plus tard encore, tant que l'aube ne s'est pas levée.",
+      "sw": "Na ukijumuisha, sema: \"Naswali kwa ajili ya Allah Aliyetukuka faradhi ya Adhuhuri rakaa mbili, na naswali faradhi ya Alasiri rakaa mbili, nikiziswali kwa kujumuisha kama Swala za safari.\" Ukishaswali rakaa mbili za Adhuhuri, toa salamu, kisha simama kwa faradhi ya Alasiri kwa iqama, dua ya kufungulia na takbira ya kuhirimia. Unaweza pia kujumuisha Witri pamoja na Swala mbili za usiku, ukaiswali pamoja nazo katika wakati wa ya kwanza, ukipenda rakaa moja na ukipenda tatu. Na unaweza kuichelewesha mpaka wakati wa Isha au baada ya hapo, maadamu alfajiri haijachomoza."
     },
     {
       "ar": "وَتَقُولُ إِذَا جَمَعْتَ بَيْنَ الْمغْرِبِ والْعَتَمَةِ والوَتْرِ : أُصَلِّي لِلّهِ تَعَالَى فَرِيضَةَ المْغرِبِ ثَلاَثَ رَكَعَاتٍ ، وأُصَلِّي فَرِيضَةَ صَلاَةِ الْعِشَاءِ الآخِرَة رَكْعَتَيْنِ ، وَأُصَلِّي الْوَتْرَ الوَاجِبَ رَكْعَةً أَوْ ثَلاَثَ رَكَعَاتٍ أُصَلِّيهُنَّ جَمْعاً صَلَواتِ سَفَرٍ ، فَإِذَا سَلَّمْتَ مِنْ فَرِيضَةِ الْمَغْرِبِ قُمْتَ إلى فَرِيضَةِ الْعِشَاءِ الآخِرَةِ بِإِقَامَةٍ ، وَتَوْجِيهٍ ، وَإِحرامٍ ، فَإِذَا سَلَّمْتَ مِنْ فَرِيضَةِ الْعِشَاءِ الآخِرَةِ قُمْتَ إِلى الْوَتْرِ بِلاَ إِقَامَةٍ فَتُوَجِّهُ وَتُحْرِمُ .",
-      "en": "When you combine Maghrib, the later evening prayer and witr, you say: \"I pray to Allah, exalted is He, the obligatory Maghrib prayer of three units, and I pray the obligatory later evening prayer of two units, and I pray the obligatory witr of one unit (or three), praying them combined as a traveller's prayers.\" When you have given the salam from Maghrib, you rise for the later evening prayer with an iqama, the opening supplication and the opening takbir. When you have given the salam from that, you rise for the witr without an iqama, and say the opening supplication and the opening takbir."
+      "en": "When you combine Maghrib, the later evening prayer and witr, you say: \"I pray to Allah, exalted is He, the obligatory Maghrib prayer of three units, and I pray the obligatory later evening prayer of two units, and I pray the obligatory witr of one unit (or three), praying them combined as a traveller's prayers.\" When you have given the salam from Maghrib, you rise for the later evening prayer with an iqama, the opening supplication and the opening takbir. When you have given the salam from that, you rise for the witr without an iqama, and say the opening supplication and the opening takbir.",
+      "ur": "اور جب مغرب، عشاء اور وتر کو جمع کرو تو کہو: \"میں اللہ تعالیٰ کے لیے مغرب کی فرض نماز تین رکعت، اور عشاء کی فرض نماز دو رکعت، اور واجب وتر ایک رکعت یا تین رکعت پڑھتا ہوں، انہیں سفر کی نمازوں کے طور پر جمع کر کے۔\" جب مغرب کی فرض نماز سے سلام پھیرو تو عشاء کی فرض نماز کے لیے اقامت، دعائے توجیہ اور تکبیرِ تحریمہ کے ساتھ کھڑے ہو جاؤ، اور جب عشاء سے سلام پھیرو تو وتر کے لیے بغیر اقامت کے کھڑے ہو جاؤ، اور دعائے توجیہ پڑھ کر تکبیرِ تحریمہ کہو۔",
+      "fr": "Lorsque tu regroupes Maghrib, la prière du soir et le witr, tu dis : « Je prie pour Allah, Très-Haut, la prière obligatoire de Maghrib, trois unités, et je prie la prière obligatoire du soir, deux unités, et je prie le witr obligatoire, une unité ou trois ; je les prie regroupées, en prières de voyage. » Après la salutation de Maghrib, tu te lèves pour la prière du soir avec l'iqama, l'invocation d'ouverture et le takbir d'ouverture ; après la salutation de celle-ci, tu te lèves pour le witr sans iqama, et tu dis l'invocation d'ouverture et le takbir d'ouverture.",
+      "sw": "Na ukijumuisha Magharibi, Isha na Witri, sema: \"Naswali kwa ajili ya Allah Aliyetukuka faradhi ya Magharibi rakaa tatu, na naswali faradhi ya Isha rakaa mbili, na naswali Witri ya wajibu rakaa moja au tatu, nikiziswali kwa kujumuisha kama Swala za safari.\" Ukitoa salamu ya faradhi ya Magharibi, simama kwa faradhi ya Isha kwa iqama, dua ya kufungulia na takbira ya kuhirimia; na ukitoa salamu ya Isha, simama kwa Witri bila iqama, usome dua ya kufungulia na kuhirimia."
     },
     {
       "ar": "وَكَذَلِكَ السُّنَنُ كُلُّهَا لاَ تَحْتَاجُ إِلى إِقَامَةٍ ، وَكَذَلِكَ النَّوَافِلُ والتَّطَوُّعَاتُ .",
-      "en": "Likewise, none of the sunna prayers needs an iqama, nor do the voluntary and supererogatory prayers."
+      "en": "Likewise, none of the sunna prayers needs an iqama, nor do the voluntary and supererogatory prayers.",
+      "ur": "اسی طرح تمام سنتوں کے لیے اقامت کی ضرورت نہیں، اور نہ ہی نوافل اور تطوعات کے لیے۔",
+      "fr": "De même, aucune des prières sunna n'a besoin d'iqama, ni les prières surérogatoires et volontaires.",
+      "sw": "Vivyo hivyo, sunna zote hazihitaji iqama, wala nafila na Swala za kujitolea."
     }
   ],
-  "n": "24"
+  "n": "24",
+  "tUr": "مسافر کی نماز اور جمع",
+  "sumUr": "سفر میں نماز قصر کرنا، دو نمازیں جمع کرنا، اور ان کی نیت۔",
+  "tFr": "La prière du voyageur et le regroupement",
+  "sumFr": "Raccourcir les prières en voyage, regrouper deux prières, et l'intention de chacune.",
+  "tSw": "Swala ya Msafiri na Kujumuisha",
+  "sumSw": "Kupunguza Swala safarini, kujumuisha Swala mbili, na nia ya kila moja."
 }

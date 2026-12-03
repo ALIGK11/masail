@@ -9,36 +9,66 @@
   "body": [
     {
       "h": "ما لا يجوز قصرُه من الصلوات وما يجوز",
-      "hEn": "Prayers that may not be shortened"
+      "hEn": "Prayers that may not be shortened",
+      "hUr": "وہ نمازیں جن کا قصر جائز نہیں",
+      "hFr": "Les prières qui ne peuvent être raccourcies",
+      "hSw": "Swala zisizojuzu kupunguzwa"
     },
     {
       "ar": "وَلاَ يجُوزُ قَصْرُ شَيْءٍ مِنْ فَرِيضَةِ الْمِغْرِبِ ، وَلاَ مِنْ فَرِيضَةِ الْفَجْرِ ، إِلاَّ لِخَوْفٍ أِوْ مَرَضٍ لاَ تَسْتَطِيعُ مَعَهُ عَلى تَمَامِها ، فَأَمَّا صَلاَةُ الْخَوْفِ فَهِيَ على أنْواعٍ :",
-      "en": "Nothing may be shortened from the obligatory Maghrib or Fajr prayers, except in fear, or in an illness that leaves you unable to complete them. The prayer of fear is of several kinds:"
+      "en": "Nothing may be shortened from the obligatory Maghrib or Fajr prayers, except in fear, or in an illness that leaves you unable to complete them. The prayer of fear is of several kinds:",
+      "ur": "مغرب کی فرض نماز اور فجر کی فرض نماز میں کچھ بھی قصر کرنا جائز نہیں، سوائے خوف کے، یا ایسی بیماری کے جس میں تم انہیں پورا نہ کر سکو۔ اور خوف کی نماز کی کئی قسمیں ہیں:",
+      "fr": "Rien ne peut être raccourci de la prière obligatoire de Maghrib ni de celle de Fajr, sauf en cas de peur, ou de maladie qui t'empêche de les accomplir entièrement. La prière de la peur est de plusieurs sortes :",
+      "sw": "Haijuzu kupunguza chochote katika faradhi ya Magharibi wala faradhi ya Alfajiri, isipokuwa kwa khofu, au ugonjwa usioweza kuzikamilisha nao. Ama Swala ya khofu, ina aina kadhaa:"
     },
     {
       "h": "صلاة المواقفة",
-      "hEn": "Prayer when facing the enemy"
+      "hEn": "Prayer when facing the enemy",
+      "hUr": "آمنے سامنے کی نماز",
+      "hFr": "La prière face à l'ennemi",
+      "hSw": "Swala ya kukabiliana na adui"
     },
     {
       "ar": "النوع الأول :صَلاَةُ الْمُواقَفَةِ : وَهِيَ أَنْ يُوَاقِفَ وَاحِدٌ مِنَ الزَّحْفَيْنِ الآخَرَ ، وَصِفَتُهَا أَنْ يَقَوْمَ الإِمَامُ وَيَنْقَسِمَ الزَّحْفُ إِلى طَائِفَتَيْنِ فَتُصَلِّي طَائِفَةٌ مِنْهُمَا خَلْفَ الإِمَامِ رَكْعَةً ثُمَّ تَنْصَرِفُ وَتُوَاجِهُ الْعَدُوَّ ، وَتَأْتِيَ الطَّائِفَةُ اْلأُخرَى فَيُصَلِّيَ بِهِمُ الإِمَامُ الرَّكْعَةَ الثَّانِيَةَ ثُمَّ يُسَلِّمُ فَتُسَلِّمُ الطَّائِفَتَانِ مَعاً ، فَيَكُونُ رَكْعَتَانِ لِلإِمَامِ وَلُكُلِّ طَائِفَةٍ رَكْعَةٌ ، وَلَيْسَ عَلى الَّذِينَ هُمْ في وَجهِ الْعَدُّوِّ تَحِيَّاتٌ وَلاَ تَشَهُّدٌ، وَلكِنْ إِذَا سَلَّمَ الإِمَامُ سَلَّمَ الجَمِيعُ مَعاً ، وَهِيَ في الْمَغْرِبِ وَغَيْرِهَا والْحَضَرِ والسَّفَرِ سَوَاءٌ .",
-      "en": "The first kind is the prayer of standing face to face, when two armies confront each other. The imam stands and the army divides into two groups. One group prays one unit behind the imam, then withdraws to face the enemy; the other group comes, and the imam leads them in the second unit, then gives the salam, and both groups give the salam together. So the imam prays two units and each group one. Those facing the enemy recite neither the greetings nor the tashahhud, but when the imam gives the salam, all give it together. It is the same in Maghrib and the other prayers, at home and on a journey."
+      "en": "The first kind is the prayer of standing face to face, when two armies confront each other. The imam stands and the army divides into two groups. One group prays one unit behind the imam, then withdraws to face the enemy; the other group comes, and the imam leads them in the second unit, then gives the salam, and both groups give the salam together. So the imam prays two units and each group one. Those facing the enemy recite neither the greetings nor the tashahhud, but when the imam gives the salam, all give it together. It is the same in Maghrib and the other prayers, at home and on a journey.",
+      "ur": "پہلی قسم: آمنے سامنے کی نماز (صلاۃ المواقفہ)، جب دو لشکر ایک دوسرے کے مقابل کھڑے ہوں۔ اس کا طریقہ یہ ہے کہ امام کھڑا ہو اور لشکر دو گروہوں میں بٹ جائے۔ ایک گروہ امام کے پیچھے ایک رکعت پڑھے، پھر ہٹ کر دشمن کے سامنے جا کھڑا ہو؛ اور دوسرا گروہ آئے تو امام انہیں دوسری رکعت پڑھائے، پھر سلام پھیرے اور دونوں گروہ ایک ساتھ سلام پھیریں۔ یوں امام کی دو رکعتیں اور ہر گروہ کی ایک رکعت ہوگی۔ جو دشمن کے سامنے ہیں ان پر نہ التحیات ہے نہ تشہد، لیکن جب امام سلام پھیرے تو سب ایک ساتھ سلام پھیریں۔ یہ مغرب اور دوسری نمازوں میں، اور گھر اور سفر میں، یکساں ہے۔",
+      "fr": "La première sorte est la prière face à face (al-muwaqafa), lorsque deux armées se font face. L'imam se tient debout et l'armée se divise en deux groupes. Un groupe prie une unité derrière l'imam, puis se retire pour faire face à l'ennemi ; l'autre groupe vient, et l'imam lui fait prier la deuxième unité, puis fait la salutation, et les deux groupes la font ensemble. L'imam prie ainsi deux unités et chaque groupe une. Ceux qui font face à l'ennemi ne récitent ni les salutations ni le tashahhud, mais lorsque l'imam fait la salutation, tous la font ensemble. Il en va de même pour Maghrib et les autres prières, chez soi comme en voyage.",
+      "sw": "Aina ya kwanza: Swala ya kukabiliana (al-muwaqafa), majeshi mawili yanapokabiliana. Namna yake ni kwamba imamu husimama na jeshi hugawanyika makundi mawili. Kundi moja huswali rakaa moja nyuma ya imamu, kisha huondoka kwenda kumkabili adui; na kundi jingine huja, imamu huwaswalisha rakaa ya pili, kisha hutoa salamu na makundi yote mawili hutoa salamu pamoja. Hivyo imamu huwa na rakaa mbili na kila kundi rakaa moja. Walio mbele ya adui hawana Attahiyyat wala tashahhudi, lakini imamu anapotoa salamu wote hutoa salamu pamoja. Hii ni sawa katika Magharibi na Swala nyingine, nyumbani na safarini."
     },
     {
       "h": "صلاةُ الْمُسَايَفَةُ",
-      "hEn": "Prayer in the thick of battle"
+      "hEn": "Prayer in the thick of battle",
+      "hUr": "تلواروں کے ٹکراؤ میں نماز",
+      "hFr": "La prière au cœur du combat",
+      "hSw": "Swala katikati ya mapigano"
     },
     {
       "ar": "النوع الثاني : صَلاةُ الْمُسَايَفَةُ ، وََذَلِكَ أَنْ يَتَداخَلَ الزَّحْفَانِ بِالسُّيُوفِ أَوْ نَحْوَهَا مِنَ اْلأَسْلِحَةِ ، فَلاَ يَجِدُ كُلُّ وَاحِدِ مِنْهُمُ انْفِكَاكاً مِنْ عَدُوِّهِ حَتَّى يُصَلِّي ، فَإِنَّهُ إِنْ لَمْ يُمْكِنْهُ أَنْ يُصَلِّي بالْفِعْلِ وَلاَ بِاْلإِيمَاءِ كَبَّرَ لِكُلِّ فَرِيضَةٍ خَمْسَ تَكْبِيرَاتٍ ، وَكَانَ ذَلِكَ مُجْزِياً عَنْهُ .",
-      "en": "The second kind is the prayer in the clash of swords, when the two armies are locked together with swords or similar weapons and none of them can break free from his enemy long enough to pray. If he cannot pray with actions, or even by gestures, he says five takbirs for each obligatory prayer, and that suffices him."
+      "en": "The second kind is the prayer in the clash of swords, when the two armies are locked together with swords or similar weapons and none of them can break free from his enemy long enough to pray. If he cannot pray with actions, or even by gestures, he says five takbirs for each obligatory prayer, and that suffices him.",
+      "ur": "دوسری قسم: تلواروں کے ٹکراؤ کی نماز (صلاۃ المسایفہ)، جب دونوں لشکر تلواروں یا اسی طرح کے ہتھیاروں کے ساتھ گتھم گتھا ہوں اور کسی کو اپنے دشمن سے چھٹکارا نہ ملے کہ نماز پڑھ سکے۔ اگر وہ نہ عمل سے نماز پڑھ سکے نہ اشارے سے، تو ہر فرض نماز کے لیے پانچ تکبیریں کہہ دے، اور یہ اس کی طرف سے کافی ہے۔",
+      "fr": "La deuxième sorte est la prière dans la mêlée des sabres (al-musayafa), lorsque les deux armées sont aux prises avec des sabres ou des armes semblables et qu'aucun ne peut se dégager de son ennemi pour prier. S'il ne peut prier ni par les gestes de la prière ni même par signes, il prononce cinq takbirs pour chaque prière obligatoire, et cela lui suffit.",
+      "sw": "Aina ya pili: Swala ya mapigano ya panga (al-musayafa), majeshi mawili yanapoingiliana kwa panga au silaha nyingine kama hizo, na hakuna anayepata nafasi ya kujinasua na adui wake ili aswali. Asipoweza kuswali kwa vitendo wala kwa ishara, huleta takbira tano kwa kila Swala ya faradhi, na hiyo inamtosheleza."
     },
     {
       "h": "صلاة مطلق الخوف",
-      "hEn": "Prayer in general fear"
+      "hEn": "Prayer in general fear",
+      "hUr": "عام خوف کی نماز",
+      "hFr": "La prière en état de peur générale",
+      "hSw": "Swala ya khofu ya jumla"
     },
     {
       "ar": "النوع الثالث : صَلاَةُ مُطْلَقُ الْخَوْفِ ، وَذَلِكَ أَنْ يَشْتَدَّ الْخَوْفُ في مُقَابَلَةِ الْعَدُوِّ ، أَوْ مُدَاخَلَتِهِ ، أَوْ غَيْرِ ذَلِكَ وَلَمْ يُمْكِنْهُمْ أَنْ يُصَلُّوا صَلاَةَ الْمُوَاقَفَةِ ، فَإِنَّهُمْ يُصَلُّونَ كَيْفَ مَا أَمْكَنَهُم كَمَا قَالَ اللّهُ تَعَالَى : ( فَإِنْ خِفْتُمْ فَرِجَالاً أَوْ رُكْبَاناً ) وَحَيْثُمَا تَوَجَّهَتْ بِهِ رَاحِلَتُهُ ، والْخَائِفُ عَلى دَمِهِ وَمَالِهِ ، يَجُوزُ لَهُ أَنْ يُقَصِّرَ مِنْ صَلاَتِهِ عَلى قَدَرِ مَا وَجَدَ وَيُقَصِّرَ مِنْ وَظَائِفَهَا مَا لَمْ يُمْكِنْهُ أَنْ يَأْتِي بِهِ ، وَيُقَصِّرَ مِنْ نَفْسِ صَلاَتِهِ مَا لَمْ يُمْكِنْهُ مِنْهَا مِنَ الرُّكُوعِ والسُّجُودِ إِلى الإِيمَاءِ قَائِماً ، وَمِنَ الْقِيَامِ إِلى الإِيمَاءِ قَاعِداً أَوْ رَاكِباً عَلى دَابَّتِهِ مُتَوَجِّهاً إِلى سَبِيلِهِ .",
-      "en": "The third kind is the prayer in general fear, when fear grows intense, whether facing the enemy, in their midst, or in some other way, and they cannot pray the prayer of standing face to face. They pray however they are able, as Allah, exalted is He, says: \"If you are in fear, then pray on foot or riding,\" in whatever direction one's mount carries him. Whoever fears for his life or his property may shorten his prayer as his situation requires: he leaves out those parts of it he cannot perform, and reduces what he cannot do of the prayer itself, so that bowing and prostration become gestures while standing, and standing becomes gestures while sitting, or while riding his mount in the direction he is travelling."
+      "en": "The third kind is the prayer in general fear, when fear grows intense, whether facing the enemy, in their midst, or in some other way, and they cannot pray the prayer of standing face to face. They pray however they are able, as Allah, exalted is He, says: \"If you are in fear, then pray on foot or riding,\" in whatever direction one's mount carries him. Whoever fears for his life or his property may shorten his prayer as his situation requires: he leaves out those parts of it he cannot perform, and reduces what he cannot do of the prayer itself, so that bowing and prostration become gestures while standing, and standing becomes gestures while sitting, or while riding his mount in the direction he is travelling.",
+      "ur": "تیسری قسم: عام خوف کی نماز، جب دشمن کے مقابلے میں، یا اس کے بیچ میں، یا کسی اور طرح خوف شدید ہو جائے اور وہ آمنے سامنے کی نماز نہ پڑھ سکیں، تو جیسے ممکن ہو نماز پڑھیں، جیسا کہ اللہ تعالیٰ نے فرمایا: \"پس اگر تمہیں خوف ہو تو پیدل یا سوار (نماز پڑھ لو)\"، جدھر بھی اس کی سواری اسے لے جائے۔ جسے اپنی جان یا مال کا خوف ہو وہ اپنی حالت کے مطابق نماز میں کمی کر سکتا ہے: اس کے جن حصوں کو ادا نہ کر سکے انہیں چھوڑ دے، اور خود نماز میں سے جو نہ کر سکے اس میں کمی کرے، رکوع اور سجدے کی جگہ کھڑے کھڑے اشارہ کرے، اور قیام کی جگہ بیٹھ کر یا اپنی سواری پر اپنے راستے کی طرف رخ کیے اشارہ کرے۔",
+      "fr": "La troisième sorte est la prière de la peur en général, lorsque la peur devient intense, face à l'ennemi, au milieu de lui ou autrement, et qu'ils ne peuvent accomplir la prière face à face. Ils prient alors comme ils le peuvent, ainsi qu'Allah, Très-Haut, l'a dit : « Si vous craignez, priez à pied ou sur vos montures », dans la direction où sa monture l'emporte. Celui qui craint pour sa vie ou ses biens peut réduire sa prière selon sa situation : il en omet les éléments qu'il ne peut accomplir, et réduit de la prière elle-même ce qu'il ne peut faire, l'inclinaison et la prosternation devenant des signes faits debout, et la station debout des signes faits assis ou sur sa monture, tourné vers son chemin.",
+      "sw": "Aina ya tatu: Swala ya khofu ya jumla, khofu inapozidi wakati wa kumkabili adui, au kuingiliana naye, au vinginevyo, na hawawezi kuswali Swala ya kukabiliana. Huswali kwa namna yoyote wanavyoweza, kama alivyosema Allah Aliyetukuka: \"Na mkiwa na khofu, basi (swalini) mkitembea au mkipanda\", kuelekea popote kipando chake kinapomwelekeza. Anayehofia nafsi yake au mali yake anaweza kupunguza Swala yake kwa kadiri ya hali yake: huacha sehemu zake asizoweza kuzitekeleza, na hupunguza katika Swala yenyewe asichokiweza, rukuu na sijda zikawa ishara akiwa amesimama, na kusimama kukawa ishara akiwa amekaa au amepanda kipando chake akielekea njia yake."
     }
   ],
-  "n": "25"
+  "n": "25",
+  "tUr": "خوف کی نماز",
+  "sumUr": "کون سی نمازیں قصر نہیں ہوتیں، اور خوف کی نماز کی تین قسمیں۔",
+  "tFr": "La prière en état de peur",
+  "sumFr": "Les prières qui ne se raccourcissent pas, et les trois formes de la prière de la peur.",
+  "tSw": "Swala ya Khofu",
+  "sumSw": "Swala zisizopunguzwa, na aina tatu za Swala ya khofu."
 }
