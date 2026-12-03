@@ -9,16 +9,31 @@
   "body": [
     {
       "h": "الصوم المحرّم والمكروه والمستحب",
-      "hEn": "Forbidden, disliked and recommended fasts"
+      "hEn": "Forbidden, disliked and recommended fasts",
+      "hUr": "حرام، مکروہ اور مستحب روزے",
+      "hFr": "Jeûnes interdits, déconseillés et recommandés",
+      "hSw": "Saumu iliyoharamishwa, inayochukiza na inayopendeza"
     },
     {
       "ar": "الصومُ المحرمُ والمكروهُ : وَيَحْرُمُ صِيَامُ الْعِيدَيْنِ ، وِيُكْرَهُ صِيَامُ أَيَّامِ التَّشْرِيقِ ، وَيَوْمُ الشَّكِّ ، وَقِيلَ إِنَّ صِيَامَ يَوْمِ الشَّكِّ حَرَامٌ .",
-      "en": "Forbidden and disliked fasts. Fasting on the two Eids is forbidden. Fasting on the days of tashriq after the Eid of sacrifice, and on the day of doubt, is disliked; and some say fasting on the day of doubt is forbidden."
+      "en": "Forbidden and disliked fasts. Fasting on the two Eids is forbidden. Fasting on the days of tashriq after the Eid of sacrifice, and on the day of doubt, is disliked; and some say fasting on the day of doubt is forbidden.",
+      "ur": "حرام اور مکروہ روزہ۔ دونوں عیدوں کا روزہ حرام ہے۔ ایامِ تشریق اور یومِ شک کا روزہ مکروہ ہے؛ اور کہا گیا ہے کہ یومِ شک کا روزہ حرام ہے۔",
+      "fr": "Le jeûne interdit et déconseillé. Il est interdit de jeûner les deux jours de fête. Il est déconseillé de jeûner les jours de tachrîq et le jour du doute ; certains disent que jeûner le jour du doute est interdit.",
+      "sw": "Saumu iliyoharamishwa na inayochukiza. Ni haramu kufunga siku mbili za Idi. Ni makruhu kufunga siku za tashriq na siku ya shaka; na imesemwa kuwa kufunga siku ya shaka ni haramu."
     },
     {
       "ar": "والصَّومُ المستحَبُّ : وَيُسْتَحَبُّ صِيَامُ اْلأَيَّامِ الْبِيضِ وَهِيَ ثَلاَثَةُ أَيَّامٍ مِنْ كُلِّ شَهْرٍ ، وَأَوَّلُهَا الْيَوْمُ الثَّالِثُ عَشَرَ ثُمَّ الرَّابِعُ عَشَرَ ثُمَّ الْخَامِسُ عَشَرَ ، وَيُسْتَحَبُّ صِيَامُ عَشْرِ ذِي الْحِجَّةِ وَهِيَ تِسْعُ اْ لأَيَّامُ الَّتِي قَبْلَ الْعِيدِ وَصِيَامُ عَاشُورَاء مِنْ مُحَرَّمٍ ، وَسِتَّةِ أَيَّامٍ مِنْ شَوَّالٍ ، وَيْوَمٍ مِنْ ذيْ الْقِعْدَةِ وَهُوَ الْخَامِسُ والعِْشْرُونَ ، وَيَوْمٍ مِنْ رَجَبٍ وَهُوَ السَّابِِعُ والْعِشْرُونَ ، وَيَوْمٍ مِنْ شَعْبَانَ وَهُوَ الْخَامِسُ عَشَرَ ، وَبَعْضُ هَذِهِ الأَيَّامِ أَفْضَلُ مِنْ بَعْضٍ وَاللَّهُ أَعْلَمُ .",
-      "en": "Recommended fasts. It is recommended to fast the white days, three days of every month: the thirteenth, the fourteenth and the fifteenth. It is recommended to fast the ten of Dhu al-Hijja, that is, the nine days before the Eid; Ashura in Muharram; six days of Shawwal; one day of Dhu al-Qa'da, the twenty-fifth; one day of Rajab, the twenty-seventh; and one day of Sha'ban, the fifteenth. Some of these days carry more merit than others. And Allah knows best."
+      "en": "Recommended fasts. It is recommended to fast the white days, three days of every month: the thirteenth, the fourteenth and the fifteenth. It is recommended to fast the ten of Dhu al-Hijja, that is, the nine days before the Eid; Ashura in Muharram; six days of Shawwal; one day of Dhu al-Qa'da, the twenty-fifth; one day of Rajab, the twenty-seventh; and one day of Sha'ban, the fifteenth. Some of these days carry more merit than others. And Allah knows best.",
+      "ur": "مستحب روزہ۔ ایامِ بیض کا روزہ مستحب ہے، یعنی ہر مہینے کے تین دن: تیرہویں، چودہویں اور پندرہویں۔ ذوالحجہ کے دس دنوں کا روزہ مستحب ہے، یعنی عید سے پہلے کے نو دن؛ محرم میں عاشوراء کا روزہ؛ شوال کے چھ روزے؛ ذوالقعدہ کا ایک دن، پچیسویں تاریخ؛ رجب کا ایک دن، ستائیسویں؛ اور شعبان کا ایک دن، پندرہویں۔ ان میں سے بعض دن بعض سے افضل ہیں۔ واللہ اعلم۔",
+      "fr": "Le jeûne recommandé. Il est recommandé de jeûner les jours blancs, trois jours de chaque mois : le treizième, le quatorzième et le quinzième. Il est recommandé de jeûner les dix jours de Dhû al-Hijja, c'est-à-dire les neuf jours qui précèdent la fête ; Achoura en Muharram ; six jours de Chawwâl ; un jour de Dhû al-Qa'da, le vingt-cinquième ; un jour de Rajab, le vingt-septième ; et un jour de Cha'bân, le quinzième. Certains de ces jours ont plus de mérite que d'autres. Et Allah est plus savant.",
+      "sw": "Saumu inayopendeza. Ni mustahabu kufunga siku nyeupe, nazo ni siku tatu za kila mwezi: ya kumi na tatu, ya kumi na nne na ya kumi na tano. Ni mustahabu kufunga kumi la Dhulhijja, yaani siku tisa zilizo kabla ya Idi; Ashura katika Muharram; siku sita za Shawwal; siku moja ya Dhulqaada, ya ishirini na tano; siku moja ya Rajab, ya ishirini na saba; na siku moja ya Shaabani, ya kumi na tano. Baadhi ya siku hizi zina fadhila kuliko nyingine. Na Allah ndiye mjuzi zaidi."
     }
   ],
-  "n": "41"
+  "n": "41",
+  "tUr": "حرام، مکروہ اور مستحب روزے",
+  "sumUr": "وہ دن جن میں روزہ حرام یا مکروہ ہے، اور وہ دن جن میں روزہ مستحب ہے۔",
+  "tFr": "Jeûnes interdits, déconseillés et recommandés",
+  "sumFr": "Les jours où le jeûne est interdit ou déconseillé, et ceux où il est recommandé.",
+  "tSw": "Saumu Zilizoharamishwa, Zinazochukiza na Zinazopendeza",
+  "sumSw": "Siku ambazo kufunga ni haramu au makruhu, na siku ambazo kufunga ni mustahabu."
 }
