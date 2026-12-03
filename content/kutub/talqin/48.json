@@ -1,0 +1,36 @@
+{
+  "part": "zakat",
+  "t": "زكاة الحبوب والأنعام",
+  "tEn": "The Zakat of Crops and Livestock",
+  "sum": "نصاب الثمار والحبوب وما يخرج منها، ونصب الإبل والبقر والغنم وأسنانها.",
+  "sumEn": "The threshold and due on fruit and grain, and the thresholds and ages for camels, cattle and sheep.",
+  "pages": "٥١–٥٣",
+  "see": [],
+  "body": [
+    {
+      "h": "زكاة الحبوب",
+      "hEn": "The zakat of grain and fruit"
+    },
+    {
+      "ar": "وَأَمَّا التَّمْرُ والزَّبِيبُ وَسَائِرُ الْحُبُوبِ فَتَجِبُ فِيهَا الزَّكَاةُ إَذَا بَلَغَتْ ثَلاَثِمائَةَ صَاعٍ وَلاَ تَجِبُ الزَّكَاةُ فِيمَا دُونَ ذَلِكَ ، وَلاَ يُشْتَرَط فِيهَا الْحَوْلُ ، بَلْ مَتَى مَا حُصِدَتْ زُكِّيَتْ ، فَإِنْ بَلَغَتْ ثَلاَثِمائَةَ صَاعٍ أَخْرَجَ مِنْهَا الْعُشْرَ إِنْ كَانَتْ تُسْقَى بِالسَّيْلِ أَوِ اْلأَنْهَارِ والْعُيُونِ أَوْ كَانَتْ لاَ تَحْتَاجُ إِلى سَقْيٍ فَفِي ذَلِكَ كُلِّهِ الْعُشْرُ ، وَإِنْ كَانَتْ تَسْقَى بِالنَّزْحِ وَالنَّضْحِ فَفِيهَا نِصْفُ الْعُشْرِ .",
+      "en": "As for dates, raisins and other grains, zakat is due on them when they reach three hundred sa', and not below that. A full year is not required for them; rather, whenever they are harvested, their zakat is paid. If they reach three hundred sa', he pays a tenth if they are watered by floods, rivers or springs, or need no watering at all; in all these cases it is a tenth. If they are watered by drawing water from wells by hand or by animal, the due is half a tenth."
+    },
+    {
+      "h": "زكاة الإبل",
+      "hEn": "The zakat of camels"
+    },
+    {
+      "ar": "وَأَمَّا الإِبْلُ فَتَجِبُ فِيهَا الزَّكَاةُ إَذَا مَلَكَ خَمْسَ سَوَائِمَ فَصَاعِداً وَحَالَ عَلَيْهَا الْحَوْلُ مَعَهُ ، فَإِنْ بَلَغَتْ خَمْساً فَفِيها شَاةٌ ، وَإِنْ كَانَتْ عَشْراً فَفِيها شَاتَانِ ، وَفِي خَمْسِةَ عَشَرَ ثَلاَثُ شِيَاهٍ ، وَفِي الْعِشْرِينَ أَرْبَعُ شِيَاهٍ ، فَإِنْ بَلَغَتْ خَمْساً وَعِشْرِينَ فَفِيهَا بِنْتُ مَخَاضٍ ، وَهِيَ إِبْنَةُ سَنَةٍ مِنَ اْلإِبِلِ ، فَإِنْ لَمْ تُوجَدْ فَابْنُ لَبُونٍ وَهُوَ إبْنُ سَنَتَيْنِ ، فَإِنْ بَلَغَتْ سِتاً وَثَلاَثِينَ فَفِيهَا إبْنَةُ لَبُونٍ ، وَهِيَ إِبْنَةُ سَنَتَيْنِ ، فَإِنْ بَلَغَتْ سِتاً وَأَرْبَعِينَ فَفِيهَا حِقَّةٌ وَهِيَ إبْنَةُ ثَلاَثِ سِنِينَ ، فَإِذَا بَلَغَتْ إِحْدَى وَسِتِّينَ فَفِيهَا جَذَعَةٌ وَهِيَ إبْنَةُ أَرْبَعِ سِنِينَ ، فَإِذَا بَلَغَتْ سِتاً وَسَبْعِينَ فَفِيهَا إِبْنَتَا لَبُونٍ ، فَإِذَا بَلَغَتْ إِحْدَى وَتِسْعِينَ فَفِيهَا حِقَّتَانِ ، فَإِذَا بَلَغَتْ مَائَةً وَإِحْدى وَعِشْرِينَ فَفِيهَا ثَلاَثُ بَنَاتِ لَبُونٍ ، فَإِذَا بَلَغَتْ ثَلاَثِينَ وَمِائَةٍ فَفِيهَا إِبْنَتَا لَبُونٍ وَحِقَّةٌ ، ثُمَّ عَلى هَذَا الْقِيَاسِ كُلَّمَا زَادَتْ عَشْراً فَفِي كُلِّ أرْبَعِينَ إِبْنَةُ لَبُونٍ ، وَفَي كُلِّ خَمْسِينَ حِقَّةٌ وَلاَ شَيْءَ بَيْنَ الْفَرِيضَتَيْنِ .",
+      "en": "As for camels, zakat is due on them when one owns five or more that graze freely and has held them a full year. For five, one sheep is due; for ten, two sheep; for fifteen, three sheep; for twenty, four sheep. At twenty-five, a bint makhad is due: a female camel in her second year; if none is to be had, then an ibn labun, a male in his third year. At thirty-six, a bint labun is due, a female in her third year. At forty-six, a hiqqa, a female in her fourth year. At sixty-one, a jadha'a, a female in her fifth year. At seventy-six, two bint labun. At ninety-one, two hiqqa. At one hundred and twenty-one, three bint labun. At one hundred and thirty, two bint labun and a hiqqa. And so on, by the same reckoning, with every further ten: for every forty a bint labun, and for every fifty a hiqqa. Nothing is due on the numbers that fall between two thresholds."
+    },
+    {
+      "ar": "زكاة البقر : وَأمَّا الْبَقَرُ فِحُكْمُهَا فِي الزَّكَاةِ حُكْمُ اْلإِبِلِ لاَ فَرْقَ بَيْنَهُمَا فِي شَيْءٍ مِنْ ذَلِكَ إِلاَّ فِي التَّسْمِيَةِ ، وَأَمَّا النِّصَابُ وَالْقَدْرُ الَّذِي يُخْرَجُ مِنْهَا فَوَاحِدٌ .",
+      "en": "The zakat of cattle. Cattle are treated in zakat just like camels, with no difference between them in any of this except the names; the thresholds and the amounts paid on them are the same."
+    },
+    {
+      "ar": "زكاة الغنم : وَأَمَّا الْغَنَم فَتَجِبُ فِيهَا الزَّكَاةُ إِذَا بَلَغَتْ أَرْبَعِينَ شَاةً فَصَاعِداً وَحَالَ عَلَيْهَا الْحَوْلُ وَهِيَ فِي مُلْكِ مَالِكِهَا ، فَإِنْ بَلَغَتْ أَرْبَعِينَ شَاةً فَيَجِبُ مِنْهَا شَاةٌ إِلى مِائَةٍ وَعِشْرِينَ ، فَإِنْ زَادَتْ وَاحِدَةً فَفِيهَا شَاتَانِ إِلى مِائَتَيْنِ فَإِنْ زَادَتْ وَاحِدَةً عَلى ذَلِكَ فَفِيهَا ثَلاَثُ شِيَاهٍ إِلى أَرْبَعِمِائَةٍ إَلاَّ وَاحِدَةٍ فَإِذَا كَمُلَتْ أَرْبَعِمِائَةٍ فَفِي كَلِّ مِائَةِ شَاةٍ شَاةٌ إِلى مَا لاَ غَايَةَ لَهُ .",
+      "en": "The zakat of sheep and goats. Zakat is due on them when they reach forty head or more and have been held a full year in their owner's possession. From forty up to one hundred and twenty, one sheep is due. With one more, two sheep are due, up to two hundred. With one more beyond that, three sheep are due, up to four hundred less one. Once they reach four hundred, one sheep is due for every hundred, without limit."
+    }
+  ],
+  "n": "48"
+}

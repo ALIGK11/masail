@@ -56,6 +56,22 @@
       "hUr": "حقوق: اولاد، رشتہ دار، پڑوسی، ساتھی اور مہمان",
       "hFr": "Les droits : enfants, proches, voisins, compagnons et invités",
       "hSw": "Haki: Watoto, Jamaa, Majirani, Wenzi na Wageni"
+    },
+    {
+      "id": "zakat",
+      "h": "الزكاة",
+      "hEn": "Zakat",
+      "hUr": "زکوٰۃ",
+      "hFr": "La zakât",
+      "hSw": "Zaka"
+    },
+    {
+      "id": "hajj",
+      "h": "الحج والعمرة",
+      "hEn": "Hajj and Umra",
+      "hUr": "حج اور عمرہ",
+      "hFr": "Le hajj et la omra",
+      "hSw": "Hija na Umra"
     }
   ],
   "titleUr": "تلقین الصبیان: ہر انسان پر لازم بنیادی باتیں",

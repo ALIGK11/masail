@@ -1,0 +1,40 @@
+{
+  "part": "hajj",
+  "t": "آداب السفر إلى الحج والميقات والإحرام",
+  "tEn": "The Journey to Hajj, the Miqat and Ihram",
+  "sum": "أدعية الركوب والسير والنزول، والميقات وأشهر الحج، والعمرة، وصفة الإحرام.",
+  "sumEn": "Supplications for mounting, travelling and halting; the miqat and the months of Hajj; umra; and how ihram is entered.",
+  "pages": "٥٨–٥٩",
+  "see": [],
+  "body": [
+    {
+      "h": "الخروج إلى الحج",
+      "hEn": "Setting out for Hajj"
+    },
+    {
+      "ar": "الخروج إِلى الحج : فَإِذَا رَكِبْتَ رَاحِلَتَكَ فَكَبِّرْ ثَلاَثاً وَقُلْ : (( سُبَحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينِ ، وَإِنَّا إِلى رَبِّنَا لَمُنْقَلِبُونَ )) الَّلهُمَّ إِنِّي أَسْأَلَكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى والْعَمَل بِمَا تَرضَى ، الَّلهُمَّ هَوِّنْ عَلَيْنَا السَّفَرَ واطْوِ لَنَا اْلأَرْضَ ، الَّلهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ ، وأَنْتَ الْخَلِيفَةُ فِي اْلأَهْلِ والْمَالِ جَمِيعاً ، الَّلهُمَّ اصْحَبْنَا فِي سَفَرِنَا وَاخْلُفْنَا فِي أَهْلِنَا ، وَإِذَا سِرْتَ فَقُلْ : الْحَمْدُ لِلَّهِ الَّذِي حَمَلَنَا فِي الْبَرِّ والْبَحْرِ وَرَزَقَنَا مِنَ الطَّيبَّاتِ وَفَضَّلَنَا عَلى كَثِيرٍ مِنْ خَلْقِهِ تَفْضِيلاً ((سُبَحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينِ وَإِنَّا إِلى رَبِّنَا لَمُنْقَلِبُونَ ، والْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ )) فَإِذَا صَعَدْتَ شَرَفاً فَكَبِّرْ ، وَإِذَا هَبَطْتَ فَسَبِّحْ ، وَإِذَا نَزَلْتَ مَنْزِلاً فَقُلِ : الْحَمْدُ لِلَّهِ الَّذِي بَلَّغَنَا سَالِمِينَ ، الَّلهُمَّ رَبَّنَا أَنْزِلْنَا مُنْزَلاً مُبَارَكاً وَأَنْتَ خَيْرُ الْمُنْزِلِينَ ، الَّلهُمَّ ارْزُقْنَا بَرَكَةَ مَنْزِلِنَا هَذَا و أَصْرِفْ عَنَّا شَرَّهُ وَبَأْسَهُ فَإِذَا أَقْدَمْتَنَا مِنْ مَنْزِلٍ إِلى مَنْزِلٍ فَأْبْدِلْ لَنَا مَا هُوَ خَيْرٌ مِنْهُ .",
+      "en": "Setting out for Hajj. When you mount your animal, say \"Allahu akbar\" three times and then: \"Glory be to Him who has made this subject to us, for we could never have done it ourselves; and to our Lord we shall surely return.\" \"O Allah, on this journey of ours we ask You for righteousness and piety, and for deeds that please You. O Allah, make this journey easy for us and shorten the distance for us. O Allah, You are the Companion on the journey and the One who watches over our family and property alike. O Allah, accompany us on our journey and watch over our families.\" As you travel, say: \"Praise be to Allah who has carried us over land and sea, provided us with good things and favoured us greatly above much of His creation. Glory be to Him who has made this subject to us, for we could never have done it ourselves; and to our Lord we shall surely return. And praise be to Allah, Lord of the worlds.\" When you climb a rise, say \"Allahu akbar\"; when you go down, say \"Subhan Allah\". When you halt at a stopping place, say: \"Praise be to Allah who has brought us here safely. O Allah, our Lord, let us alight at a blessed place, for You are the best of those who bring to rest. O Allah, grant us the blessing of this stopping place and turn its evil and harm away from us; and when You move us on from one stopping place to another, give us in exchange what is better.\""
+    },
+    {
+      "h": "الميقات ووقت الحج",
+      "hEn": "The miqat and the time of Hajj"
+    },
+    {
+      "ar": "فَإِذَا انْتَهَى الْحَاجُّ إِلى الْمِيقَاتِ الَّذِي يُحْرِمُ مِنْهُ أَهْلُ نَاحِيَتِهِ وَجَبَ عَلَيْهِ أَنْ لاَ يُجَاوِزَهُ إِلاَّ وَهُوَ مُحْرِمٌ بِالْحَجِّ إِنْ كانَ فِي زَمَانِ الْحَجِّ ، وَبِالْعُمْرَةِ إِنْ كَانَ قَبْلَ زَمَانِ الْحَجِّ ، وزَمَانُ الْحَجِّ هُوَ أَشْهُرُ الْحَجِّ ، وهي شَوَّالٌ وَذُو الْقِعْدَةِ والْعَشُر اْلأَوَلُ مِنْ ذِي الْحِجَّةِ ، وَإِنْ أَحْرَمَ بالْحَجِّ قَبْلَ أَشْهُرِ الْحَجِّ لَمْ يُجْزِئْهُ ذَلِكَ عَنِ الحَجِّ بَلْ يَكُونُ عُمْرَةٌ .",
+      "en": "When the pilgrim reaches the miqat from which the people of his region enter ihram, he must not pass it except in ihram: for Hajj if it is the season of Hajj, and for umra if it is before that season. The season of Hajj is the months of Hajj: Shawwal, Dhu al-Qa'da and the first ten days of Dhu al-Hijja. If he enters ihram for Hajj before the months of Hajj, it does not count for Hajj but becomes an umra."
+    },
+    {
+      "h": "العمرة",
+      "hEn": "Umra"
+    },
+    {
+      "ar": "والْعُمْرَةُ هِيَ أَنْ يُحْرِمَ كَمَا يُحْرِمُ لِلْحَجِّ ، ثُمَّ يَأْتِي الْبَيْتَ فَيَطْوفُ وَيَسْعَى كَطَوافِ الحَجِّ وَسَعْيِهِ ، وَتَجُوزُ فِي كُلِّ شَهْرٍ ، وَلاَبُدَّ مِنَ الْقَصْدِ إِلَيْهَا بِالنِّيَّةِ إِنَّهَا عُمْرَةٌ عِنْدَ الإِحْرَامِ ، وَكَذَلِكَ لاَ بُدَّ فِي الْحَجِّ مِنَ الْقَصْدِ إِلَيْهِ بِالنِّيَّةِ عِنْدَ الإِحْرَامِ .",
+      "en": "Umra is to enter ihram as one does for Hajj, then come to the House and circle it and walk between Safa and Marwa, as in the circling and walking of Hajj. It may be done in any month. At the moment of ihram one must intend it specifically as umra, just as for Hajj one must intend it specifically at the moment of ihram."
+    },
+    {
+      "ar": "صفةُ الإحرام : وَصِفَةُ الإِحْرَامِ أَنْ يَغْتَسِلَ فِي بَدْءِ إِحْرَامِهِ ، وَقِيلَ يُجْزِيهِ الْوُضُوءُ ، وَيَلْبَسُ ثَوْبَيْنِ وَيُسْتَحَبُّ أَنْ يَكُونَا جَدِيدَيْنِ أَو غَسِيلَيْنِ لِمْ يُلْبَسَا مُنْذُ غُسِلاً ، وَيُصَلِّى لِْلإِحْرَامِ رَكْعَتَيْنِ إِنْ لَمْ تَحْضُرِ الصَّلاَة الْمَكْتُوبَةُ وَإِنْ حَضَرَتْ المكتوبَةُ أَحْرَم بَعْدَهَا .",
+      "en": "How ihram is entered. He bathes at the start of his ihram (some say ablution is enough) and puts on two garments; it is recommended that they be new, or washed and not worn since. He prays two units for ihram if it is not the time of an obligatory prayer; if an obligatory prayer is due, he enters ihram after it."
+    }
+  ],
+  "n": "52"
+}

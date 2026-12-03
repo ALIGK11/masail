@@ -1,0 +1,44 @@
+{
+  "part": "zakat",
+  "t": "الزكاة وزكاة الذهب والفضة",
+  "tEn": "Zakat, and the Zakat of Gold and Silver",
+  "sum": "ما الزكاة، وما تجب فيه وما لا تجب، ونصاب الذهب والفضة وقدر الواجب فيهما.",
+  "sumEn": "What zakat is, what it is and is not due on, and the threshold and rate for gold and silver.",
+  "pages": "٤٩–٥٠",
+  "see": [],
+  "body": [
+    {
+      "h": "الزكاة",
+      "hEn": "Zakat"
+    },
+    {
+      "ar": "وَأَمَّا الزَّكَاةُ فَهِيَ عِبَادةٌ مَالِيَّةٌ خَالِصَةٌ ، وَذَلِكَ أَنَّ اللَّهَ سُبْحَانَهُ وَتَعَالَى فَرَضَ عَلى كُلِّ مُسْلِمٍ فِي مَالِهِ حَقّاً يُخْرِجُهُ فِي أَصْنَافٍ مَخْصُوصَةٍ إَذَا بَلَغَ الْمَالُ قَدْراً مَعْلُوماً .",
+      "en": "Zakat is a purely financial act of worship. Allah, glorified and exalted is He, has made obligatory upon every Muslim a due in his wealth, which he pays out to particular categories of people once his wealth reaches a known amount."
+    },
+    {
+      "ar": "ما تجب الزكاة فيه : فَيَجِبُ الزَّكَاةُ فِي الذَّهَبِ ، والْفِضَّةِ ، والتَّمْرِ والزَّبِيبِ ، والْحُبُوبِ الْمُقْتَاتِ بِهَا ، كَالْبُرِّ وَالشَّعِيرِ وَالذَُرَةِ ، وَفِي اْلإِبِلِِ وَالبقَرِ وَالغَنَمِ ، وَأَنْوَاع التِّجَارَةِ .",
+      "en": "What zakat is due on. Zakat is due on gold, silver, dates, raisins, and grains eaten as staple food, such as wheat, barley and sorghum; on camels, cattle, sheep and goats; and on every kind of trade goods."
+    },
+    {
+      "ar": "ما لا تجب فيه الزكاة : وَلاَ زَكَاةَ فِي الْعَبِيدِ وَلاَ فِي الْحَمِيرِ وَلاَ فِي الْخَيْلِ ، وَلاَ فِي الصُّفْرِ وَأَنوْاعِ النُّحَاسِ وَلاَ فِي الْمَعَادِنِ مِنْ غَيْرِ الذَّهَبِ والْفِضَّةِ إِلاَّ إِذا اتُّخِذَ ذَلِكَ لِلتِّجَارَةِ فَإِنَّهُ تَجِبُ فِيهِ زَكَاةُ الْمَتْجَرِ .",
+      "en": "What zakat is not due on. There is no zakat on slaves, donkeys or horses, nor on brass and the kinds of copper, nor on metals other than gold and silver, unless these are held for trade, in which case the zakat on trade goods is due on them."
+    },
+    {
+      "h": "زكاة الذهب",
+      "hEn": "The zakat of gold"
+    },
+    {
+      "ar": "فَأَمَّا الذَّهَبُ فَتَجِبُ الزَّكَاةُ فِيهِ إِذَا بَلَغَ عِشْرِينَ دِينَاراً فَصَاعِداً ، فَمَنْ مَلَكَ عِشْرِينَ دِينَاراً وَحَالَ عَلَيْهَا مَعَهُ الْحَوْلَ فَإِنَّهُ يَجِبُ عَلَيْهِ أَنْ يُخْرِجَ نِصْفَ دِينَارٍ ، فَإِنْ زَادَ فَوْقَ الْعِشْرِينَ أَرْبَعَةُ دَنَانِيرَ أَخْرَجَ نِصْفَ دِينَارٍ عَنِ الْعِشْرِينَ ، وَعُشْرَ دِينَارٍ عَنِ اْلأَرْبَعَةِ ، وَهَكَذَا إِذَا زَادَتْ أُخَرَ فَإِنَّهُ يُخْرِجُ مِنْهَا عُشْرَ دِينَارٍ آخَرَ إِلى مَا لاَ غَايَةَ لَهُ ، وَلَيْسَ عَلَيْهِ إِنْ لَمْ يَبْلُغْ الذَّهَبُ عِشْرِينَ دِينَاراً شِيءٌ إِلاَّ إِذَا كَانَ مَعَهُ مِنَ الْفِضَّةِ مَا يَكْمُلُ بِهِ النِّصَابُ فَإِنَّهُ يَلْزَمُهُ أَنْ يَحْمِلَ الذَّهَبَ عَلى الْفِضَّةِ ، وَيُخْرِجَ الزَّكَاةَ مِنْهُمَا جَمِيعاً .",
+      "en": "As for gold, zakat is due on it when it reaches twenty dinars or more. Whoever owns twenty dinars and has held them a full year must pay half a dinar. If he has four dinars more than twenty, he pays half a dinar for the twenty and a tenth of a dinar for the four; and so on, for every further four he pays another tenth of a dinar, without limit. If his gold does not reach twenty dinars he owes nothing, unless he also has silver enough to complete the threshold; then he must add the gold to the silver and pay zakat on the two together."
+    },
+    {
+      "h": "زكاة الفضة",
+      "hEn": "The zakat of silver"
+    },
+    {
+      "ar": "وَأَمَّا الْفِضَّةُ فَإِنَّهُ إِنَّمَا تَجِبُ الزَّكَاةُ فِيهَا إِذَا بَلَغَتْ مَائَتَيْ دِرْهَمٍ وَلَيْسَ فِيهَا إِنْ لَمْ تَبْلُغْ مَائَتيْ دَرْهَمٍ شَيْءٌ ، فَإِنْ مَلَكَ مَائَتَيْ دِرْهَمٍ وَحَالَ عَلَيْهَا الْحَوْلُ وَهِيَ مَعَهُ ، فَإِنَّهُ يُخْرِجُ مِنْهَا خَمْسَةَ دَرَاهِمَ ، فَإِنْ زَادَ فَوْقَ الْمَائَتَيْنِ أَرْبَعُونَ دِرْهَماً أَخْرَجَ مِنَ الْمَائَتَيْنِ خَمْسَةَ دَرَاهِمَ ، وَمِنَ الأَرْبَعِينَ دِرْهَماً واحِداً ، وَهَكَذَا يَصْنَعُ فِي كُلِّ أَرْبَعِينَ دِرْهَماً زَادَتْ فَإِنْ مَلَكَ عَشْرَةَ دَنَانِيرَ ذَهَباً وَمَائَةَ دِرَْهَمٍ فِضَّةً َجَعَلَ عَشَرَةَ الدَنَانِيرَ مَكَانَ مَائَةِ الدِّرْهَمِ وَأَخْرَجَ مِنَ الْجَمِيعِ خَمْسَةَ دَرَاهِمَ ، وَكَذَلِكَ يَجْعَلُ أرْبَعَةَ الدَنَانِيرَ مَكَانَ الأَرْبَعِينَ دِرْهَماً فَيَحْمِلُ الذَّهَبَ عَلى الفِضَّةِ ، والفِضَّةَ عَلى الذَّهَبِ وَيُزَكِّيهِمَا زَكَاةً وَاحِدةً ، و اللُّهُ أَعْلَمُ .",
+      "en": "As for silver, zakat is due on it only when it reaches two hundred dirhams; below two hundred dirhams nothing is due. If he owns two hundred dirhams and has held them a full year, he pays five dirhams. If he has forty dirhams more than the two hundred, he pays five dirhams for the two hundred and one dirham for the forty, and so for every further forty. If he owns ten gold dinars and a hundred silver dirhams, he counts the ten dinars in place of a hundred dirhams and pays five dirhams on the whole; likewise he counts four dinars in place of forty dirhams. So he adds gold to silver and silver to gold and pays a single zakat on them both. And Allah knows best."
+    }
+  ],
+  "n": "47"
+}
