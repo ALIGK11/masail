@@ -72,6 +72,30 @@
       "hUr": "حج اور عمرہ",
       "hFr": "Le hajj et la omra",
       "hSw": "Hija na Umra"
+    },
+    {
+      "id": "jihad",
+      "h": "الجهاد",
+      "hEn": "Jihad",
+      "hUr": "جہاد",
+      "hFr": "Le jihad",
+      "hSw": "Jihadi"
+    },
+    {
+      "id": "tark",
+      "h": "ما يجب تركه: الشرك وكفر النعمة والمعاصي",
+      "hEn": "What Must Be Abandoned: Shirk, Ingratitude and Sins",
+      "hUr": "جن چیزوں کو چھوڑنا واجب ہے: شرک، کفرانِ نعمت اور گناہ",
+      "hFr": "Ce qu'il faut délaisser : l'associationnisme, l'ingratitude et les péchés",
+      "hSw": "Yanayopasa Kuachwa: Shirki, Kufru ya Neema na Maasi"
+    },
+    {
+      "id": "khatima",
+      "h": "الخاتمة",
+      "hEn": "Conclusion",
+      "hUr": "اختتام",
+      "hFr": "Conclusion",
+      "hSw": "Hitimisho"
     }
   ],
   "titleUr": "تلقین الصبیان: ہر انسان پر لازم بنیادی باتیں",
