@@ -9,44 +9,80 @@
   "body": [
     {
       "h": "بيان أوقات الصلاة",
-      "hEn": "The times of prayer"
+      "hEn": "The times of prayer",
+      "hUr": "نماز کے اوقات",
+      "hFr": "Les heures de la prière",
+      "hSw": "Nyakati za Swala"
     },
     {
       "ar": "وَ أوَّلُ وَقْتِ الظُّهْرِ : إِذَا زَالَتِ الشَّمْسُ ، وَآخِرُهَا إذا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلُهُ بعدَ الْقَدْرِ الَّذِي زَالَتْ عليهِ الشَّمْسُ .",
-      "en": "The time of Zuhr begins when the sun passes its zenith, and ends when the shadow of anything equals its own length, beyond the shadow it had when the sun passed the zenith."
+      "en": "The time of Zuhr begins when the sun passes its zenith, and ends when the shadow of anything equals its own length, beyond the shadow it had when the sun passed the zenith.",
+      "ur": "ظہر کا وقت سورج ڈھلنے سے شروع ہوتا ہے، اور اس وقت ختم ہوتا ہے جب ہر چیز کا سایہ، زوال کے وقت کے سائے کے علاوہ، اس کے برابر ہو جائے۔",
+      "fr": "Le temps de Zuhr commence lorsque le soleil passe le zénith, et se termine lorsque l'ombre de toute chose égale sa longueur, en plus de l'ombre qu'elle avait au moment du zénith.",
+      "sw": "Wakati wa Adhuhuri unaanza jua linapopinduka, na unaisha kivuli cha kila kitu kinapolingana na urefu wake, zaidi ya kivuli kilichokuwepo jua lilipopinduka."
     },
     {
       "ar": "وَ أوَّلُ وَقْتِ الْعَصْرِ : إِذَا زَادَ الْفَيْءُ قَلِيلاً عَنْ وَقْتِ آخِرِ الظُّهْرِ ، وَآخِرُ وَقْتِهَا إِذَا غَابَ مِنَ الشَّمْسِ قَرْنٌ وقِيلَ إِذَا أصْفَرَّتِ الشَّمْسُ .",
-      "en": "The time of Asr begins when the shadow grows a little beyond its length at the end of Zuhr, and ends when the edge of the sun begins to set; some say, when the sun turns yellow."
+      "en": "The time of Asr begins when the shadow grows a little beyond its length at the end of Zuhr, and ends when the edge of the sun begins to set; some say, when the sun turns yellow.",
+      "ur": "عصر کا وقت اس وقت شروع ہوتا ہے جب سایہ ظہر کے آخری وقت سے کچھ بڑھ جائے، اور اس وقت ختم ہوتا ہے جب سورج کا کنارہ غروب ہونے لگے؛ اور کہا گیا ہے کہ جب سورج زرد ہو جائے۔",
+      "fr": "Le temps de Asr commence lorsque l'ombre dépasse un peu sa longueur de la fin de Zuhr, et se termine lorsque le bord du soleil commence à disparaître ; certains disent : lorsque le soleil jaunit.",
+      "sw": "Wakati wa Alasiri unaanza kivuli kinapozidi kidogo kuliko mwisho wa wakati wa Adhuhuri, na unaisha ukingo wa jua unapoanza kuzama; imesemwa pia: jua linapogeuka manjano."
     },
     {
       "ar": "وَ أوَّلُ وَقْتِ الْمَغْرِبِ : إِذَا غَابَتِ الشَّمْسُ كُلُّهَا وَآخِرُهَا إِذَا غَابَ الشَّفَقُ اْلأَحْمَرُ ، وقِيلَ الأَبْيَضُ .",
-      "en": "The time of Maghrib begins when the whole disc of the sun has set, and ends when the red twilight has gone; some say, the white twilight."
+      "en": "The time of Maghrib begins when the whole disc of the sun has set, and ends when the red twilight has gone; some say, the white twilight.",
+      "ur": "مغرب کا وقت اس وقت شروع ہوتا ہے جب پورا سورج غروب ہو جائے، اور اس وقت ختم ہوتا ہے جب سرخ شفق غائب ہو جائے؛ اور کہا گیا ہے کہ سفید شفق۔",
+      "fr": "Le temps de Maghrib commence lorsque le disque du soleil a entièrement disparu, et se termine lorsque le crépuscule rouge s'efface ; certains disent : le crépuscule blanc.",
+      "sw": "Wakati wa Magharibi unaanza jua lote linapozama, na unaisha wekundu wa machweo unapotoweka; imesemwa pia: weupe wa machweo."
     },
     {
       "ar": "وَ أوَّلُ وَقْتِ الْعِشَاءِ الآخِرَةِ : إسْتِكْمَالُ غَيْبُوبَةِ الشَّفَقِ الأَحْمَرِ ، وَقِيلَ الأَبْيضُ ، وآخِرُهَا إِلى ثُلُثِ الَّليْلِ ، وَقِيلَ إِلى نِصْفِ الَّليْلِ .",
-      "en": "The time of the later evening prayer begins once the red twilight has completely gone, or some say the white, and lasts until a third of the night has passed; some say, until midnight."
+      "en": "The time of the later evening prayer begins once the red twilight has completely gone, or some say the white, and lasts until a third of the night has passed; some say, until midnight.",
+      "ur": "عشاء کا وقت سرخ شفق کے پوری طرح غائب ہونے سے شروع ہوتا ہے، اور کہا گیا ہے کہ سفید شفق سے؛ اور رات کے تہائی تک رہتا ہے، اور کہا گیا ہے کہ آدھی رات تک۔",
+      "fr": "Le temps de la prière du soir commence lorsque le crépuscule rouge a complètement disparu, certains disent le blanc, et dure jusqu'au premier tiers de la nuit ; certains disent : jusqu'à la moitié de la nuit.",
+      "sw": "Wakati wa Isha unaanza wekundu wa machweo unapotoweka kabisa, na imesemwa weupe, na unadumu mpaka theluthi ya usiku; imesemwa pia: mpaka nusu ya usiku."
     },
     {
       "ar": "وَ أوَّلُ وَقْتِ الْفَجْرِ : إِذَا طَلَعَ الْفَجْرُ الثَّانِي ، وآخِرُه إِذَا طَلَعَ مِنَ الشَّمْسِ قَرْنٌ .",
-      "en": "The time of Fajr begins when the second, true dawn appears, and ends when the edge of the sun rises."
+      "en": "The time of Fajr begins when the second, true dawn appears, and ends when the edge of the sun rises.",
+      "ur": "فجر کا وقت دوسری فجر یعنی صبح صادق کے طلوع سے شروع ہوتا ہے، اور اس وقت ختم ہوتا ہے جب سورج کا کنارہ طلوع ہو۔",
+      "fr": "Le temps de Fajr commence lorsque se lève la seconde aube, l'aube véritable, et se termine lorsque le bord du soleil apparaît.",
+      "sw": "Wakati wa Alfajiri unaanza alfajiri ya pili, ya kweli, inapochomoza, na unaisha ukingo wa jua unapochomoza."
     },
     {
       "h": "الأوقاتُ الَّتي لا يجوزُ فيها الصَّلاةُ",
-      "hEn": "Times when prayer is not allowed"
+      "hEn": "Times when prayer is not allowed",
+      "hUr": "وہ اوقات جن میں نماز جائز نہیں",
+      "hFr": "Les moments où la prière n'est pas permise",
+      "hSw": "Nyakati ambazo Swala haijuzu"
     },
     {
       "ar": "وَيُنْهَى عَنْ أَدَاءِ الصَّلاَةِ وَعَنْ قَضَائِهَا في ثَلاَثَةِ أَوْقَاتٍ : (أَحَدُهَا) إِذَا طَلَعَ مِنَ الشَّمْسِ قَرْنٌ فَإِنَّهُ يُؤَخِّرُ الصَّلاَةَ حَتَّى تَسْتَكْمِلَ طُلُوعَهَا ، ( وثََانِيَهَا) إِذَا غَابَ مِنَ الشَّمْسِ قَرْنٌ فَلاَ تَجُوزُ الصَّلاَةُ حَتَّى تَغْرُبَ كُلُّهَا ، (وَثَالِثُهَا) إِذَا وَقَفَتِ الشَّمْسُ في كَبِدِ السَّمَاءِ ، وذَلِكَ في الْحَرِّ الشَّدِيدِ فَلاَ يُصَلِّيَ حَتَّى تَزُولَ الشَّمْسُ ، وَمَنْ صَلَّى في هَذِهِ اْلأَوْقَاتِ الثَّلاثَةِ شَيْئاً مِنَ الْفَرَائِضِ أَوِ النَّوافِلِ فَلاَ تَتِمُّ صَلاَتُهُ .",
-      "en": "It is forbidden to pray, whether on time or making up a missed prayer, at three times. The first is when the edge of the sun rises: one delays the prayer until the sun has fully risen. The second is when the edge of the sun begins to set: prayer is not allowed until it has set completely. The third is when the sun stands at the height of the sky, in the fierce heat: one does not pray until the sun has passed the zenith. Whoever offers any obligatory or voluntary prayer at these three times, his prayer is not complete."
+      "en": "It is forbidden to pray, whether on time or making up a missed prayer, at three times. The first is when the edge of the sun rises: one delays the prayer until the sun has fully risen. The second is when the edge of the sun begins to set: prayer is not allowed until it has set completely. The third is when the sun stands at the height of the sky, in the fierce heat: one does not pray until the sun has passed the zenith. Whoever offers any obligatory or voluntary prayer at these three times, his prayer is not complete.",
+      "ur": "تین اوقات میں نماز ادا کرنا اور قضا کرنا ممنوع ہے: پہلا، جب سورج کا کنارہ طلوع ہو، تو نماز کو مؤخر کرے یہاں تک کہ سورج پوری طرح طلوع ہو جائے؛ دوسرا، جب سورج کا کنارہ غروب ہونے لگے، تو نماز جائز نہیں یہاں تک کہ پورا غروب ہو جائے؛ تیسرا، جب سورج آسمان کے بیچ ٹھہر جائے، اور یہ سخت گرمی میں ہوتا ہے، تو نماز نہ پڑھے یہاں تک کہ سورج ڈھل جائے۔ جس نے ان تین اوقات میں کوئی فرض یا نفل نماز پڑھی، اس کی نماز پوری نہیں ہوتی۔",
+      "fr": "Il est interdit de prier, que ce soit à l'heure ou en rattrapage, à trois moments. Le premier : lorsque le bord du soleil se lève ; on retarde alors la prière jusqu'à ce qu'il soit entièrement levé. Le deuxième : lorsque le bord du soleil commence à disparaître ; la prière n'est pas permise jusqu'à ce qu'il se soit entièrement couché. Le troisième : lorsque le soleil s'arrête au milieu du ciel, et cela dans la forte chaleur ; on ne prie pas jusqu'à ce qu'il ait dépassé le zénith. Quiconque accomplit à ces trois moments une prière obligatoire ou surérogatoire, sa prière n'est pas valide.",
+      "sw": "Imekatazwa kuswali, iwe ni kwa wakati wake au kulipa Swala iliyopita, katika nyakati tatu. Ya kwanza: ukingo wa jua unapochomoza; mtu huchelewesha Swala mpaka jua lichomoze kikamilifu. Ya pili: ukingo wa jua unapoanza kuzama; Swala haijuzu mpaka lizame lote. Ya tatu: jua linaposimama katikati ya mbingu, na hilo ni wakati wa joto kali; mtu haswali mpaka jua lipinduke. Atakayeswali katika nyakati hizi tatu Swala yoyote ya faradhi au ya nafila, Swala yake haikamiliki."
     },
     {
       "ar": "وَيُنْهَى عَنْ صَلاَةِ التَّطَوُّعِ بَعْدَ صَلاَةِ الْفَجْرِ إِلى طُلُوعِ الشَّمْسِ ، وَبَعْدَ صَلاَةِ الْعَصْرِ إِلى غُرُوبِ الشَّمْسِ .",
-      "en": "Voluntary prayer is forbidden after the Fajr prayer until sunrise, and after the Asr prayer until sunset."
+      "en": "Voluntary prayer is forbidden after the Fajr prayer until sunrise, and after the Asr prayer until sunset.",
+      "ur": "فجر کی نماز کے بعد سورج طلوع ہونے تک، اور عصر کی نماز کے بعد سورج غروب ہونے تک نفل نماز ممنوع ہے۔",
+      "fr": "La prière surérogatoire est interdite après la prière de Fajr jusqu'au lever du soleil, et après la prière de Asr jusqu'à son coucher.",
+      "sw": "Imekatazwa Swala ya sunna baada ya Swala ya Alfajiri mpaka jua lichomoze, na baada ya Swala ya Alasiri mpaka jua lizame."
     },
     {
       "ar": "وَتُكْرَهُ صَلاةُ التَّطَوُّعِ بَعْدَ طُلُوعِ الْفَجْرِ إِلاَّ رَكْعَتَيِ الْفَجْرِ وَاللّهُ أعْلَمُ .",
-      "en": "Voluntary prayer is disliked after dawn has broken, except for the two units of Fajr. And Allah knows best."
+      "en": "Voluntary prayer is disliked after dawn has broken, except for the two units of Fajr. And Allah knows best.",
+      "ur": "اور فجر طلوع ہونے کے بعد، فجر کی دو رکعتوں کے سوا، نفل نماز مکروہ ہے۔ اور اللہ بہتر جانتا ہے۔",
+      "fr": "La prière surérogatoire est déconseillée après le lever de l'aube, sauf les deux unités de Fajr. Et Allah sait mieux.",
+      "sw": "Na Swala ya sunna ni makruhu baada ya alfajiri kuchomoza, isipokuwa rakaa mbili za Alfajiri. Na Mwenyezi Mungu anajua zaidi."
     }
   ],
-  "n": "16"
+  "n": "16",
+  "tUr": "نماز کے اوقات",
+  "sumUr": "ہر نماز کا وقت کب شروع اور کب ختم ہوتا ہے، اور وہ اوقات جن میں نماز ممنوع ہے۔",
+  "tFr": "Les heures de la prière",
+  "sumFr": "Quand commence et finit le temps de chaque prière, et les moments où la prière n'est pas permise.",
+  "tSw": "Nyakati za Swala",
+  "sumSw": "Wakati wa kila Swala unaanza na kuisha lini, na nyakati ambazo Swala haijuzu."
 }

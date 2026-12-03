@@ -12,32 +12,59 @@
   "body": [
     {
       "h": "الركعةُ الثالثة",
-      "hEn": "The third unit"
+      "hEn": "The third unit",
+      "hUr": "تیسری رکعت",
+      "hFr": "La troisième unité",
+      "hSw": "Rakaa ya tatu"
     },
     {
       "ar": "ثُمَّ يَقُومُ إِلى الرَّكْعَةِ الثَّالِثَةِ بِتَكْبِيرَةٍ ، وَيَقْطَعُهَا قَبْلَ أَنْ يَعْتَدِلَ فِي الْقِيَامِ ، ثُمَّ يَقْرأُ الْفَاتِحَةَ وَحْدَهَا فِي قِيَامِهِ ، ثُمَّ يَرْكَعُ وََيَقُولُ فِي رُكُوعِهِ مِثْلَ مَا تَقَدَّمَ ، ثُمَّ يَرْفَعُ رَأْسَهُ قَائِلاً : ((سَمِعَ اللّهُ لِمَنْ حَمِدَهُ )) فَإِذَا اسْتَوَى قَائِماً قَالَ : ((رَبَّنَا وَلَكَ الْحَمْدُ)) ، ثُمَّ يَسْجُدَ عَلَى حَسَبِ مَا تَقَدَّمَ .",
-      "en": "Then he rises for the third unit with a takbir, which he finishes before he stands fully upright, and recites al-Fatiha alone while standing. Then he bows, saying in his bowing what was mentioned before. Then he raises his head, saying, \"Allah hears whoever praises Him,\" and when he is standing upright he says, \"Our Lord, and to You belongs all praise.\" Then he prostrates as described before."
+      "en": "Then he rises for the third unit with a takbir, which he finishes before he stands fully upright, and recites al-Fatiha alone while standing. Then he bows, saying in his bowing what was mentioned before. Then he raises his head, saying, \"Allah hears whoever praises Him,\" and when he is standing upright he says, \"Our Lord, and to You belongs all praise.\" Then he prostrates as described before.",
+      "ur": "پھر تکبیر کہتے ہوئے تیسری رکعت کے لیے اٹھے، اور تکبیر پوری طرح کھڑا ہونے سے پہلے ختم کرے، اور قیام میں صرف فاتحہ پڑھے۔ پھر رکوع کرے اور رکوع میں وہی کہے جو پہلے گزرا۔ پھر سر اٹھاتے ہوئے کہے: \"اللہ نے اس کی سن لی جس نے اس کی حمد کی\"، اور جب سیدھا کھڑا ہو جائے تو کہے: \"اے ہمارے رب! اور تیرے ہی لیے سب تعریف ہے۔\" پھر پہلے کی طرح سجدہ کرے۔",
+      "fr": "Puis on se relève pour la troisième unité avec un takbir, achevé avant d'être complètement debout, et l'on récite la Fatiha seule en position debout. Puis on s'incline en disant dans l'inclinaison ce qui a été mentionné plus haut. Puis on relève la tête en disant : « Allah entend celui qui Le loue », et une fois droit : « Notre Seigneur, à Toi la louange. » Puis on se prosterne comme décrit précédemment.",
+      "sw": "Kisha asimame kwa rakaa ya tatu kwa takbira, ambayo aimalize kabla hajasimama sawasawa, na asome Al-Fatiha peke yake akiwa amesimama. Kisha arukuu na aseme katika rukuu kama ilivyotangulia. Kisha ainue kichwa akisema: \"Allah amemsikia anayemhimidi\", na akisimama sawasawa aseme: \"Mola wetu, na sifa njema ni zako.\" Kisha asujudu kama ilivyotangulia."
     },
     {
       "h": "الركعةُ الرابعةُ والتشهدُ الأخير",
-      "hEn": "The fourth unit and the final tashahhud"
+      "hEn": "The fourth unit and the final tashahhud",
+      "hUr": "چوتھی رکعت اور آخری تشہد",
+      "hFr": "La quatrième unité et le dernier tashahhud",
+      "hSw": "Rakaa ya nne na tashahhudi ya mwisho"
     },
     {
       "ar": "ثُمَّ يَقُومُ إلى الرَّكْعَةِ الرَّابِعَةِ بِتَكْبِيرَةٍ وَيَقْرأُ فِيهَا فَاتِحَةَ الْكِتَابِ وَحْدَهَا ، ثُمَّ يَرْكَعُ وَيَسْجُدُ عَلى حَسَبِ مَا تَقَدَّمَ .",
-      "en": "Then he rises for the fourth unit with a takbir, recites al-Fatiha alone, and bows and prostrates as described before."
+      "en": "Then he rises for the fourth unit with a takbir, recites al-Fatiha alone, and bows and prostrates as described before.",
+      "ur": "پھر تکبیر کہتے ہوئے چوتھی رکعت کے لیے اٹھے، اس میں صرف فاتحہ پڑھے، پھر پہلے کی طرح رکوع اور سجدہ کرے۔",
+      "fr": "Puis on se relève pour la quatrième unité avec un takbir, on y récite la Fatiha seule, puis on s'incline et on se prosterne comme décrit précédemment.",
+      "sw": "Kisha asimame kwa rakaa ya nne kwa takbira, asome ndani yake Al-Fatiha peke yake, kisha arukuu na asujudu kama ilivyotangulia."
     },
     {
       "ar": "التشهدُ الأخير : ثُمَّ يَقْعُدُ لِلتَّحِيَّاتِ وَهِيَ التَّشَهُدُ اْلأَخِيرُ فَيَقْرَأُهَا كَمَا مَرَّ ، فَإِذَا انْتَهَي إِلى قَوْلِهِ : (( وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ )) فَهُنَالِكَ إِنْ شَاءَ سَلَّمَ ، وَقَدْ تَمَّتْ صَلاَتُهُ ، وَإِنْ شَاءَ زَادَ بَعْدَ قَوْلِهِ : (( وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ، أَرْسَلَهُ بِاْلهُدَى وَدِينِ الْحَقِّ لِيُظْهِرَهُ عَلَى الدِّينِ كُلِّهِ وَلَوْ كَرِهَ الْمُشْرِكُونَ ، رَبَّنَا أتِنَا فِي الدُّنْيَا حَسَنَةً وفِي اْلآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ )) ثُمَّ يُسَلِّمُ .",
-      "en": "The final tashahhud. Then he sits for the greetings, the final tashahhud, and recites them as before. When he reaches the words \"and I bear witness that Muhammad is His servant and His Messenger,\" he may, if he wishes, give the salam there, and his prayer is complete. Or, if he wishes, he may add after those words: \"may Allah bless him and grant him peace. He sent him with guidance and the religion of truth, to make it prevail over all religion, however much the polytheists may dislike it. Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.\" Then he gives the salam."
+      "en": "The final tashahhud. Then he sits for the greetings, the final tashahhud, and recites them as before. When he reaches the words \"and I bear witness that Muhammad is His servant and His Messenger,\" he may, if he wishes, give the salam there, and his prayer is complete. Or, if he wishes, he may add after those words: \"may Allah bless him and grant him peace. He sent him with guidance and the religion of truth, to make it prevail over all religion, however much the polytheists may dislike it. Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.\" Then he gives the salam.",
+      "ur": "آخری تشہد: پھر التحیات کے لیے بیٹھے، جو آخری تشہد ہے، اور اسے پہلے کی طرح پڑھے۔ جب ان الفاظ تک پہنچے: \"اور میں گواہی دیتا ہوں کہ محمد اس کے بندے اور اس کے رسول ہیں\" تو چاہے تو وہیں سلام پھیر دے، اور اس کی نماز پوری ہو گئی؛ اور چاہے تو ان الفاظ کے بعد یہ اضافہ کرے: \"اللہ ان پر درود و سلام بھیجے، اس نے انہیں ہدایت اور دینِ حق کے ساتھ بھیجا تاکہ اسے تمام دینوں پر غالب کر دے، اگرچہ مشرکوں کو ناگوار ہو۔ اے ہمارے رب! ہمیں دنیا میں بھلائی دے اور آخرت میں بھلائی دے اور ہمیں آگ کے عذاب سے بچا۔\" پھر سلام پھیرے۔",
+      "fr": "Le dernier tashahhud. Puis on s'assied pour les salutations, le dernier tashahhud, et on les récite comme auparavant. Arrivé aux mots « et j'atteste que Muhammad est Son serviteur et Son Messager », on peut, si on le veut, faire la salutation finale à cet endroit, et la prière est complète. Ou bien, si on le veut, on ajoute après ces mots : « qu'Allah prie sur lui et le salue. Il l'a envoyé avec la guidée et la religion de vérité, pour la faire triompher de toute religion, en dépit des associateurs. Notre Seigneur, accorde-nous une belle part ici-bas et une belle part dans l'au-delà, et préserve-nous du châtiment du Feu. » Puis on fait la salutation finale.",
+      "sw": "Tashahhudi ya mwisho: Kisha akae kwa ajili ya Attahiyyat, ambayo ni tashahhudi ya mwisho, na aisome kama ilivyopita. Akifika kwenye maneno: \"na nashuhudia kwamba Muhammad ni mja wake na Mtume wake\", akipenda atoe salamu hapo, na Swala yake imekamilika; na akipenda aongeze baada ya maneno hayo: \"rehema na amani ziwe juu yake. Amemtuma kwa uongofu na dini ya haki ili aipe nguvu juu ya dini zote, hata kama washirikina watachukia. Mola wetu, tupe katika dunia mema na katika Akhera mema, na utuepushe na adhabu ya Moto.\" Kisha atoe salamu."
     },
     {
       "h": "صلاة المغرب",
-      "hEn": "The Maghrib prayer"
+      "hEn": "The Maghrib prayer",
+      "hUr": "مغرب کی نماز",
+      "hFr": "La prière de Maghrib",
+      "hSw": "Swala ya Magharibi"
     },
     {
       "ar": "وَإِنْ صَلَّى فَرِيضَةَ الْمَغْرِبِ ، صَلَّى الرَّكْعَتَيْنِ اْلأُولَيَيْنِ بِفَاتِحَةِ الْكِتَابِ وَسُورَةٍ ، ثُمَّ قَعَدَ وَتَشَهَّدَ إِلى عَبْدِهِ وَرًسُولِهِ ، ثُمَّ قَامَ لِلرَّكْعَةِ الثَّالِثَةِ وَقَرأَ الْحَمْدَ وَحْدَهَا ثُمَّ رَكَعَ وَسَجَدَ وَتَشَهَّدَ التَّشَهُّدَ اْلأَخِيرَ وَسَلَّمَ ، وقَدْ تَمَّتْ صَلاَتُهُ .",
-      "en": "When he prays the obligatory Maghrib prayer, he prays the first two units with al-Fatiha and a sura, then sits and recites the tashahhud as far as \"His servant and His Messenger.\" Then he rises for the third unit and recites al-Fatiha alone, then bows, prostrates, recites the final tashahhud and gives the salam, and his prayer is complete."
+      "en": "When he prays the obligatory Maghrib prayer, he prays the first two units with al-Fatiha and a sura, then sits and recites the tashahhud as far as \"His servant and His Messenger.\" Then he rises for the third unit and recites al-Fatiha alone, then bows, prostrates, recites the final tashahhud and gives the salam, and his prayer is complete.",
+      "ur": "اور اگر مغرب کی فرض نماز پڑھے تو پہلی دو رکعتیں فاتحہ اور سورت کے ساتھ پڑھے، پھر بیٹھ کر \"اس کے بندے اور اس کے رسول\" تک تشہد پڑھے، پھر تیسری رکعت کے لیے اٹھے اور صرف فاتحہ پڑھے، پھر رکوع اور سجدہ کرے، آخری تشہد پڑھے اور سلام پھیرے، اور اس کی نماز پوری ہو گئی۔",
+      "fr": "Lorsqu'on prie la prière obligatoire de Maghrib, on prie les deux premières unités avec la Fatiha et une sourate, puis on s'assied et on récite le tashahhud jusqu'à « Son serviteur et Son Messager ». Puis on se relève pour la troisième unité et on récite la Fatiha seule, puis on s'incline, on se prosterne, on récite le dernier tashahhud et l'on fait la salutation finale, et la prière est complète.",
+      "sw": "Na akiswali faradhi ya Magharibi, huswali rakaa mbili za mwanzo kwa Al-Fatiha na sura, kisha hukaa na kusoma tashahhudi mpaka \"mja wake na Mtume wake\". Kisha husimama kwa rakaa ya tatu na kusoma Al-Fatiha peke yake, kisha hurukuu, husujudu, husoma tashahhudi ya mwisho na kutoa salamu, na Swala yake imekamilika."
     }
   ],
-  "n": "21"
+  "n": "21",
+  "tUr": "آخری دو رکعتیں اور آخری تشہد",
+  "sumUr": "تیسری اور چوتھی رکعت، آخری تشہد اور سلام، اور مغرب کی نماز کا طریقہ۔",
+  "tFr": "Les deux dernières unités et le dernier tashahhud",
+  "sumFr": "Les troisième et quatrième unités, le dernier tashahhud et la salutation finale, et la manière de prier Maghrib.",
+  "tSw": "Rakaa Mbili za Mwisho na Tashahhudi ya Mwisho",
+  "sumSw": "Rakaa ya tatu na ya nne, tashahhudi ya mwisho na salamu, na namna ya kuswali Magharibi."
 }

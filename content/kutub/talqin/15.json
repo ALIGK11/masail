@@ -9,40 +9,73 @@
   "body": [
     {
       "h": "(باب) في الصلوات الخمس",
-      "hEn": "The five daily prayers"
+      "hEn": "The five daily prayers",
+      "hUr": "پانچ نمازیں",
+      "hFr": "Les cinq prières quotidiennes",
+      "hSw": "Swala tano za kila siku"
     },
     {
       "ar": "فأَمَّا الصَّلاةُ : فَهِيَ عِبَادَةٌ بَدِنِيَّةٌ خَالِصَةٌ تَجِبُ على المُكَلَّفِ في الْيَومِ والَّليلَةِ خَمْسَ مَرَّاتٍ ، وهِيَ أولُ اللَّوازِمِ بَعدَ عِلْمِ الإعتِقَادِ .",
-      "en": "Prayer is a purely bodily act of worship, required of the accountable person five times in every day and night. It is the first of his duties after learning what he must believe."
+      "en": "Prayer is a purely bodily act of worship, required of the accountable person five times in every day and night. It is the first of his duties after learning what he must believe.",
+      "ur": "نماز ایک خالص بدنی عبادت ہے جو مکلف پر دن اور رات میں پانچ بار فرض ہے، اور عقیدے کا علم حاصل کرنے کے بعد یہی سب سے پہلا فریضہ ہے۔",
+      "fr": "La prière est un acte d'adoration purement corporel, obligatoire pour la personne responsable cinq fois par jour et par nuit. C'est la première de ses obligations après la connaissance de ce qu'elle doit croire.",
+      "sw": "Swala ni ibada ya mwili tupu inayomlazimu mukallaf mara tano kila mchana na usiku, nayo ndiyo faradhi ya kwanza baada ya kujifunza itikadi."
     },
     {
       "h": "المفروضات وبعض السنن والنوافل",
-      "hEn": "The obligatory prayers, with some sunna and voluntary prayers"
+      "hEn": "The obligatory prayers, with some sunna and voluntary prayers",
+      "hUr": "فرض نمازیں، اور کچھ سنتیں اور نوافل",
+      "hFr": "Les prières obligatoires, avec quelques prières sunna et surérogatoires",
+      "hSw": "Swala za faradhi, pamoja na baadhi ya sunna na nawafil"
     },
     {
       "ar": "الظهر : فَيَجِبُ عليهِ في وَقْتِ الظُّهرِ أربعُ ركعاتٍ يقرأُ في كُلِّ رَكْعَةٍ بِفاتِحَةِ الكتَابِ سِرّاً ، ولا يَزِيدُ عليها شيئاً مِنَ القرآنِ ، ثُمَّ يُؤْمَرُ أَنْ يُصَلَّيَ بَعدَ هَذِهِ الأَرَبعِ ركْعَتَيْنِ يقرأُ في كُلِّ رَكْعَةٍ فاتِحَةَ الكتابِ وسورةً ثُمَّ يُستَحَبُّ لَهُ أن يُصَلِّيَ بعدَ هَاتَينِ الركعَتَينِ ركْعَتَيْنِ تَطَوُّعاً ، يَقْرَأُ في كَلِّ ركعةٍ فَاتِحَةَ الكتابِ وَسُورَةً ، وتكونُ القِراءةُ في جَمِيعِ ذلكَ سِرّاً .",
-      "en": "Zuhr, the noon prayer. At the time of Zuhr he must pray four units (rak'as), reciting the Opening Chapter, al-Fatiha, silently in each, and adding nothing more from the Qur'an. He is then told to pray two units after these four, reciting al-Fatiha and a sura in each. After those two, it is recommended that he pray two more voluntary units, reciting al-Fatiha and a sura in each. The recitation in all of these is silent."
+      "en": "Zuhr, the noon prayer. At the time of Zuhr he must pray four units (rak'as), reciting the Opening Chapter, al-Fatiha, silently in each, and adding nothing more from the Qur'an. He is then told to pray two units after these four, reciting al-Fatiha and a sura in each. After those two, it is recommended that he pray two more voluntary units, reciting al-Fatiha and a sura in each. The recitation in all of these is silent.",
+      "ur": "ظہر: ظہر کے وقت اس پر چار رکعتیں فرض ہیں، ہر رکعت میں سورۂ فاتحہ آہستہ پڑھے اور اس پر قرآن میں سے کچھ زیادہ نہ کرے۔ پھر اسے حکم ہے کہ ان چار کے بعد دو رکعتیں پڑھے، ہر رکعت میں فاتحہ اور کوئی سورت۔ پھر ان دو کے بعد دو رکعتیں نفل پڑھنا مستحب ہے، ہر رکعت میں فاتحہ اور کوئی سورت۔ ان سب میں قراءت آہستہ ہوگی۔",
+      "fr": "Zuhr, la prière de midi. Au moment de Zuhr, elle doit prier quatre unités (rak'as), en récitant à voix basse dans chacune la Fatiha, sans rien y ajouter du Coran. Il lui est ensuite demandé de prier deux unités après ces quatre, en récitant dans chacune la Fatiha et une sourate. Puis il est recommandé de prier après ces deux unités deux autres unités surérogatoires, avec la Fatiha et une sourate dans chacune. La récitation, dans tout cela, se fait à voix basse.",
+      "sw": "Adhuhuri: Wakati wa Adhuhuri anapaswa kuswali rakaa nne, akisoma katika kila rakaa Al-Fatiha kimya, bila kuongeza chochote kutoka Qur'ani. Kisha anaamrishwa kuswali baada ya rakaa hizo nne rakaa mbili, akisoma katika kila rakaa Al-Fatiha na sura. Kisha inapendeza aswali baada ya rakaa hizo mbili rakaa nyingine mbili za sunna, akisoma katika kila rakaa Al-Fatiha na sura. Usomaji katika yote hayo ni wa kimya."
     },
     {
       "ar": "العصر : وَيَجِبُ عليهِ في وَقْتِ الْعَصْرِِ أرْبَعِ رَكَعَاتٍ ، وهِيَ فَرِيضَةُ الْعَصْرِ يقرأُ في كُلِّ رَكْعَةٍ منهَا فاتِحَةَ الكتَابِ وحدَهَا ، وتكونُ القِرَاءةُ فيها سِرّاً .",
-      "en": "Asr, the afternoon prayer. At the time of Asr he must pray four units, the obligatory Asr prayer, reciting al-Fatiha alone in each, silently."
+      "en": "Asr, the afternoon prayer. At the time of Asr he must pray four units, the obligatory Asr prayer, reciting al-Fatiha alone in each, silently.",
+      "ur": "عصر: عصر کے وقت اس پر چار رکعتیں فرض ہیں، اور وہ عصر کی فرض نماز ہے؛ ہر رکعت میں صرف فاتحہ پڑھے، اور قراءت آہستہ ہو۔",
+      "fr": "Asr, la prière de l'après-midi. Au moment de Asr, elle doit prier quatre unités, la prière obligatoire de Asr, en récitant dans chacune la Fatiha seule, à voix basse.",
+      "sw": "Alasiri: Wakati wa Alasiri anapaswa kuswali rakaa nne, nayo ni faradhi ya Alasiri, akisoma katika kila rakaa Al-Fatiha peke yake, kimya."
     },
     {
       "ar": "المغربُ : وَيَجِبُ عليهِ في وَقْتِ الْمَغْرِبِ ثَلاثُ رَكَعَاتٍ ، وهَيَ فَرِيضَةُ الْمَغرِبِ يَقرأُ في الرَّكعتَيْنِ الأُولَيَيْنِ فاتِحَةَ الكِتَابِ وسُورَةً ، وفي الرَّكعَةِ الثَّالِثَةِ فاتِحَةَ الْكِتَابِ وَحْدَهَا ، فَإِنْ كانَ إِمَاماً قَرَأَ جَهْراً في الرَّكعَتَيْنِ الأُولَيَيْنِ وَأَسَرَّ القِرَاءَةَ في الرَّكْعَةِ الثَّالثَةِ ، وإِنْ كانَ مَأمُوماً أَسَرَّ القِرَاءَةَ في الثَّلاَثِ الرَّكعاتِ كُلِّهَا ، ولا يقرأُ المأمُومُ خَلْفَ الإِمَامِ إِلاَّ فَاتِحَةَ الْكِتَابِ سِرّاً ، ويُسَنُّ لهُ سُنَّةً مُؤَكَدَّةً صَلاةُ ركْعَتَيْنِ مِنْ بعدِ فَرِيضَةِ المغربِ ، يَقرأُ في كلِّ ركعةٍ مِنهُمَا فاتِحَةَ الكِتَابِ وَسُورةً ، ويُستَحَبُّ لَهُ أنْ يُصَلَّيَ بَعدَهُمَا رَكعَتَيْنِ تَنَفُّلاً يقرأُ في كُلِّ واحِدَةٍ مِنهُمَا فاتِحَةَ الكِتَابِ وسُورَةً .",
-      "en": "Maghrib, the sunset prayer. At the time of Maghrib he must pray three units, the obligatory Maghrib prayer, reciting al-Fatiha and a sura in the first two and al-Fatiha alone in the third. If he is leading the prayer as imam, he recites aloud in the first two units and silently in the third; if he is following an imam, he recites silently in all three, and a follower recites nothing behind the imam but al-Fatiha, silently. It is a firmly established sunna for him to pray two units after the obligatory Maghrib prayer, reciting al-Fatiha and a sura in each, and it is recommended that he then pray two more voluntary units, reciting al-Fatiha and a sura in each."
+      "en": "Maghrib, the sunset prayer. At the time of Maghrib he must pray three units, the obligatory Maghrib prayer, reciting al-Fatiha and a sura in the first two and al-Fatiha alone in the third. If he is leading the prayer as imam, he recites aloud in the first two units and silently in the third; if he is following an imam, he recites silently in all three, and a follower recites nothing behind the imam but al-Fatiha, silently. It is a firmly established sunna for him to pray two units after the obligatory Maghrib prayer, reciting al-Fatiha and a sura in each, and it is recommended that he then pray two more voluntary units, reciting al-Fatiha and a sura in each.",
+      "ur": "مغرب: مغرب کے وقت اس پر تین رکعتیں فرض ہیں، اور وہ مغرب کی فرض نماز ہے؛ پہلی دو رکعتوں میں فاتحہ اور سورت پڑھے اور تیسری میں صرف فاتحہ۔ اگر امام ہو تو پہلی دو رکعتوں میں بلند آواز سے اور تیسری میں آہستہ پڑھے، اور اگر مقتدی ہو تو تینوں رکعتوں میں آہستہ پڑھے؛ مقتدی امام کے پیچھے صرف فاتحہ آہستہ پڑھتا ہے۔ مغرب کی فرض نماز کے بعد دو رکعتیں سنتِ مؤکدہ ہیں، ہر ایک میں فاتحہ اور سورت؛ اور ان کے بعد دو رکعت نفل پڑھنا مستحب ہے، ہر ایک میں فاتحہ اور سورت۔",
+      "fr": "Maghrib, la prière du coucher du soleil. Au moment de Maghrib, elle doit prier trois unités, la prière obligatoire de Maghrib, avec la Fatiha et une sourate dans les deux premières et la Fatiha seule dans la troisième. Si elle dirige la prière comme imam, elle récite à voix haute dans les deux premières unités et à voix basse dans la troisième ; si elle suit un imam, elle récite à voix basse dans les trois, car celui qui suit ne récite derrière l'imam que la Fatiha, à voix basse. Il est d'une sunna appuyée de prier deux unités après la prière obligatoire de Maghrib, avec la Fatiha et une sourate dans chacune, et il est recommandé de prier ensuite deux unités surérogatoires, avec la Fatiha et une sourate dans chacune.",
+      "sw": "Magharibi: Wakati wa Magharibi anapaswa kuswali rakaa tatu, nayo ni faradhi ya Magharibi, akisoma Al-Fatiha na sura katika rakaa mbili za mwanzo, na Al-Fatiha peke yake katika rakaa ya tatu. Ikiwa yeye ni imamu, husoma kwa sauti katika rakaa mbili za mwanzo na kimya katika ya tatu; na ikiwa ni maamuma, husoma kimya katika rakaa zote tatu, kwani maamuma hasomi nyuma ya imamu isipokuwa Al-Fatiha, kimya. Ni sunna iliyosisitizwa kuswali rakaa mbili baada ya faradhi ya Magharibi, akisoma katika kila rakaa Al-Fatiha na sura, na inapendeza aswali baada yake rakaa mbili za nafila, akisoma katika kila moja Al-Fatiha na sura."
     },
     {
       "ar": "العشاء : ويَجِبُ عليهِ في وقْتِ الْعِشَاءِ الآخِرَةِ أَرْبَعُ رَكَعَاتِ فَرِيضَةَ العِشَاءِ الآخِرَةِ يَقْرأُ في الرَّكعَتَيْنِ الأُولِيَيْنِ فاتِحَةَ الكِتَابِ وسُورَةً جَهْراً . إِنْ كانَ إِمَاماً وسِرّاً إِنْ كانَ مَنْفَرِداً ، ولا يَقْرَأُ المأْمُومُ خَلْفَ الإِمَامِ إِلاَّ فاتِحَةَ الكِتَابِ سِرّاً ، ويَقرأُ في الرَّكعتَيْنِ الأُخْرَيَيْنِ فاتِحَةَ الكِتَابِ وَحْدَهَا سِرّاً ، انْ كانَ إِمَاماً أو مَأمُوماً أو مُنْفَرِداً ، وَيُؤْمَرُ أَنْ يُصَلِّيَ بعدَ هَذِهِ الفَرِيضَةِ رَكْعَتَيْنِ بِفَاتِحَةِ الْكِتَابِ وَسُورَةً .",
-      "en": "Isha, the night prayer. At the time of the later evening prayer he must pray four units, the obligatory Isha prayer. In the first two he recites al-Fatiha and a sura, aloud if he is the imam and silently if he prays alone; a follower recites nothing behind the imam but al-Fatiha, silently. In the last two units he recites al-Fatiha alone, silently, whether he is imam, follower or praying alone. After this obligatory prayer he is told to pray two units with al-Fatiha and a sura."
+      "en": "Isha, the night prayer. At the time of the later evening prayer he must pray four units, the obligatory Isha prayer. In the first two he recites al-Fatiha and a sura, aloud if he is the imam and silently if he prays alone; a follower recites nothing behind the imam but al-Fatiha, silently. In the last two units he recites al-Fatiha alone, silently, whether he is imam, follower or praying alone. After this obligatory prayer he is told to pray two units with al-Fatiha and a sura.",
+      "ur": "عشاء: عشاء کے وقت اس پر چار رکعتیں فرض ہیں۔ پہلی دو رکعتوں میں فاتحہ اور سورت پڑھے، امام ہو تو بلند آواز سے اور اکیلا ہو تو آہستہ؛ مقتدی امام کے پیچھے صرف فاتحہ آہستہ پڑھے۔ آخری دو رکعتوں میں صرف فاتحہ آہستہ پڑھے، خواہ امام ہو، مقتدی ہو یا اکیلا۔ اور اسے حکم ہے کہ اس فرض کے بعد دو رکعتیں فاتحہ اور سورت کے ساتھ پڑھے۔",
+      "fr": "Isha, la prière de la nuit. Au moment de la prière du soir, elle doit prier quatre unités, la prière obligatoire de Isha. Dans les deux premières, elle récite la Fatiha et une sourate, à voix haute si elle est imam et à voix basse si elle prie seule ; celui qui suit ne récite derrière l'imam que la Fatiha, à voix basse. Dans les deux dernières unités, elle récite la Fatiha seule, à voix basse, qu'elle soit imam, suiveuse ou seule. Il lui est demandé de prier après cette prière obligatoire deux unités avec la Fatiha et une sourate.",
+      "sw": "Isha: Wakati wa Isha anapaswa kuswali rakaa nne, faradhi ya Isha. Katika rakaa mbili za mwanzo husoma Al-Fatiha na sura, kwa sauti akiwa imamu na kimya akiswali peke yake; maamuma hasomi nyuma ya imamu isipokuwa Al-Fatiha, kimya. Katika rakaa mbili za mwisho husoma Al-Fatiha peke yake kimya, akiwa imamu, maamuma au peke yake. Na anaamrishwa kuswali baada ya faradhi hii rakaa mbili kwa Al-Fatiha na sura."
     },
     {
       "ar": "الوتر : وَيَجِبُ عليهِ مَا بَيْنَ الْعِشَاءِ الأخِيرَةِ إِلى الْفَجْرِ ثَلاَثُ رَكَعَاتٍ وَهِيَ الْوَتْرُ يَقْرأُ في الثَّلاَثِ كُلِّهَا فاتِحَةَ الكِتَابِ وسُورَةً .",
-      "en": "Witr. Between the later evening prayer and dawn he must pray three units, the witr prayer, reciting al-Fatiha and a sura in all three."
+      "en": "Witr. Between the later evening prayer and dawn he must pray three units, the witr prayer, reciting al-Fatiha and a sura in all three.",
+      "ur": "وتر: عشاء سے فجر تک کے درمیان اس پر تین رکعتیں لازم ہیں، اور وہ وتر ہے؛ تینوں میں فاتحہ اور سورت پڑھے۔",
+      "fr": "Witr. Entre la prière du soir et l'aube, elle doit prier trois unités, la prière du witr, en récitant la Fatiha et une sourate dans les trois.",
+      "sw": "Witri: Kati ya Isha na alfajiri anapaswa kuswali rakaa tatu, nazo ni Witri, akisoma katika zote tatu Al-Fatiha na sura."
     },
     {
       "ar": "الفجر : فَإِذَا طَلَعَ الْفَجْرُ سُنَّ لَهُ أَنْ يُصَلِّيَ ركْعَتَيْنِ وَهِيَ سُنَّةُ الْفَجْرِ ، فَيَقْرَأُ في كُلِّ واحِدَةٍ مِنْهُمَا فَاتِحَةَ الْكِتَابِ وَسُورَةً وَيَجِبُ عليهِ بَعْدَ ذَلِكَ أَنْ يُصَلِّيَ ركْعَتَيْنِ وَهِيَ فَرِيضةُ الْفَجْرِ يَقْراُ في كُلِّ واحِدَةٍ مِنْهُمَا فاتِحَةَ الكِتَابِ وسُورَةً جَهْراً إِنْ كانَ إِمَاماً ، وَسِرّاً إنْ كانَ مُنْفَرِداً ، وَلاَ يَقْرَأُ الْمَأْمُومُ خَلْفَ إِمَامِهِ إِلاَّ فاتِحَةَ الكِتَابِ وحْدَهَا سِرّاً .",
-      "en": "Fajr, the dawn prayer. When dawn breaks, it is sunna for him to pray two units, the sunna of Fajr, reciting al-Fatiha and a sura in each. After that he must pray two units, the obligatory Fajr prayer, reciting al-Fatiha and a sura in each, aloud if he is the imam and silently if he prays alone. A follower recites nothing behind his imam but al-Fatiha alone, silently."
+      "en": "Fajr, the dawn prayer. When dawn breaks, it is sunna for him to pray two units, the sunna of Fajr, reciting al-Fatiha and a sura in each. After that he must pray two units, the obligatory Fajr prayer, reciting al-Fatiha and a sura in each, aloud if he is the imam and silently if he prays alone. A follower recites nothing behind his imam but al-Fatiha alone, silently.",
+      "ur": "فجر: جب فجر طلوع ہو تو اس کے لیے دو رکعتیں پڑھنا سنت ہے، اور وہ فجر کی سنت ہے؛ ہر ایک میں فاتحہ اور سورت۔ اس کے بعد اس پر دو رکعتیں فرض ہیں، اور وہ فجر کی فرض نماز ہے؛ ہر ایک میں فاتحہ اور سورت، امام ہو تو بلند آواز سے اور اکیلا ہو تو آہستہ۔ مقتدی اپنے امام کے پیچھے صرف فاتحہ آہستہ پڑھے۔",
+      "fr": "Fajr, la prière de l'aube. Lorsque l'aube se lève, il est sunna de prier deux unités, la sunna de Fajr, avec la Fatiha et une sourate dans chacune. Ensuite, elle doit prier deux unités, la prière obligatoire de Fajr, avec la Fatiha et une sourate dans chacune, à voix haute si elle est imam et à voix basse si elle prie seule. Celui qui suit ne récite derrière son imam que la Fatiha seule, à voix basse.",
+      "sw": "Alfajiri: Alfajiri inapochomoza, ni sunna kwake kuswali rakaa mbili, nazo ni sunna ya Alfajiri, akisoma katika kila moja Al-Fatiha na sura. Baada ya hapo anapaswa kuswali rakaa mbili, nazo ni faradhi ya Alfajiri, akisoma katika kila moja Al-Fatiha na sura, kwa sauti akiwa imamu na kimya akiswali peke yake. Maamuma hasomi nyuma ya imamu wake isipokuwa Al-Fatiha peke yake, kimya."
     }
   ],
-  "n": "15"
+  "n": "15",
+  "tUr": "پانچ نمازیں اور ان کی سنتیں",
+  "sumUr": "ہر نماز کی رکعتیں، کہاں جہری اور کہاں سری قراءت ہے، اور ساتھ کی سنتیں۔",
+  "tFr": "Les cinq prières et leurs sunnas",
+  "sumFr": "Le nombre d'unités de chaque prière, ce qui se récite à voix haute ou à voix basse, et les prières surérogatoires qui les accompagnent.",
+  "tSw": "Swala Tano na Sunna Zake",
+  "sumSw": "Idadi ya rakaa za kila Swala, kinachosomwa kwa sauti au kimya, na sunna zinazoambatana nazo."
 }

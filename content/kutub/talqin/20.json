@@ -11,20 +11,38 @@
   "body": [
     {
       "h": "الركعةُ الثانية",
-      "hEn": "The second unit"
+      "hEn": "The second unit",
+      "hUr": "دوسری رکعت",
+      "hFr": "La deuxième unité",
+      "hSw": "Rakaa ya pili"
     },
     {
       "ar": "ثُمَّ يَقُومُ إلى الرَّكْعَةِ الثَّانِيَةِ بِتَكْبِيرَةٍ يَقْطَعُهَا قَبْلَ أَنْ يَسْتَوِيَ قَائِماً ، ويُقَدِّمُ جَبْهَتَهُ ، ثُمَّ يَدَيْهِ ، ثُمَّ رُكْبَتَيْهِ ، ثُمَّ يُبَسْمِلُ ، وَيَقْرأُ الْفَاتِحَةَ ، ثُمَّ يَسْكُتُ سَكْتَةً خَفِيفَةً ، ثُمَّ يَركَعُ وَيَسْجُدُ عَلَى حَسَبِ مَامَرَّ فِي الرَّكْعَةِ اْلأُولى ، ثُمَّ يَرْفَعُ رَأْسَهُ مِنَ السَّجْدَةِ الثَّانِيَةِ إِلى الْجُلُوسِ ، فَيَقْعُدُ لِلتَّحِيَّاتِ وَهِيَ التَّشَهُدُ اْلأَوّلُ فَيَقُولُ :",
-      "en": "Then he rises for the second unit with a takbir, which he finishes before he is fully upright, lifting first his forehead, then his hands, then his knees. He says the basmala, recites al-Fatiha and pauses briefly; then he bows and prostrates as in the first unit. Then he raises his head from the second prostration to sit, and sits for the greetings, al-tahiyyat, which is the first tashahhud, saying:"
+      "en": "Then he rises for the second unit with a takbir, which he finishes before he is fully upright, lifting first his forehead, then his hands, then his knees. He says the basmala, recites al-Fatiha and pauses briefly; then he bows and prostrates as in the first unit. Then he raises his head from the second prostration to sit, and sits for the greetings, al-tahiyyat, which is the first tashahhud, saying:",
+      "ur": "پھر تکبیر کہتے ہوئے دوسری رکعت کے لیے اٹھے، اور تکبیر سیدھا کھڑا ہونے سے پہلے ختم کرے؛ پہلے پیشانی اٹھائے، پھر ہاتھ، پھر گھٹنے۔ پھر بسم اللہ پڑھے، فاتحہ پڑھے اور ذرا ٹھہرے، پھر پہلی رکعت کی طرح رکوع اور سجدہ کرے۔ پھر دوسرے سجدے سے سر اٹھا کر بیٹھ جائے اور التحیات کے لیے بیٹھے، جو پہلا تشہد ہے، اور کہے:",
+      "fr": "Puis on se relève pour la deuxième unité avec un takbir, achevé avant d'être complètement debout, en levant d'abord le front, puis les mains, puis les genoux. On dit la basmala, on récite la Fatiha et l'on marque une courte pause ; puis on s'incline et on se prosterne comme dans la première unité. Puis on relève la tête de la seconde prosternation pour s'asseoir, et l'on s'assied pour les salutations (al-tahiyyat), qui sont le premier tashahhud, en disant :",
+      "sw": "Kisha asimame kwa rakaa ya pili kwa takbira, ambayo aimalize kabla hajasimama sawasawa, akitanguliza kuinua paji la uso, kisha mikono, kisha magoti. Kisha aseme Bismillah, asome Al-Fatiha na anyamaze kidogo; kisha arukuu na asujudu kama ilivyopita katika rakaa ya kwanza. Kisha ainue kichwa kutoka sijda ya pili akae, na akae kwa ajili ya Attahiyyat, ambayo ni tashahhudi ya kwanza, aseme:"
     },
     {
       "h": "التشهدُ الأول",
-      "hEn": "The first tashahhud"
+      "hEn": "The first tashahhud",
+      "hUr": "پہلا تشہد",
+      "hFr": "Le premier tashahhud",
+      "hSw": "Tashahhudi ya kwanza"
     },
     {
       "ar": "(( التَّحِيَّاتُ الْمبَارَكَاتُ لِلّهِ ، والصَّلَوَاتُ والطَّيِّبَاتُ ، السَّلاَمُ عَلَى النَّبِيِّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، والسَّلاَمُ عَلَيْنَا وَعَلىَ عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لاَ إِلهَ إلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ ، وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ )) .",
-      "en": "\"All blessed greetings belong to Allah, and all prayers and all good things. Peace be upon the Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, alone, without partner, and I bear witness that Muhammad is His servant and His Messenger.\""
+      "en": "\"All blessed greetings belong to Allah, and all prayers and all good things. Peace be upon the Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, alone, without partner, and I bear witness that Muhammad is His servant and His Messenger.\"",
+      "ur": "\"تمام بابرکت تحیات اللہ کے لیے ہیں، اور تمام نمازیں اور پاکیزہ چیزیں۔ نبی پر سلام ہو اور اللہ کی رحمت اور اس کی برکتیں۔ ہم پر اور اللہ کے نیک بندوں پر سلام ہو۔ میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اور میں گواہی دیتا ہوں کہ محمد اس کے بندے اور اس کے رسول ہیں۔\"",
+      "fr": "« Les salutations bénies sont à Allah, ainsi que les prières et les bonnes choses. Que la paix soit sur le Prophète, ainsi que la miséricorde d'Allah et Ses bénédictions. Que la paix soit sur nous et sur les vertueux serviteurs d'Allah. J'atteste qu'il n'y a de dieu qu'Allah, Seul, sans associé, et j'atteste que Muhammad est Son serviteur et Son Messager. »",
+      "sw": "\"Maamkizi yenye baraka ni ya Allah, pamoja na Swala na mambo mazuri. Amani iwe juu ya Mtume, na rehema za Allah na baraka zake. Amani iwe juu yetu na juu ya waja wema wa Allah. Nashuhudia kwamba hapana mungu ila Allah, peke yake, hana mshirika, na nashuhudia kwamba Muhammad ni mja wake na Mtume wake.\""
     }
   ],
-  "n": "20"
+  "n": "20",
+  "tUr": "دوسری رکعت اور پہلا تشہد",
+  "sumUr": "دوسری رکعت کے لیے اٹھنا، اور التحیات کے الفاظ۔",
+  "tFr": "La deuxième unité et le premier tashahhud",
+  "sumFr": "Se relever pour la deuxième unité, et les paroles du tashahhud.",
+  "tSw": "Rakaa ya Pili na Tashahhudi ya Kwanza",
+  "sumSw": "Kusimama kwa rakaa ya pili, na maneno ya tashahhudi."
 }
