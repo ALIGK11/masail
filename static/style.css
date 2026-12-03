@@ -58,7 +58,7 @@ main{max-width:880px;margin:0 auto;padding:22px 14px 40px}
 .hero::before{content:"";position:absolute;inset:0;opacity:.18;pointer-events:none;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='1.6'%3E%3Crect x='55' y='55' width='110' height='110'/%3E%3Crect x='55' y='55' width='110' height='110' transform='rotate(45 110 110)'/%3E%3Ccircle cx='110' cy='110' r='38'/%3E%3C/g%3E%3C/svg%3E");background-size:160px}
 .hero>*{position:relative}
-.hero img{display:block;margin:0 auto 10px;border-radius:6px}
+.hero img{display:block;margin:0 auto 18px;border-radius:6px}
 .hero h1{margin:0;font-size:clamp(44px,9vw,68px);line-height:1.15;color:var(--gold)}
 .hero .sub{margin:2px 0 6px;font-size:clamp(26px,5vw,34px);font-weight:700}
 .hero .tag{margin:0 auto 18px;color:#d9e2de;font-size:19px;max-width:34em}

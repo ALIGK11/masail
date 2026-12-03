@@ -51,7 +51,7 @@ def q_page(it):
 
 def home_page():
     return page(f'<div class="q home" style="top:60px;bottom:60px;flex-direction:column;gap:6px">'
-                f'<img src="file://{ROOT}/tools/logo-src.png" style="width:150px;border-radius:8px;margin-bottom:10px">'
+                f'<img src="file://{ROOT}/tools/logo-src.png" style="width:150px;border-radius:8px;margin-bottom:26px">'
                 f'<h1>{e(site["title"])}</h1><p>{e(site["subtitle"])}</p>'
                 f'<p style="font-size:26px;font-weight:400;color:#C5A059;margin-top:18px" dir="ltr"><span style="font-family:Cinzel">{e(site["brand"])}</span> · <span style="font-family:system-ui,Arial">{e(site["handle"])}</span></p></div>')
 

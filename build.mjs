@@ -203,7 +203,7 @@ ${L.dir === 'rtl' ? `<link rel="preload" href="${pre}fonts/amiri-arabic-400-norm
 <a class="skip" href="#main">${ui.skip}</a>
 <header class="top">
   <a class="brand" href="${link(pre, L.base)}">
-    <img src="${pre}logo-96.webp" alt="" width="48" height="43">
+    <img src="${pre}logo-96.webp" alt="" width="48" height="39">
     <span><b lang="en" dir="ltr">${esc(site.brand)}</b><small>${esc(L.title)} · ${esc(L.subtitle)}</small></span>
   </a>
   <nav class="tools" aria-label="${ui.sections}">
@@ -257,7 +257,7 @@ function home(L) {
 </section>`;
   const body = `
 <section class="hero">
-  <img src="${pre}logo.webp" alt="${L.code === 'ar' ? 'شعار أهل الاستقامة' : 'AHL AL-ISTIQAMA logo'}" width="132" height="119">
+  <img src="${pre}logo.webp" alt="${L.code === 'ar' ? 'شعار أهل الاستقامة' : 'AHL AL-ISTIQAMA logo'}" width="132" height="108">
   <h1>${esc(L.title)}</h1>
   <p class="sub">${esc(L.subtitle)}</p>
   <p class="tag">${esc(L.tagline)}</p>
