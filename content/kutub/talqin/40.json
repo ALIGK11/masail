@@ -1,0 +1,36 @@
+{
+  "part": "siyam",
+  "t": "صوم رمضان وقيامه",
+  "tEn": "The Fast of Ramadan and Its Night Prayer",
+  "sum": "صفة الصوم وما يفطر الصائم، ونية الصوم من الليل، وقيام ليالي رمضان.",
+  "sumEn": "How to fast and what breaks the fast, the intention made at night, and prayer in the nights of Ramadan.",
+  "pages": "٤٢–٤٤",
+  "see": [],
+  "body": [
+    {
+      "h": "الصَّوم",
+      "hEn": "Fasting"
+    },
+    {
+      "ar": "وَأَمَّا الصَّوْمُ فَهُو مِنَ الْعِبَادَاتِ الْبَدِنِيَّةِ الْخَالِصَةِ والْوَاجِبُ مِنْهُ عَلَى الْمُكَلَّفِ صِيَامُ شَهْرٍ فِي كُلِّ عَامٍ ، وَهُوَ شَهْرُ رَمَضَانَ الْمُبَارَكُ .",
+      "en": "Fasting is among the purely bodily acts of worship. What is obligatory upon the accountable person is to fast one month every year: the blessed month of Ramadan."
+    },
+    {
+      "ar": "صِفَةُ الصَّوْم : وَصِفَةُ الصَّوْمِ أَنْ يُمْسِكَ الصَّائِمُ مِنْ طُلُوعِ الْفَجْرِ إِلى الْغُرُوبِ ، عَنِ اْلأَكْلِ وَالشُّرْبِ وّالجِمَاعِ ، وَيَتَعَفَّفَ عَنِ الْقَوْلِ الْفُحْشِ وَالْغَيْبَةِ وَالنَّمِيمَةِ وَيَتَجَنَّبَ جَمِيعَ الْمَعَاصِي ، فَإِنَّ الْمَعَاصِيَ مُفْطِرَةٌ لِلصَّائِمِ وَمُبْطِلَةٌ لِصِيَامِهِ ، وَكَذَلِكَ اْلأَكْلُ وَالشُّرْبُ وَالجِمَاعُ وَاْلإِسْتِمْنَاءُ فَإِنَّ جَمِيعَ ذَلِكَ مُفْطِرَةٌ لِلصَّائِمِ ، وَاْلإِخْتِلاَفُ فِيمَنْ أَكَلَ أَوْ شَرِبَ نَاسِياً ، قِيلَ : فَسَدَ صِيَامُهُ وَعَلَيْهِ ، الْبَدَلً ، وَقِيلَ : لاَ بَدَلَ عَلَيْهِ ِلأَنَّ النِّسْيَانَ مَعْفُوٌّ عَنِ اْلإِنْسَانِ .",
+      "en": "How to fast. The one fasting abstains, from the break of dawn until sunset, from eating, drinking and marital relations; he keeps himself from obscene speech, backbiting and tale-bearing, and avoids all sins, for sins break the fast and nullify it, just as eating, drinking, intercourse and self-gratification all break the fast. There is disagreement about one who eats or drinks out of forgetfulness: some say his fast is spoiled and he must make it up; others say he need not make it up, for a person is pardoned for what he forgets."
+    },
+    {
+      "ar": "شرط الصوم : وَشَرْطَ صِحَّةِ الصُّومِ أَنْ يَنْوِيَ مِنَ الَّليْلِ أَنَّهُ يَصْبِحَ صَائِماً فَرْضَ رَمَضَانَ طَاعَةً لِلَّهِ وَلِرَسُولِهِ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَإِنْ لَمْ يَنْوِ الصِّيَامَ مِنَ الَّليْلِ فَلاَ صِيَامَ لَهُ وَلاَ يُصْبِحُ جُنُباً فَإِنْ اَصْبَحَ جُنُباً فَلاَ صِيَامَ لَهُ وَعَلى الْجُنُبِ أَنْ يَقُومَ قَبْلَ أَنْ يَطْلُعَ الْفَجْرُ فَيَغْتَسِلَ ، وَمِنَ احْتَلَمَ فِي نَهَارِهِ فَلْيُبَادِرْ إِلى الْغُسْلِ وَلاَ شَيْءَ عَلَيْهِ وَاللَّهُ أَعْلَمُ .",
+      "en": "The condition of fasting. For the fast to be valid, one must intend during the night to begin the morning fasting the obligatory fast of Ramadan, in obedience to Allah and to His Messenger Muhammad, peace and blessings be upon him; whoever does not intend the fast during the night has no fast. Nor may he begin the morning in a state of major impurity; whoever does so has no fast, so the one in that state must rise before dawn and bathe. Whoever has a wet dream during the day should hasten to bathe, and nothing is held against him. And Allah knows best."
+    },
+    {
+      "h": "قيام رمضان",
+      "hEn": "Night prayer in Ramadan"
+    },
+    {
+      "ar": "وَيُؤْمَرُ أَنْ يَقُومَ لِيَالِيَ رَمَضَانَ مَا بَيْنَ الْعَتَمَةِ إِلى الْفَجْرِ فَيُصَلِّي مَا شَاءَ اللَّهُ لَهُ مِنَ الصَّلَواتِ ، وَيَنْبَغِي لَهُ أَنْ يُصَلِّيَ فِي كُلِّ لَيْلَةٍ عِشْرِينَ رَكْعَةً لاَ أَقَلَّ مِنْ ذَلِكَ ، وَأِن اقْتَصَرَ عَلَى اثْنَتَيْ عَشَرَةَ رَكْعَةً أَجْزَاهُ ، وَلاَ بُدَّ مِنَ الْوَتْرِ فِي لَيْلِ رَمَضَانَ .",
+      "en": "He is told to stand in prayer during the nights of Ramadan, between the late evening prayer and dawn, praying as much as Allah wills for him. It is fitting that he pray twenty units each night and no fewer; if he limits himself to twelve units, that suffices. And the witr must not be left out in the nights of Ramadan."
+    }
+  ],
+  "n": "40"
+}

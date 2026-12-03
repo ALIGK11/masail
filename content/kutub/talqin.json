@@ -40,6 +40,22 @@
       "hUr": "نماز کی شرائط: طہارت، لباس اور جگہ",
       "hFr": "Les conditions de la prière : pureté, vêtement et lieu",
       "hSw": "Masharti ya Swala: Twahara, Mavazi na Mahali"
+    },
+    {
+      "id": "siyam",
+      "h": "الصوم",
+      "hEn": "Fasting",
+      "hUr": "روزہ",
+      "hFr": "Le jeûne",
+      "hSw": "Saumu"
+    },
+    {
+      "id": "huquq",
+      "h": "الحقوق: الأولاد والأرحام والجيران والأصحاب والضيف",
+      "hEn": "Rights: Children, Kin, Neighbours, Companions and Guests",
+      "hUr": "حقوق: اولاد، رشتہ دار، پڑوسی، ساتھی اور مہمان",
+      "hFr": "Les droits : enfants, proches, voisins, compagnons et invités",
+      "hSw": "Haki: Watoto, Jamaa, Majirani, Wenzi na Wageni"
     }
   ],
   "titleUr": "تلقین الصبیان: ہر انسان پر لازم بنیادی باتیں",
