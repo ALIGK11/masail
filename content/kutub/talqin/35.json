@@ -9,20 +9,38 @@
   "body": [
     {
       "h": "التيمم",
-      "hEn": "Tayammum"
+      "hEn": "Tayammum",
+      "hUr": "تیمم",
+      "hFr": "Le tayammum",
+      "hSw": "Tayammamu"
     },
     {
       "ar": "وَإِنْ لَمْ يَجِدِ الْمَاءَ أَوْ وَجَدَهُ وَلَمْ يُمْكِنْهُ أَنْ يَتَوَضَّأَ بِهِ فَإِنَّهُ يَتَيَمَّمُ بِالتُّرَابِ الصَّعِيدِ الطَّاهِرِ ، فَيَضْرِبُ بِكَفَّيْهِ اْلأَرْضَ ثُمَّ يَرْفَعُهُمَا فَيَمْسَحُ بِهِمَا وَجْهَهُ ، ثُمَّ يَضْرِبُ ضَرْبَةً ثَانِيَةً فَيَمْسَحُ بِهِمَا يَدَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا إِلى الرِّسْغَيْنِ ، وَذَلِكَ بَعْدَ مَا يُسَمِّيَ اللَّهَ عَلى تَيَمُّمِهِ ، وَيَقْصِدُ بِتَيَمُّمِهِ رَفْعَ الْحَدَثِ وَإِبَاحَةِ الصَّلاَةِ .",
-      "en": "If he finds no water, or finds it but cannot use it for ablution, he performs tayammum with clean earth. He strikes the ground with his palms, lifts them and wipes his face with them; then he strikes a second time and wipes his hands with them, front and back, up to the wrists. He does this after saying Allah's name over his tayammum, intending by it to lift his state of impurity and to make prayer permissible for him."
+      "en": "If he finds no water, or finds it but cannot use it for ablution, he performs tayammum with clean earth. He strikes the ground with his palms, lifts them and wipes his face with them; then he strikes a second time and wipes his hands with them, front and back, up to the wrists. He does this after saying Allah's name over his tayammum, intending by it to lift his state of impurity and to make prayer permissible for him.",
+      "ur": "اگر پانی نہ پائے، یا پائے مگر اس سے وضو نہ کر سکے، تو پاک مٹی سے تیمم کرے۔ اپنی ہتھیلیاں زمین پر مارے، اٹھا کر ان سے چہرے کا مسح کرے؛ پھر دوسری بار مارے اور ان سے ہاتھوں کا اوپر اور نیچے سے کلائیوں تک مسح کرے۔ یہ اپنے تیمم پر اللہ کا نام لینے کے بعد کرے، اس سے ناپاکی دور کرنے اور نماز کو اپنے لیے جائز بنانے کی نیت کرتے ہوئے۔",
+      "fr": "S'il ne trouve pas d'eau, ou s'il en trouve mais ne peut s'en servir pour les ablutions, il fait le tayammum avec une terre pure. Il frappe le sol de ses paumes, les relève et s'en essuie le visage ; puis il frappe une seconde fois et s'en essuie les mains, dessus et dessous, jusqu'aux poignets. Il le fait après avoir prononcé le nom d'Allah sur son tayammum, avec l'intention de lever son état d'impureté et de se rendre la prière permise.",
+      "sw": "Asipopata maji, au akayapata lakini hawezi kutawadha nayo, hufanya tayammamu kwa udongo safi. Hupiga ardhi kwa viganja vyake, huviinua na kupangusa uso wake navyo; kisha hupiga mara ya pili na kupangusa mikono yake navyo, juu na chini, hadi kwenye vifundo vya mikono. Hufanya hivyo baada ya kulitaja jina la Allah juu ya tayammamu yake, akikusudia kwayo kuondoa hadathi na kujihalalishia swala."
     },
     {
       "h": "ما يجوز به التيمم وما لا يجوز",
-      "hEn": "What tayammum may and may not be done with"
+      "hEn": "What tayammum may and may not be done with",
+      "hUr": "کن چیزوں سے تیمم جائز ہے اور کن سے نہیں",
+      "hFr": "Ce avec quoi le tayammum se fait ou non",
+      "hSw": "Kinachofaa na kisichofaa kufanyia tayammamu"
     },
     {
       "ar": "وَلاَ يَتَيَمَّمَ بِرَمَادٍ ، وَلاَ بِجَصِّ وَلاَ صَارُوجٍ ، وَلاَ بِنُورَةٍ وَلاَ بِسَبْخَةٍ ، وَلاَ بِرَمْلَةٍ وَلاَ بِطِينٍ رَطْبٍ ، وَإِنَّمَا يَتَيَمَّمُ بالتُّرَابِ الَّذِي لَهُ غُبَارٌ فَإِنَّ لَمْ يُمْكِنْكَ وُجُودُهُ فَتَيَمَّمْ بِمَا هَُوَ أَقْرَبُ شَبَهاً إِلى التُّرَابِ مِنْ هَذِهِ اْلأَشْيَاءِ وَاللَّهُ أَعْلَمُ .",
-      "en": "Tayammum is not done with ashes, gypsum, lime mortar (saruj), quicklime, salty marsh earth, sand or wet mud; it is done only with earth that has dust in it. If you cannot find such earth, perform tayammum with whichever of these things most resembles earth. And Allah knows best."
+      "en": "Tayammum is not done with ashes, gypsum, lime mortar (saruj), quicklime, salty marsh earth, sand or wet mud; it is done only with earth that has dust in it. If you cannot find such earth, perform tayammum with whichever of these things most resembles earth. And Allah knows best.",
+      "ur": "راکھ، چونا گچ، صاروج، کلی کا چونا، شور زدہ زمین، ریت یا گیلی مٹی سے تیمم نہیں کیا جاتا؛ تیمم صرف اس مٹی سے ہوتا ہے جس میں غبار ہو۔ اگر ایسی مٹی نہ مل سکے تو ان چیزوں میں سے جو مٹی سے سب سے زیادہ مشابہ ہو اس سے تیمم کرو۔ واللہ اعلم۔",
+      "fr": "On ne fait pas le tayammum avec de la cendre, du gypse, du mortier de chaux (sârûj), de la chaux vive, une terre salée de marais, du sable ou de la boue humide ; on le fait seulement avec une terre qui contient de la poussière. Si tu ne peux trouver une telle terre, fais le tayammum avec celle de ces choses qui ressemble le plus à la terre. Et Allah est plus savant.",
+      "sw": "Tayammamu haifanywi kwa majivu, jasi, saruji ya chokaa, chokaa, ardhi ya chumvi, mchanga wala tope bichi; hufanywa tu kwa udongo wenye vumbi. Usipoweza kupata udongo kama huo, fanya tayammamu kwa kile kati ya vitu hivi kinachofanana zaidi na udongo. Na Allah ndiye mjuzi zaidi."
     }
   ],
-  "n": "35"
+  "n": "35",
+  "tUr": "تیمم",
+  "sumUr": "پانی نہ ہو تو تیمم، اس کا طریقہ، اور کن چیزوں سے تیمم جائز ہے۔",
+  "tFr": "Le tayammum, purification par la terre",
+  "sumFr": "Le tayammum en l'absence d'eau, sa manière, et ce avec quoi il peut se faire.",
+  "tSw": "Tayammamu",
+  "sumSw": "Tayammamu pale maji yasipopatikana, namna yake, na vitu vinavyofaa kufanyia tayammamu."
 }
