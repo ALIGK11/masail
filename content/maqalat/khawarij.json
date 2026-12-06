@@ -1,80 +1,131 @@
 {
-  "slug": "khawarij",
-  "order": 2,
-  "title": "الإباضية والخوارج: ما الفرق؟",
-  "titleEn": "The Ibadis and the Kharijites: what is the difference?",
-  "summary": "يخلط بعض الناس بين الإباضية والخوارج. هذه المقالة تبيّن الفرق بنصوص من كتب الإباضية ومن كتب غيرهم.",
-  "summaryEn": "Some people confuse the Ibadis with the Kharijites. This article shows the difference with texts from Ibadi books and from others.",
-  "blocks": [
-    {
-      "p": "يتبيّن الفرق من ثلاثة نصوص: موقف عبد الله بن إباض من الأزارقة، وحكم الإباضية على المخالف من أهل القبلة، وسيرتهم معه.",
-      "pEn": "The difference shows in three sets of texts: Abdullah ibn Ibad's stance on the Azariqa, the Ibadi ruling on other Muslims who differ, and how they treated them."
-    },
-    {
-      "h": "١. مفارقة الأزارقة منذ البداية",
-      "hEn": "1. Parting from the Azariqa from the start"
-    },
-    {
-      "p": "روى البرادي أن عبد الله بن إباض لما عزم القوم على الخروج قال: «أعن هؤلاء أخرج معهم»، وكتب إلى عبد الملك بن مروان: «إنا براء إلى الله من ابن الأزرق وصنيعه واتباعه». ونقل الأشعري:",
-      "pEn": "Al-Barradi reports that when the group resolved to rise up, Ibn Ibad said: \"Am I to go out against these?\", and he wrote to Abd al-Malik: \"We are clear before Allah of Ibn al-Azraq, his deeds and his followers.\" Al-Ash'ari reports:"
-    },
-    {
-      "cite": "s2",
-      "src": 0
-    },
-    {
-      "cite": "31",
-      "src": "th"
-    },
-    {
-      "h": "٢. المخالف من أهل القبلة ليس مشركًا",
-      "hEn": "2. A Muslim who differs is not a polytheist"
-    },
-    {
-      "p": "قال أبو سعيد الكدمي في المخالف المتأوّل: «فهو بذلك كافر نعمة لا مشرك»، وشهد الأشعري أنهم يرون مخالفيهم «حلال مناكحتهم وموارثتهم»:",
-      "pEn": "Abu Sa'id al-Kudami on the Muslim who differs by interpretation: \"he is ungrateful for a blessing, not a polytheist\". Al-Ash'ari attests that they hold \"marrying them and inheriting from them lawful\":"
-    },
-    {
-      "cite": "05",
-      "src": "ou"
-    },
-    {
-      "cite": "12",
-      "src": "th"
-    },
-    {
-      "h": "٣. التعامل في الواقع",
-      "hEn": "3. How they actually behaved"
-    },
-    {
-      "p": "قال القلهاتي:",
-      "pEn": "Al-Qalhati:"
-    },
-    {
-      "cite": "s1",
-      "src": 0
-    },
-    {
-      "h": "شهادة من خارج المذهب",
-      "hEn": "A testimony from outside the school"
-    },
-    {
-      "p": "قال الدكتور علي الصلابي، وهو من غير الإباضية:",
-      "pEn": "Dr Ali al-Sallabi, from outside the school:"
-    },
-    {
-      "cite": "s3",
-      "src": 0
-    }
-  ],
-  "see": [
-    "s2",
-    "31",
-    "05",
-    "12",
-    "01",
-    "s1",
-    "s3",
-    "21"
-  ]
+ "slug": "khawarij",
+ "order": 2,
+ "title": "الإباضية والخوارج: ما الفرق؟",
+ "titleEn": "The Ibadis and the Kharijites: what is the difference?",
+ "summary": "يخلط بعض الناس بين الإباضية والخوارج. هذه المقالة تبيّن الفرق بنصوص من كتب الإباضية ومن كتب غيرهم.",
+ "summaryEn": "Some people confuse the Ibadis with the Kharijites. This article shows the difference with texts from Ibadi books and from others.",
+ "blocks": [
+  {
+   "p": "يتبيّن الفرق من ثلاثة نصوص: موقف عبد الله بن إباض من الأزارقة، وحكم الإباضية على المخالف من أهل القبلة، وسيرتهم معه.",
+   "pEn": "The difference shows in three sets of texts: Abdullah ibn Ibad's stance on the Azariqa, the Ibadi ruling on other Muslims who differ, and how they treated them.",
+   "pUr": "فرق تین طرح کی عبارتوں میں ظاہر ہوتا ہے: ازارقہ کے بارے میں عبداللہ بن اباض کا موقف، اختلاف رکھنے والے دوسرے مسلمانوں کے بارے میں اباضی حکم، اور ان کے ساتھ ان کا عملی برتاؤ۔",
+   "pFr": "La différence apparaît dans trois séries de textes : la position d'Abd Allâh ibn Ibâd envers les Azraqites, le statut que les ibadites donnent aux autres musulmans qui divergent, et la façon dont ils les ont traités.",
+   "pSw": "Tofauti inaonekana katika makundi matatu ya maandishi: msimamo wa Abdullah bin Ibad kuhusu Azariqa, hukumu ya Ibadhi juu ya Waislamu wengine wanaotofautiana nao, na jinsi walivyowatendea."
+  },
+  {
+   "h": "١. مفارقة الأزارقة منذ البداية",
+   "hEn": "1. Parting from the Azariqa from the start",
+   "hUr": "۱۔ شروع ہی سے ازارقہ سے علیحدگی",
+   "hFr": "1. Séparés des Azraqites dès le début",
+   "hSw": "1. Kujitenga na Azariqa tangu mwanzo"
+  },
+  {
+   "p": "روى البرادي أن عبد الله بن إباض لما عزم القوم على الخروج قال: «أعن هؤلاء أخرج معهم»، وكتب إلى عبد الملك بن مروان: «إنا براء إلى الله من ابن الأزرق وصنيعه واتباعه». ونقل الأشعري:",
+   "pEn": "Al-Barradi reports that when the group resolved to rise up, Ibn Ibad said: \"Am I to go out against these?\", and he wrote to Abd al-Malik: \"We are clear before Allah of Ibn al-Azraq, his deeds and his followers.\" Al-Ash'ari reports:",
+   "pUr": "البرادی روایت کرتے ہیں کہ جب اس گروہ نے خروج کا ارادہ کیا تو ابن اباض نے کہا: «کیا میں ان لوگوں پر خروج کروں؟» اور عبدالملک کو لکھا: «ہم اللہ کے سامنے ابن الازرق، اس کے اعمال اور اس کے پیروکاروں سے بری ہیں۔» اور الاشعری روایت کرتے ہیں:",
+   "pFr": "Al-Barrâdî rapporte que, lorsque le groupe décida de se soulever, Ibn Ibâd dit : « Vais-je sortir contre ceux-là ? », et il écrivit à 'Abd al-Malik : « Nous sommes innocents devant Allah d'Ibn al-Azraq, de ses actes et de ses partisans. » Al-Ach'arî rapporte :",
+   "pSw": "Al-Barradi anasimulia kwamba kundi hilo lilipoazimia kuasi, Ibn Ibad alisema: «Je, nitoke kupigana na hawa?» Na akamwandikia Abd al-Malik: «Sisi tuko mbali mbele ya Allah na Ibn al-Azraq, matendo yake na wafuasi wake.» Na al-Ash'ari anasimulia:"
+  },
+  {
+   "cite": "s2",
+   "src": 0,
+   "eUr": "البرادی: جب انہوں نے بصرہ میں خروج کا ارادہ کیا تو عبداللہ بن اباض نے رات کو قاریوں کی تلاوت اور مؤذنوں کی اذان سنی اور کہا: «کیا میں ان لوگوں پر خروج کروں؟» اور وہ الگ ہو گئے۔ عبدالملک کے نام خط میں انہوں نے اعلان کیا: «ہم اللہ کے سامنے ابن الازرق، اس کے اعمال اور اس کے پیروکاروں سے بری ہیں۔»",
+   "eFr": "Al-Barrâdî : lorsqu'ils décidèrent de se soulever à Bassora, 'Abd Allâh ibn Ibâd entendit la nuit les récitants du Coran et les muezzins et dit : « Vais-je sortir contre ceux-là ? » Il se retira. Dans sa lettre à 'Abd al-Malik, il déclara : « Nous sommes innocents devant Allah d'Ibn al-Azraq, de ses actes et de ses partisans. »",
+   "eSw": "Al-Barradi: walipoazimia kuasi huko Basra, Abdullah bin Ibad aliwasikia usiku wasomaji wa Qur'ani na waadhini akasema: «Je, nitoke kupigana na hawa?» Akajitenga. Katika barua yake kwa Abd al-Malik alitangaza: «Sisi tuko mbali mbele ya Allah na Ibn al-Azraq, matendo yake na wafuasi wake.»"
+  },
+  {
+   "cite": "31",
+   "src": "th",
+   "eUr": "الاشعری: ابن اباض اس قول سے الگ ہو گئے کہ «ان کے مخالفین مشرک ہیں» جن سے دشمن کی طرح جنگ کی جائے۔",
+   "eFr": "Al-Ach'arî : Ibn Ibâd se sépara de l'opinion selon laquelle « leurs opposants sont des associateurs » à combattre comme des ennemis.",
+   "eSw": "Al-Ash'ari: Ibn Ibad alijitenga na kauli kwamba «wapinzani wao ni washirikina» wa kupigwa vita kama maadui."
+  },
+  {
+   "h": "٢. المخالف من أهل القبلة ليس مشركًا",
+   "hEn": "2. A Muslim who differs is not a polytheist",
+   "hUr": "۲۔ اختلاف کرنے والا مسلمان مشرک نہیں",
+   "hFr": "2. Le musulman qui diverge n'est pas un associateur",
+   "hSw": "2. Muislamu anayetofautiana si mshirikina"
+  },
+  {
+   "p": "قال أبو سعيد الكدمي في المخالف المتأوّل: «فهو بذلك كافر نعمة لا مشرك»، وشهد الأشعري أنهم يرون مخالفيهم «حلال مناكحتهم وموارثتهم»:",
+   "pEn": "Abu Sa'id al-Kudami on the Muslim who differs by interpretation: \"he is ungrateful for a blessing, not a polytheist\". Al-Ash'ari attests that they hold \"marrying them and inheriting from them lawful\":",
+   "pUr": "ابو سعید الکدمی تاویل کی بنا پر اختلاف کرنے والے مسلمان کے بارے میں: «وہ کفرانِ نعمت کا مرتکب ہے، مشرک نہیں»۔ اور الاشعری گواہی دیتے ہیں کہ وہ «ان سے نکاح اور وراثت کو حلال» سمجھتے ہیں:",
+   "pFr": "Abû Sa'îd al-Kudamî, au sujet du musulman qui diverge par interprétation : « il est ingrat envers un bienfait, non associateur ». Al-Ach'arî atteste qu'ils tiennent « le mariage et l'héritage avec eux pour licites » :",
+   "pSw": "Abu Sa'id al-Kudami kuhusu Muislamu anayetofautiana kwa tafsiri: «yeye ni mkufuru wa neema, si mshirikina». Na al-Ash'ari anashuhudia kwamba wao wanaona «kuoana nao na kurithiana nao ni halali»:"
+  },
+  {
+   "cite": "05",
+   "src": "ou",
+   "eUr": "الکدمی (چوتھی صدی): جو تاویل میں غلطی کرے وہ «کفرانِ نعمت کا مرتکب ہے، مشرک نہیں»۔",
+   "eFr": "Al-Kudamî (IVe s.) : celui qui se trompe par interprétation est « ingrat envers le bienfait (kâfir ni'ma), non associateur ».",
+   "eSw": "Al-Kudami (karne ya 4): anayekosea kwa tafsiri ni «mkufuru wa neema, si mshirikina»."
+  },
+  {
+   "cite": "12",
+   "src": "th",
+   "eUr": "الاشعری: اکثر اباضی کہتے ہیں کہ دوسرے مسلمان «مشرک نہیں»، ان سے نکاح اور وراثت حلال ہے، ان کا قتل حرام ہے، اور ان کا ملک «دارِ توحید» ہے۔",
+   "eFr": "Al-Ach'arî : la majorité des ibadites tiennent que les autres musulmans « ne sont pas des associateurs », que le mariage et l'héritage avec eux sont licites, que les tuer est interdit et que leur pays est « une terre du tawhîd ».",
+   "eSw": "Al-Ash'ari: Ibadhi wengi wanaona Waislamu wengine «si washirikina», kuoana na kurithiana nao ni halali, kuwaua ni haramu, na nchi yao ni «nchi ya tawhidi»."
+  },
+  {
+   "h": "٣. التعامل في الواقع",
+   "hEn": "3. How they actually behaved",
+   "hUr": "۳۔ عملی طور پر ان کا برتاؤ",
+   "hFr": "3. Leur conduite réelle",
+   "hSw": "3. Jinsi walivyoishi kwa vitendo"
+  },
+  {
+   "p": "قال القلهاتي:",
+   "pEn": "Al-Qalhati:",
+   "pUr": "القلہاتی:",
+   "pFr": "Al-Qalhâtî :",
+   "pSw": "Al-Qalhati:"
+  },
+  {
+   "cite": "s1",
+   "src": 0,
+   "eUr": "القلہاتی: اس مذہب کے ابتدائی مسلمان اپنی قوم سے نکاح کرتے اور ان سے وراثت پاتے، ان کے ساتھ نماز پڑھتے اور حج کرتے، ان کا ذبیحہ کھاتے، ان کی امانتیں لوٹاتے اور ان سے صلہ رحمی کرتے تھے۔",
+   "eFr": "Al-Qalhâtî : les premiers musulmans de cette école se mariaient parmi leurs gens et héritaient d'eux, priaient et faisaient le pèlerinage avec eux, mangeaient de leurs bêtes égorgées, leur rendaient leurs dépôts et entretenaient avec eux les liens de parenté.",
+   "eSw": "Al-Qalhati: Waislamu wa mwanzo wa madhehebu haya walioana na watu wao na kurithiana nao, waliswali na kuhiji pamoja nao, walikula vichinjwa vyao, waliwarudishia amana zao na kuunga udugu nao."
+  },
+  {
+   "h": "شهادة من خارج المذهب",
+   "hEn": "A testimony from outside the school",
+   "hUr": "مذہب کے باہر سے ایک گواہی",
+   "hFr": "Un témoignage extérieur à l'école",
+   "hSw": "Ushahidi kutoka nje ya madhehebu"
+  },
+  {
+   "p": "قال الدكتور علي الصلابي، وهو من غير الإباضية:",
+   "pEn": "Dr Ali al-Sallabi, from outside the school:",
+   "pUr": "ڈاکٹر علی الصلابی، جو اس مذہب سے تعلق نہیں رکھتے:",
+   "pFr": "Le Dr 'Alî al-Sallâbî, extérieur à l'école :",
+   "pSw": "Dkt. Ali al-Sallabi, asiye wa madhehebu haya:"
+  },
+  {
+   "cite": "s3",
+   "src": 0,
+   "eUr": "علی الصلابی (غیر اباضی عالم): اباضیوں نے پہلے اور آج کبھی خوارج کی طرف نسبت قبول نہیں کی؛ وہ اپنے آپ کو ایک مستقل مذہب سمجھتے ہیں جس کی فکر اور فقہ کسی طرح بھی خوارج کے افکار یا طرزِ عمل سے میل نہیں کھاتی۔",
+   "eFr": "'Alî al-Sallâbî (savant non ibadite) : les ibadites, hier comme aujourd'hui, n'ont jamais accepté d'être rattachés aux kharijites ; ils se considèrent comme une école indépendante dont la pensée et le droit ne rejoignent en rien les idées ni la conduite des kharijites.",
+   "eSw": "Ali al-Sallabi (mwanazuoni asiye Ibadhi): Ibadhi, zamani na leo, hawajawahi kukubali kunasibishwa na Khawarij; wanajiona kuwa madhehebu huru ambayo fikra na fiqhi yake haviendani hata kidogo na mawazo wala mwenendo wa Khawarij."
+  }
+ ],
+ "see": [
+  "s2",
+  "31",
+  "05",
+  "12",
+  "01",
+  "s1",
+  "s3",
+  "21"
+ ],
+ "titleUr": "اباضی اور خوارج: فرق کیا ہے؟",
+ "summaryUr": "کچھ لوگ اباضیوں کو خوارج کے ساتھ ملا دیتے ہیں۔ یہ مضمون اباضی اور غیر اباضی کتابوں کی عبارتوں سے فرق واضح کرتا ہے۔",
+ "titleFr": "Les ibadites et les kharijites : quelle différence ?",
+ "summaryFr": "Certains confondent les ibadites avec les kharijites. Cet article montre la différence par des textes de livres ibadites et d'autres auteurs.",
+ "titleSw": "Ibadhi na Khawarij: tofauti ni ipi?",
+ "summarySw": "Baadhi ya watu huwachanganya Ibadhi na Khawarij. Makala hii inaonyesha tofauti kwa maandishi kutoka vitabu vya Ibadhi na vya wengine."
 }

@@ -1,0 +1,206 @@
+{
+ "slug": "shafaa",
+ "order": 8,
+ "title": "الشفاعة والخلود: لمن تكون الشفاعة؟ ومن يخلد في النار؟",
+ "titleEn": "Intercession and eternity: who is interceded for, and who abides in the Fire?",
+ "summary": "الإباضية يثبتون الشفاعة، ويقولون إنها لأهل الطاعة والتوبة، وإن من مات مصرًّا على كبيرة خالد في النار. هذه نصوصهم وأدلتهم.",
+ "summaryEn": "Ibadis affirm intercession and say it is for the obedient and the repentant, and that whoever dies persisting in a major sin abides in the Fire. Here are their texts and evidence.",
+ "blocks": [
+  {
+   "p": "يُشاع أن الإباضية ينكرون الشفاعة، والصحيح أنهم يثبتونها ويختلفون مع غيرهم في أهلها: فهي عندهم لمن ارتضى الله من المؤمنين، لا لمن مات مصرًّا على الكبائر.",
+   "pEn": "It is often said that Ibadis deny intercession. In fact they affirm it; the difference is over who receives it. For them it is for the believers whom Allah is pleased with, not for those who die persisting in major sins.",
+   "pUr": "اکثر کہا جاتا ہے کہ اباضی شفاعت کا انکار کرتے ہیں۔ حقیقت یہ ہے کہ وہ اسے ثابت مانتے ہیں؛ اختلاف اس میں ہے کہ یہ کس کو ملے گی۔ ان کے نزدیک یہ ان مومنوں کے لیے ہے جن سے اللہ راضی ہو، نہ کہ ان کے لیے جو کبیرہ گناہوں پر اصرار کرتے ہوئے مریں۔",
+   "pFr": "On dit souvent que les ibadites nient l'intercession. En réalité ils l'affirment ; la divergence porte sur ses bénéficiaires. Pour eux, elle est pour les croyants qu'Allah agrée, non pour ceux qui meurent en persistant dans les péchés majeurs.",
+   "pSw": "Mara nyingi husemwa kwamba Ibadhi wanakana shafaa. Ukweli ni kwamba wanaithibitisha; tofauti iko kwa wanaoipata. Kwao ni kwa waumini ambao Allah amewaridhia, si kwa wanaokufa wakiendelea na madhambi makubwa."
+  },
+  {
+   "h": "الشفاعة حق",
+   "hEn": "Intercession is true",
+   "hUr": "شفاعت حق ہے",
+   "hFr": "L'intercession est vraie",
+   "hSw": "Shafaa ni kweli"
+  },
+  {
+   "cite": "04",
+   "src": "ou",
+   "eUr": "السعدی: «شفاعت حق ہے۔ جو اس کا انکار کرے وہ قرآن کا انکار کرتا ہے۔» یہ اطاعت گزار مومنوں کے لیے ہے۔",
+   "eFr": "Al-Sa'dî : « L'intercession est vraie. Celui qui la nie renie le Coran. » Elle est pour les croyants obéissants.",
+   "eSw": "Al-Sa'di: «Shafaa ni kweli. Anayeikana ameikana Qur'ani.» Ni kwa waumini watiifu."
+  },
+  {
+   "h": "لمن تكون الشفاعة؟",
+   "hEn": "Who receives intercession?",
+   "hUr": "شفاعت کس کے لیے ہے؟",
+   "hFr": "Pour qui est l'intercession ?",
+   "hSw": "Shafaa ni kwa nani?"
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة الأنبياء",
+    "p": "الآية ٢٨",
+    "x": "یَعۡلَمُ مَا بَیۡنَ أَیۡدِیهِمۡ وَمَا خَلۡفَهُمۡ وَلَا یَشۡفَعُونَ إِلَّا لِمَنِ ٱرۡتَضَىٰ وَهُم مِّنۡ خَشۡیَتِهِۦ مُشۡفِقُونَ",
+    "e": "He knows what is before them and what is behind them, and they do not intercede except for one He is pleased with, and they tremble in awe of Him.",
+    "kind": "quran",
+    "eUr": "وہ جانتا ہے جو ان کے آگے ہے اور جو ان کے پیچھے ہے، اور وہ کسی کی شفاعت نہیں کرتے سوائے اس کے جس سے وہ راضی ہو، اور وہ اس کے خوف سے لرزتے رہتے ہیں۔",
+    "eFr": "Il sait ce qui est devant eux et ce qui est derrière eux, et ils n'intercèdent qu'en faveur de celui qu'Il agrée, et ils tremblent de Sa crainte.",
+    "eSw": "Anajua yaliyo mbele yao na yaliyo nyuma yao, wala hawamwombei yeyote ila yule aliyemridhia, nao wanatetemeka kwa kumwogopa."
+   }
+  },
+  {
+   "p": "قال القطب اطفيش في تفسير هذه الآية:",
+   "pEn": "Al-Qutb Atfayyish, explaining this verse:",
+   "pUr": "قطب اطفیش اس آیت کی تفسیر میں:",
+   "pFr": "Al-Qutb Atfayyach, expliquant ce verset :",
+   "pSw": "Al-Qutb Atfayyish, akieleza aya hii:"
+  },
+  {
+   "quote": {
+    "b": "تيسير التفسير",
+    "a": "امحمد بن يوسف اطفيش · ت ١٣٣٢هـ",
+    "p": "تفسير سورة الأنبياء، الآية ٢٨",
+    "x": "{ ولا يشفَعُون إلا لمن ارْتَضى } أى ارتضاه الله عز وجل أن يشفوا له ، وهو [[من يقول لا إله إلا الله ، وأتبعه بالعمل الصالح ، ومات على غير كبيرة]] وشفاعتهم الاستغفار فى الدنيا ويوم القيامة",
+    "e": "Atfayyish: the one Allah is pleased with is \"whoever says there is no god but Allah, follows it with righteous deeds, and dies not on a major sin\".",
+    "eUr": "اطفیش: جس سے اللہ راضی ہے وہ «وہ ہے جو لا الٰہ الا اللہ کہے، اس کے بعد نیک عمل کرے، اور کسی کبیرہ گناہ پر نہ مرے»۔",
+    "eFr": "Atfayyach : celui qu'Allah agrée est « celui qui dit qu'il n'y a de dieu qu'Allah, le fait suivre d'œuvres vertueuses, et ne meurt pas sur un péché majeur ».",
+    "eSw": "Atfayyish: aliyeridhiwa na Allah ni «anayesema hakuna mungu ila Allah, akaifuatisha kwa amali njema, na hakufa juu ya dhambi kubwa»."
+   }
+  },
+  {
+   "h": "الخلود في النار",
+   "hEn": "Abiding in the Fire",
+   "hUr": "آگ میں ہمیشہ رہنا",
+   "hFr": "Demeurer dans le Feu",
+   "hSw": "Kudumu Motoni"
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة البقرة",
+    "p": "الآية ٨١",
+    "x": "بَلَىٰۚ مَن كَسَبَ سَیِّئَةࣰ وَأَحَٰطَتۡ بِهِۦ خَطِیۤءَتُهُۥ فَأُو۟لَٰۤئِكَ أَصۡحَٰبُ ٱلنَّارِۖ هُمۡ فِیهَا خَٰلِدُونَ",
+    "e": "Indeed, whoever earns an evil deed and is encompassed by his sin, those are the companions of the Fire; they will abide in it forever.",
+    "kind": "quran",
+    "eUr": "ہاں، جس نے کوئی برائی کمائی اور اس کے گناہ نے اسے گھیر لیا، تو وہی آگ والے ہیں، وہ اس میں ہمیشہ رہیں گے۔",
+    "eFr": "Bien au contraire : quiconque acquiert un mal et que son péché enveloppe, ceux-là sont les gens du Feu ; ils y demeureront éternellement.",
+    "eSw": "Bali, anayechuma ovu na likamzunguka kosa lake, hao ndio watu wa Moto; watadumu humo milele."
+   }
+  },
+  {
+   "quote": {
+    "b": "التفسير الميسر",
+    "a": "سعيد بن أحمد الكندي · ت ١٢٠٦هـ",
+    "p": "تفسير سورة البقرة، الآية ٨١",
+    "x": "{ مَنْ كَسَبَ سَيِّئَةً } كبيرة وهي ضدُّ الحسنة ، { وَأَحَاطَتْ بِهِ خَطِيئَتُهُ } أي استولت عليه واشتملت جملة أحواله حتَّى صارت كالمحيطة به مثل الحائط يستولي على ما فيه ، ومتى أحاطت به خطيئة صار مخذولا مستدرجاً محبوط الأعمال ، فرائضها وفضائلها ، مأخوذا بصغائر الذنوب وكبائرها ، لأنَّه عاص فلا تقوم منه طاعة أبدا [[إلاَّ أن يتوب]] .",
+    "e": "Al-Kindi: the \"evil deed\" is a major sin; once it encompasses a person his deeds come to nothing, \"unless he repents\".",
+    "eUr": "الکندی: «برائی» سے مراد کبیرہ گناہ ہے؛ جب وہ آدمی کو گھیر لے تو اس کے اعمال ضائع ہو جاتے ہیں، «سوائے اس کے کہ وہ توبہ کر لے»۔",
+    "eFr": "Al-Kindî : le « mal » est un péché majeur ; lorsqu'il enveloppe une personne, ses œuvres sont réduites à néant, « à moins qu'il ne se repente ».",
+    "eSw": "Al-Kindi: \"ovu\" ni dhambi kubwa; likimzunguka mtu, amali zake huporomoka, «isipokuwa akitubu»."
+   }
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة النساء",
+    "p": "الآية ٩٣",
+    "x": "وَمَن یَقۡتُلۡ مُؤۡمِنࣰا مُّتَعَمِّدࣰا فَجَزَاۤؤُهُۥ جَهَنَّمُ خَٰلِدࣰا فِیهَا وَغَضِبَ ٱللَّهُ عَلَیۡهِ وَلَعَنَهُۥ وَأَعَدَّ لَهُۥ عَذَابًا عَظِیمࣰا",
+    "e": "Whoever kills a believer deliberately, his recompense is Hell, abiding in it forever; Allah is angry with him, has cursed him, and has prepared for him a great punishment.",
+    "kind": "quran",
+    "eUr": "اور جو کسی مومن کو جان بوجھ کر قتل کرے اس کی سزا جہنم ہے، اس میں ہمیشہ رہے گا؛ اللہ اس پر غضبناک ہوا، اس پر لعنت کی، اور اس کے لیے بڑا عذاب تیار کر رکھا ہے۔",
+    "eFr": "Quiconque tue un croyant délibérément, sa rétribution est l'Enfer, pour y demeurer éternellement ; Allah est irrité contre lui, l'a maudit et lui a préparé un énorme châtiment.",
+    "eSw": "Na anayemuua muumini kwa makusudi, malipo yake ni Jahannamu, atadumu humo; Allah amemkasirikia, amemlaani na amemwandalia adhabu kubwa."
+   }
+  },
+  {
+   "p": "وقال ابن عباس في هذه الآية إنها من آخر ما نزل ولم ينسخها شيء، رواه البخاري، ونقله الهواري:",
+   "pEn": "Ibn Abbas said this verse was among the last revealed and nothing abrogated it. Al-Bukhari narrates it, and al-Hawwari quotes it:",
+   "pUr": "ابن عباس نے کہا کہ یہ آیت آخر میں نازل ہونے والی آیات میں سے ہے اور اسے کسی چیز نے منسوخ نہیں کیا۔ اسے بخاری نے روایت کیا اور الہواری نے نقل کیا:",
+   "pFr": "Ibn 'Abbâs a dit que ce verset était parmi les derniers révélés et que rien ne l'a abrogé. Al-Bukhârî le rapporte, et al-Hawwârî le cite :",
+   "pSw": "Ibn Abbas alisema aya hii ni miongoni mwa za mwisho kuteremka na hakuna kilichoifuta. Al-Bukhari ameipokea, na al-Hawwari ameinukuu:"
+  },
+  {
+   "cite": "10",
+   "src": "th",
+   "eUr": "ابن عباس، ۴:۹۳ کے بارے میں: «یہ آخر میں نازل ہوئی، اور اسے کسی چیز نے منسوخ نہیں کیا۔»",
+   "eFr": "Ibn 'Abbâs sur 4:93 : « Il fut le dernier révélé, et rien ne l'a abrogé. »",
+   "eSw": "Ibn Abbas kuhusu 4:93: «Iliteremka mwishoni, na hakuna kilichoifuta.»"
+  },
+  {
+   "cite": "10",
+   "src": "ou",
+   "eUr": "ہود الہواری، ابن عباس سے نقل کرتے ہیں: «یہ ایک تالا ہے جس کی چابی گم ہو گئی… کسی آیت نے اسے منسوخ نہیں کیا۔»",
+   "eFr": "Hûd al-Hawwârî cite Ibn 'Abbâs : « C'est un cadenas dont la clé est perdue… aucun verset ne l'a abrogé. »",
+   "eSw": "Hud al-Hawwari ananukuu Ibn Abbas: «Hiyo ni kufuli ambayo ufunguo wake umepotea… hakuna aya iliyoifuta.»"
+  },
+  {
+   "h": "كفر النعمة لا يخرج من الملة",
+   "hEn": "Ingratitude does not take one out of Islam",
+   "hUr": "کفرانِ نعمت ملت سے خارج نہیں کرتا",
+   "hFr": "L'ingratitude ne fait pas sortir de l'islam",
+   "hSw": "Kukufuru neema hakumtoi mtu katika Uislamu"
+  },
+  {
+   "p": "ومرتكب الكبيرة عند الإباضية كافر كفر نعمة لا كفر شرك، فلا يخرج من الملة ولا تُستحل دماؤه، وهذا معنى ما رُوي عن ابن عباس في تفسير الآية:",
+   "pEn": "For Ibadis, the major sinner is guilty of kufr of ingratitude, not kufr of shirk: he does not leave the religion and his blood is not made lawful. This is the meaning of what is reported from Ibn Abbas on the verse:",
+   "pUr": "اباضیوں کے نزدیک کبیرہ گناہ کا مرتکب کفرانِ نعمت کا کافر ہے، کفرِ شرک کا نہیں: وہ دین سے خارج نہیں ہوتا اور اس کا خون حلال نہیں ہوتا۔ یہی اس آیت کی تفسیر میں ابن عباس سے مروی بات کا مطلب ہے:",
+   "pFr": "Pour les ibadites, l'auteur d'un péché majeur est coupable de kufr d'ingratitude, non de kufr d'associationnisme : il ne sort pas de la religion et son sang n'est pas rendu licite. C'est le sens de ce qui est rapporté d'Ibn 'Abbâs sur le verset :",
+   "pSw": "Kwa Ibadhi, mwenye dhambi kubwa ana kufru ya neema, si kufru ya shirki: hatoki katika dini na damu yake haihalalishwi. Hii ndiyo maana ya yaliyopokelewa kutoka kwa Ibn Abbas kuhusu aya hiyo:"
+  },
+  {
+   "cite": "01",
+   "src": "th",
+   "eUr": "ابن عباس: «یہ وہ کفر نہیں جو تم سمجھتے ہو۔ یہ ایسا کفر نہیں جو ملت سے نکال دے۔»",
+   "eFr": "Ibn 'Abbâs : « Ce n'est pas le kufr que vous pensez. Ce n'est pas un kufr qui fait sortir de la religion. »",
+   "eSw": "Ibn Abbas: «Si kufru mnayoidhania. Si kufru inayomtoa mtu katika dini.»"
+  },
+  {
+   "cite": "01",
+   "src": "ou",
+   "eUr": "العوتبی: کفر دو قسم کا ہے، انکار کا اور نعمت کی ناشکری کا، اور دوسرا «شرک کا کفر نہیں»۔",
+   "eFr": "Al-'Awtabî : le kufr est de deux sortes, la négation et l'ingratitude envers le bienfait, et la seconde « n'est pas le kufr de l'associationnisme ».",
+   "eSw": "Al-Awtabi: kufru ni ya aina mbili, ya kukana na ya kukufuru neema, na ya pili «si kufru ya shirki»."
+  },
+  {
+   "h": "الميزان وعذاب القبر",
+   "hEn": "The Scale and the punishment of the grave",
+   "hUr": "میزان اور عذابِ قبر",
+   "hFr": "La Balance et le châtiment de la tombe",
+   "hSw": "Mizani na adhabu ya kaburi"
+  },
+  {
+   "p": "ويثبت الإباضية الميزان وعذاب القبر، كما في هذين النصين:",
+   "pEn": "Ibadis also affirm the Scale and the punishment of the grave, as these two texts show:",
+   "pUr": "اباضی میزان اور عذابِ قبر کو بھی ثابت مانتے ہیں، جیسا کہ یہ دو عبارتیں بتاتی ہیں:",
+   "pFr": "Les ibadites affirment aussi la Balance et le châtiment de la tombe, comme le montrent ces deux textes :",
+   "pSw": "Ibadhi pia wanathibitisha Mizani na adhabu ya kaburi, kama maandishi haya mawili yanavyoonyesha:"
+  },
+  {
+   "cite": "09",
+   "src": "ou",
+   "eUr": "ہود الہواری: «مومن کی نیکیاں اور برائیاں تولی جاتی ہیں۔»",
+   "eFr": "Hûd al-Hawwârî : « Les bonnes et les mauvaises actions du croyant sont pesées. »",
+   "eSw": "Hud al-Hawwari: «Mema na mabaya ya muumini hupimwa.»"
+  },
+  {
+   "cite": "17",
+   "src": "ou",
+   "eUr": "اباضی عقیدے کی عبارت: عذابِ قبر قرآن سے اور ایسی احادیث سے ثابت ہے جو معنوی تواتر کو پہنچ چکی ہیں۔",
+   "eFr": "Texte de croyance ibadite : le châtiment de la tombe est établi par le Coran et par des hadiths ayant atteint la transmission massive quant au sens.",
+   "eSw": "Maandishi ya itikadi ya Ibadhi: adhabu ya kaburi imethibiti kwa Qur'ani na kwa hadithi zilizofikia daraja la tawatur kwa maana."
+  }
+ ],
+ "see": [
+  "04",
+  "10",
+  "01",
+  "09",
+  "17",
+  "12"
+ ],
+ "titleUr": "شفاعت اور خلود: شفاعت کس کے لیے ہے؟ اور کون آگ میں ہمیشہ رہے گا؟",
+ "summaryUr": "اباضی شفاعت کو ثابت مانتے ہیں اور کہتے ہیں کہ یہ اطاعت گزاروں اور توبہ کرنے والوں کے لیے ہے، اور جو کبیرہ گناہ پر اصرار کرتے ہوئے مرا وہ ہمیشہ آگ میں رہے گا۔ یہ ان کی عبارتیں اور دلائل ہیں۔",
+ "titleFr": "Intercession et éternité : pour qui l'intercession, et qui demeure dans le Feu ?",
+ "summaryFr": "Les ibadites affirment l'intercession et disent qu'elle est pour les obéissants et les repentants, et que celui qui meurt en persistant dans un péché majeur demeure dans le Feu. Voici leurs textes et leurs preuves.",
+ "titleSw": "Shafaa na kudumu motoni: shafaa ni kwa nani, na nani atadumu Motoni?",
+ "summarySw": "Ibadhi wanathibitisha shafaa na wanasema ni kwa watiifu na wenye kutubu, na kwamba anayekufa akiendelea na dhambi kubwa atadumu Motoni. Haya ni maandishi yao na dalili zao."
+}

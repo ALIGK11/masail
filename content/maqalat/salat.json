@@ -1,133 +1,223 @@
 {
-  "slug": "salat",
-  "order": 3,
-  "title": "كيف يصلّي الإباضي؟",
-  "titleEn": "How does an Ibadi pray?",
-  "summary": "صفة صلاة الإباضية من التوجيه إلى التسليم، وأصل كل هيئة منها عند أئمة من غير الإباضية.",
-  "summaryEn": "How the Ibadis pray, from the opening supplication to the closing tasleem, and the basis of each practice among imams outside the school.",
-  "blocks": [
-    {
-      "p": "هذه هيئات صلاة الإباضية بترتيب الصلاة، ومع كل هيئة نصٌّ من كتبهم أو من كتب أئمة المذاهب الأخرى.",
-      "pEn": "These are the Ibadi practices in the order of the prayer, each with a text from their books or from imams of the other schools."
-    },
-    {
-      "h": "قبل التكبير: التوجيه",
-      "hEn": "Before the takbir: al-tawjih"
-    },
-    {
-      "p": "قال أبو بكر الكندي في «المصنف»:",
-      "pEn": "Abu Bakr al-Kindi in al-Musannaf:"
-    },
-    {
-      "cite": "p1",
-      "src": 0
-    },
-    {
-      "h": "في القيام: إرسال اليدين",
-      "hEn": "Standing: hands at the sides"
-    },
-    {
-      "p": "قال الإمام مالك في «المدونة» في وضع اليمنى على اليسرى:",
-      "pEn": "Imam Malik in al-Mudawwana, on placing the right hand over the left:"
-    },
-    {
-      "cite": "33",
-      "src": "th"
-    },
-    {
-      "h": "عند الركوع والرفع: بلا رفع لليدين",
-      "hEn": "Bowing and rising: no raising of the hands"
-    },
-    {
-      "p": "قال العوتبي في «الضياء»: «أجمع أصحابنا على ترك رفع اليدين في الصلاة»، وقال الإمام مالك:",
-      "pEn": "Al-Awtabi in al-Diya': \"Our scholars agree on not raising the hands in prayer.\" Imam Malik said:"
-    },
-    {
-      "cite": "34",
-      "src": "ou"
-    },
-    {
-      "cite": "34",
-      "src": "th"
-    },
-    {
-      "h": "في الفجر: بلا قنوت",
-      "hEn": "At Fajr: no qunut"
-    },
-    {
-      "p": "قال الإمام السالمي: «فهذه الأحاديث دالة على أن القنوت غير مشروع وبه قال أصحابنا»:",
-      "pEn": "Imam al-Salimi: \"These hadiths show that qunut is not prescribed, and that is the view of our scholars\":"
-    },
-    {
-      "cite": "37",
-      "src": "ou"
-    },
-    {
-      "cite": "37",
-      "src": "th"
-    },
-    {
-      "h": "في التشهد",
-      "hEn": "In the tashahhud"
-    },
-    {
-      "p": "روى البيهقي عن ابن الزبير:",
-      "pEn": "Al-Bayhaqi narrates from Ibn al-Zubayr:"
-    },
-    {
-      "cite": "42",
-      "src": "th"
-    },
-    {
-      "h": "الختام: تسليمة واحدة",
-      "hEn": "The ending: a single tasleem"
-    },
-    {
-      "cite": "p2",
-      "src": "th"
-    },
-    {
-      "cite": "p2",
-      "src": "ou"
-    },
-    {
-      "h": "في السفر والمطر",
-      "hEn": "When travelling and in rain"
-    },
-    {
-      "p": "قالت عائشة رضي الله عنها في صحيح البخاري، وروى جابر بن زيد حديث الجمع بالمدينة:",
-      "pEn": "Aisha's words in Sahih al-Bukhari, and Jabir ibn Zayd's narration of combining prayers in Madina:"
-    },
-    {
-      "cite": "36",
-      "src": "th"
-    },
-    {
-      "cite": "43",
-      "src": "th"
-    },
-    {
-      "h": "الصلاة خلف غيرهم",
-      "hEn": "Praying behind other Muslims"
-    },
-    {
-      "p": "قال الإمام السالمي في فتاواه:",
-      "pEn": "Imam al-Salimi in his fatwas:"
-    },
-    {
-      "cite": "38",
-      "src": "ou"
-    }
-  ],
-  "see": [
-    "p1",
-    "33",
-    "34",
-    "37",
-    "42",
-    "p2",
-    "36",
-    "43",
-    "38"
-  ]
+ "slug": "salat",
+ "order": 3,
+ "title": "كيف يصلّي الإباضي؟",
+ "titleEn": "How does an Ibadi pray?",
+ "summary": "صفة صلاة الإباضية من التوجيه إلى التسليم، وأصل كل هيئة منها عند أئمة من غير الإباضية.",
+ "summaryEn": "How the Ibadis pray, from the opening supplication to the closing tasleem, and the basis of each practice among imams outside the school.",
+ "blocks": [
+  {
+   "p": "هذه هيئات صلاة الإباضية بترتيب الصلاة، ومع كل هيئة نصٌّ من كتبهم أو من كتب أئمة المذاهب الأخرى.",
+   "pEn": "These are the Ibadi practices in the order of the prayer, each with a text from their books or from imams of the other schools.",
+   "pUr": "یہ نماز کی ترتیب سے اباضیوں کے اعمال ہیں، ہر ایک کے ساتھ ان کی کتابوں سے یا دوسرے مذاہب کے ائمہ سے ایک عبارت۔",
+   "pFr": "Voici les pratiques ibadites dans l'ordre de la prière, chacune avec un texte de leurs livres ou d'imams des autres écoles.",
+   "pSw": "Haya ni matendo ya Ibadhi kwa mpangilio wa swala, kila moja likiwa na maandishi kutoka vitabu vyao au kwa maimamu wa madhehebu mengine."
+  },
+  {
+   "h": "قبل التكبير: التوجيه",
+   "hEn": "Before the takbir: al-tawjih",
+   "hUr": "تکبیر سے پہلے: توجیہ",
+   "hFr": "Avant le takbîr : le tawjîh",
+   "hSw": "Kabla ya takbiri: tawjihi"
+  },
+  {
+   "p": "قال أبو بكر الكندي في «المصنف»:",
+   "pEn": "Abu Bakr al-Kindi in al-Musannaf:",
+   "pUr": "ابو بکر الکندی «المصنف» میں:",
+   "pFr": "Abû Bakr al-Kindî dans al-Musannaf :",
+   "pSw": "Abu Bakr al-Kindi katika al-Musannaf:"
+  },
+  {
+   "cite": "p1",
+   "src": 0,
+   "eUr": "ابو بکر الکندی: عمان میں عمل یہ ہے کہ توجیہ تکبیرِ تحریمہ سے پہلے سنت ہے: «اے اللہ، تو پاک ہے اور تیری ہی حمد ہے، تیرا نام بابرکت ہے، تیری شان بلند ہے، تیرے سوا کوئی معبود نہیں۔ میں نے اپنا رخ اس ذات کی طرف کیا جس نے آسمانوں اور زمین کو پیدا کیا، یکسو ہو کر، اور میں مشرکوں میں سے نہیں۔»",
+   "eFr": "Abû Bakr al-Kindî : la pratique en Oman est que le tawjîh est une sunna avant le takbîr d'ouverture : « Gloire à Toi, ô Allah, et louange ; béni soit Ton nom, exaltée soit Ta majesté, il n'y a de dieu que Toi. J'ai tourné mon visage vers Celui qui a créé les cieux et la terre, en monothéiste sincère, et je ne suis pas du nombre des associateurs. »",
+   "eSw": "Abu Bakr al-Kindi: desturi ya Oman ni kwamba tawjihi ni sunna kabla ya takbiri ya kuhirimia: «Umetakasika ewe Allah na sifa njema ni zako; limebarikiwa jina lako, umetukuka utukufu wako, hakuna mungu ila Wewe. Nimeuelekeza uso wangu kwa Yule aliyeumba mbingu na ardhi, nikiwa mwenye kuelekea haki, wala mimi si miongoni mwa washirikina.»"
+  },
+  {
+   "h": "في القيام: إرسال اليدين",
+   "hEn": "Standing: hands at the sides",
+   "hUr": "قیام: ہاتھ چھوڑ کر",
+   "hFr": "Debout : les bras le long du corps",
+   "hSw": "Kusimama: mikono kando"
+  },
+  {
+   "p": "قال الإمام مالك في «المدونة» في وضع اليمنى على اليسرى:",
+   "pEn": "Imam Malik in al-Mudawwana, on placing the right hand over the left:",
+   "pUr": "امام مالک «المدونہ» میں، دائیں ہاتھ کو بائیں پر رکھنے کے بارے میں:",
+   "pFr": "L'imam Mâlik dans al-Mudawwana, sur le fait de poser la main droite sur la gauche :",
+   "pSw": "Imamu Malik katika al-Mudawwana, kuhusu kuweka mkono wa kulia juu ya wa kushoto:"
+  },
+  {
+   "cite": "33",
+   "src": "th",
+   "eUr": "امام مالک، دایاں ہاتھ بائیں پر رکھنے کے بارے میں: «میں فرض نماز میں اسے نہیں جانتا»، اور وہ اسے ناپسند کرتے تھے۔",
+   "eFr": "L'imam Mâlik, sur le fait de poser la main droite sur la gauche : « Je ne le connais pas dans la prière obligatoire », et il le désapprouvait.",
+   "eSw": "Imamu Malik, kuhusu kuweka mkono wa kulia juu ya wa kushoto: «Silijui hilo katika swala ya faradhi», na alikuwa akilichukia."
+  },
+  {
+   "h": "عند الركوع والرفع: بلا رفع لليدين",
+   "hEn": "Bowing and rising: no raising of the hands",
+   "hUr": "رکوع اور اس سے اٹھتے وقت: رفع یدین نہیں",
+   "hFr": "Inclinaison et redressement : sans lever les mains",
+   "hSw": "Kurukuu na kuinuka: bila kuinua mikono"
+  },
+  {
+   "p": "قال العوتبي في «الضياء»: «أجمع أصحابنا على ترك رفع اليدين في الصلاة»، وقال الإمام مالك:",
+   "pEn": "Al-Awtabi in al-Diya': \"Our scholars agree on not raising the hands in prayer.\" Imam Malik said:",
+   "pUr": "العوتبی «الضیاء» میں: «ہمارے اصحاب کا نماز میں رفع یدین ترک کرنے پر اتفاق ہے۔» اور امام مالک نے کہا:",
+   "pFr": "Al-'Awtabî dans al-Diyâ' : « Nos savants s'accordent à ne pas lever les mains dans la prière. » L'imam Mâlik dit :",
+   "pSw": "Al-Awtabi katika al-Diya': «Wenzetu wamekubaliana kuacha kuinua mikono katika swala.» Na Imamu Malik amesema:"
+  },
+  {
+   "cite": "34",
+   "src": "ou",
+   "eUr": "العوتبی: ہمارے اصحاب رفع یدین نہ کرنے پر متفق ہیں، اور الشافعی بھی کہتے ہیں کہ اسے چھوڑنے سے نماز باطل نہیں ہوتی۔",
+   "eFr": "Al-'Awtabî : nos savants s'accordent à ne pas lever les mains, et même al-Châfi'î dit que la prière n'est pas annulée si on le délaisse.",
+   "eSw": "Al-Awtabi: wenzetu wamekubaliana kutoinua mikono, na hata al-Shafi'i anasema swala haibatiliki kwa kuliacha."
+  },
+  {
+   "cite": "34",
+   "src": "th",
+   "eUr": "امام مالک: «میں نماز کی کسی تکبیر میں، جھکتے یا اٹھتے، رفع یدین نہیں جانتا، سوائے شروع کے۔»",
+   "eFr": "L'imam Mâlik : « Je ne connais pas le lever des mains à aucun takbîr de la prière, en descendant ou en se relevant, sauf à l'ouverture. »",
+   "eSw": "Imamu Malik: «Sijui kuinua mikono katika takbiri yoyote ya swala, wakati wa kushuka wala kuinuka, isipokuwa mwanzoni.»"
+  },
+  {
+   "h": "في الفجر: بلا قنوت",
+   "hEn": "At Fajr: no qunut",
+   "hUr": "فجر میں: قنوت نہیں",
+   "hFr": "Au fajr : pas de qunût",
+   "hSw": "Katika alfajiri: hakuna kunuti"
+  },
+  {
+   "p": "قال الإمام السالمي: «فهذه الأحاديث دالة على أن القنوت غير مشروع وبه قال أصحابنا»:",
+   "pEn": "Imam al-Salimi: \"These hadiths show that qunut is not prescribed, and that is the view of our scholars\":",
+   "pUr": "امام السالمی: «یہ احادیث بتاتی ہیں کہ قنوت مشروع نہیں، اور یہی ہمارے اصحاب کا قول ہے»:",
+   "pFr": "L'imam al-Sâlimî : « Ces hadiths montrent que le qunût n'est pas prescrit, et c'est l'avis de nos savants » :",
+   "pSw": "Imamu al-Salimi: «Hadithi hizi zinaonyesha kwamba kunuti haikuwekwa kisheria, nayo ndiyo kauli ya wenzetu»:"
+  },
+  {
+   "cite": "37",
+   "src": "ou",
+   "eUr": "السالمی: یہ ہمارے اصحاب کا قول ہے «اور دوسرے مذاہب کے اکثر علماء کا بھی، جیسا کہ ترمذی نے نقل کیا»۔",
+   "eFr": "Al-Sâlimî : c'est l'avis de nos savants « et de la plupart des savants des autres écoles, comme l'a rapporté al-Tirmidhî ».",
+   "eSw": "Al-Salimi: hii ni kauli ya wenzetu «na ya wanazuoni wengi wa madhehebu mengine, kama alivyonukuu al-Tirmidhi»."
+  },
+  {
+   "cite": "37",
+   "src": "th",
+   "eUr": "ایک صحابی سے پوچھا گیا کہ کیا نبی ﷺ اور چاروں خلفاء قنوت پڑھتے تھے: «بیٹا، یہ بدعت ہے۔»",
+   "eFr": "Un Compagnon, interrogé sur le qunût du Prophète ﷺ et des quatre califes : « Mon fils, c'est une innovation. »",
+   "eSw": "Sahaba mmoja, alipoulizwa kama Mtume ﷺ na makhalifa wanne walisoma kunuti: «Mwanangu, ni bid'a.»"
+  },
+  {
+   "h": "في التشهد",
+   "hEn": "In the tashahhud",
+   "hUr": "تشہد میں",
+   "hFr": "Dans le tachahhud",
+   "hSw": "Katika tashahhudi"
+  },
+  {
+   "p": "روى البيهقي عن ابن الزبير:",
+   "pEn": "Al-Bayhaqi narrates from Ibn al-Zubayr:",
+   "pUr": "البیہقی، ابن الزبیر سے روایت کرتے ہیں:",
+   "pFr": "Al-Bayhaqî rapporte d'Ibn al-Zubayr :",
+   "pSw": "Al-Bayhaqi anapokea kutoka kwa Ibn al-Zubayr:"
+  },
+  {
+   "cite": "42",
+   "src": "th",
+   "eUr": "عبداللہ بن الزبیر: نبی ﷺ دعا کرتے وقت انگلی سے اشارہ کرتے تھے، «اسے حرکت دیے بغیر»۔",
+   "eFr": "'Abd Allâh ibn al-Zubayr : le Prophète ﷺ désignait de son doigt en invoquant, « sans le remuer ».",
+   "eSw": "Abdullah bin al-Zubayr: Mtume ﷺ alikuwa akiashiria kwa kidole chake anapoomba dua, «bila kukitikisa»."
+  },
+  {
+   "h": "الختام: تسليمة واحدة",
+   "hEn": "The ending: a single tasleem",
+   "hUr": "اختتام: ایک سلام",
+   "hFr": "La fin : un seul salut",
+   "hSw": "Mwisho: salamu moja"
+  },
+  {
+   "cite": "p2",
+   "src": "th",
+   "eUr": "ابن المنذر: ایک سلام ابن عمر، انس، سلمہ بن الاکوع اور عائشہ کا قول تھا، اور مالک اور اوزاعی کا؛ اور جن علماء کو وہ جانتے تھے سب اس پر متفق تھے کہ ایک سلام سے ختم ہونے والی نماز درست ہے۔",
+   "eFr": "Ibn al-Mundhir : un seul salut était l'avis d'Ibn 'Umar, Anas, Salama ibn al-Akwa' et 'Âïcha, ainsi que de Mâlik et d'al-Awzâ'î ; et tous les savants qu'il connaissait s'accordaient à dire qu'une prière terminée par un seul salut est valide.",
+   "eSw": "Ibn al-Mundhir: salamu moja ilikuwa kauli ya Ibn Umar, Anas, Salama bin al-Akwa' na Aisha, na ya Malik na al-Awza'i; na wanazuoni wote aliowajua walikubaliana kwamba swala inayomalizika kwa salamu moja ni sahihi."
+  },
+  {
+   "cite": "p2",
+   "src": "ou",
+   "eUr": "ابو سعید الکدمی: ہمارے اصحاب کے نزدیک سلام ایک ہی ہے، جس کے ساتھ دائیں اور بائیں رخ پھیرا جاتا ہے۔",
+   "eFr": "Abû Sa'îd al-Kudamî : selon nos savants, le salut est unique, et l'on se tourne avec lui à droite et à gauche.",
+   "eSw": "Abu Sa'id al-Kudami: kwa wenzetu salamu ni moja, ukigeuka nayo kulia na kushoto."
+  },
+  {
+   "h": "في السفر والمطر",
+   "hEn": "When travelling and in rain",
+   "hUr": "سفر اور بارش میں",
+   "hFr": "En voyage et sous la pluie",
+   "hSw": "Safarini na wakati wa mvua"
+  },
+  {
+   "p": "قالت عائشة رضي الله عنها في صحيح البخاري، وروى جابر بن زيد حديث الجمع بالمدينة:",
+   "pEn": "Aisha's words in Sahih al-Bukhari, and Jabir ibn Zayd's narration of combining prayers in Madina:",
+   "pUr": "صحیح بخاری میں عائشہ کے الفاظ، اور مدینہ میں نمازیں جمع کرنے کے بارے میں جابر بن زید کی روایت:",
+   "pFr": "Les paroles de 'Âïcha dans le Sahîh d'al-Bukhârî, et la narration de Jâbir ibn Zayd sur le regroupement des prières à Médine :",
+   "pSw": "Maneno ya Aisha katika Sahih al-Bukhari, na riwaya ya Jabir bin Zayd kuhusu kukusanya swala Madina:"
+  },
+  {
+   "cite": "36",
+   "src": "th",
+   "eUr": "عائشہ: «نماز پہلے دو رکعت فرض ہوئی؛ سفر کی نماز اسی طرح رہی اور حضر کی نماز پوری کر دی گئی۔»",
+   "eFr": "'Âïcha : « La prière fut d'abord prescrite en deux unités ; la prière du voyage resta ainsi, et celle du résident fut complétée. »",
+   "eSw": "Aisha: «Swala ilifaradhishwa kwanza rakaa mbili; swala ya safari ikabaki hivyo, na swala ya nyumbani ikakamilishwa.»"
+  },
+  {
+   "cite": "43",
+   "src": "th",
+   "eUr": "بخاری، جابر بن زید کے واسطے سے: نبی ﷺ نے مدینہ میں نمازیں جمع کیں۔ پوچھا گیا کہ کیا بارش کی رات تھی، تو جابر نے کہا: «شاید۔»",
+   "eFr": "Al-Bukhârî, par Jâbir ibn Zayd : le Prophète ﷺ a regroupé les prières à Médine. Interrogé si c'était une nuit de pluie, Jâbir dit : « Peut-être. »",
+   "eSw": "Al-Bukhari, kupitia Jabir bin Zayd: Mtume ﷺ alikusanya swala Madina. Alipoulizwa kama ulikuwa usiku wa mvua, Jabir alisema: «Huenda.»"
+  },
+  {
+   "h": "الصلاة خلف غيرهم",
+   "hEn": "Praying behind other Muslims",
+   "hUr": "دوسرے مسلمانوں کے پیچھے نماز",
+   "hFr": "Prier derrière d'autres musulmans",
+   "hSw": "Kuswali nyuma ya Waislamu wengine"
+  },
+  {
+   "p": "قال الإمام السالمي في فتاواه:",
+   "pEn": "Imam al-Salimi in his fatwas:",
+   "pUr": "امام السالمی اپنے فتاویٰ میں:",
+   "pFr": "L'imam al-Sâlimî dans ses fatwas :",
+   "pSw": "Imamu al-Salimi katika fatwa zake:"
+  },
+  {
+   "cite": "38",
+   "src": "ou",
+   "eUr": "السالمی: «زیادہ صحیح یہ ہے کہ جائز ہے، جب تک وہ کوئی ایسا کام نہ کرے جو اسے باطل کر دے۔»",
+   "eFr": "Al-Sâlimî : « L'avis le plus juste est que c'est permis, tant qu'il ne fait rien qui l'annule. »",
+   "eSw": "Al-Salimi: «Kauli sahihi zaidi ni kwamba inajuzu, madamu hafanyi kinachoibatilisha.»"
+  }
+ ],
+ "see": [
+  "p1",
+  "33",
+  "34",
+  "37",
+  "42",
+  "p2",
+  "36",
+  "43",
+  "38"
+ ],
+ "titleUr": "اباضی نماز کیسے پڑھتا ہے؟",
+ "summaryUr": "اباضیوں کی نماز کا طریقہ، ابتدائی دعا سے آخری سلام تک، اور ہر عمل کی اصل مذہب سے باہر کے ائمہ کے ہاں۔",
+ "titleFr": "Comment prie un ibadite ?",
+ "summaryFr": "La prière des ibadites, de l'invocation d'ouverture au salut final, et le fondement de chaque pratique chez des imams extérieurs à l'école.",
+ "titleSw": "Mwibadhi anaswali vipi?",
+ "summarySw": "Jinsi Ibadhi wanavyoswali, kuanzia dua ya kufungulia hadi salamu ya mwisho, na msingi wa kila kitendo kwa maimamu wa nje ya madhehebu."
 }

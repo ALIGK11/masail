@@ -1,0 +1,176 @@
+{
+ "slug": "musnad",
+ "order": 11,
+ "title": "مسند الربيع بن حبيب: الكتاب وسنده وترتيبه",
+ "titleEn": "The Musnad of al-Rabi' ibn Habib: the book, its chain and its arrangement",
+ "summary": "ما مسند الربيع؟ ومن رواته؟ ومن رتّبه على أبواب الفقه؟ وهل هو معروف عند غير الإباضية؟ بنصوص من المسند نفسه ومن مقدماته.",
+ "summaryEn": "What is the Musnad of al-Rabi', who are its narrators, who arranged it by topic, and is it known outside the school? With texts from the Musnad and its introductions.",
+ "blocks": [
+  {
+   "p": "«الجامع الصحيح» المعروف بمسند الربيع بن حبيب هو أشهر كتب الحديث عند الإباضية، صنّفه الربيع في القرن الثاني الهجري، ورواه عن شيوخه عن جابر بن زيد عن الصحابة.",
+   "pEn": "Al-Jami' al-Sahih, known as the Musnad of al-Rabi' ibn Habib, is the best-known hadith collection among Ibadis. Al-Rabi' compiled it in the second century AH, narrating from his teachers, from Jabir ibn Zayd, from the Companions.",
+   "pUr": "«الجامع الصحیح» جو مسند الربیع بن حبیب کے نام سے معروف ہے، اباضیوں میں حدیث کی سب سے مشہور کتاب ہے۔ الربیع نے اسے دوسری صدی ہجری میں مرتب کیا، اپنے شیوخ سے، جابر بن زید سے، صحابہ سے روایت کرتے ہوئے۔",
+   "pFr": "Al-Jâmi' al-Sahîh, connu sous le nom de Musnad d'al-Rabî' ibn Habîb, est le recueil de hadiths le plus connu chez les ibadites. Al-Rabî' le composa au IIe siècle de l'hégire, rapportant de ses maîtres, d'après Jâbir ibn Zayd, d'après les Compagnons.",
+   "pSw": "Al-Jami' al-Sahih, inayojulikana kama Musnad ya al-Rabi' bin Habib, ndio mkusanyiko wa hadithi unaojulikana zaidi kwa Ibadhi. Al-Rabi' aliikusanya katika karne ya pili ya Hijra, akipokea kutoka kwa walimu wake, kutoka kwa Jabir bin Zayd, kutoka kwa masahaba."
+  },
+  {
+   "h": "ما هو المسند؟",
+   "hEn": "What is the Musnad?",
+   "hUr": "مسند کیا ہے؟",
+   "hFr": "Qu'est-ce que le Musnad ?",
+   "hSw": "Musnad ni nini?"
+  },
+  {
+   "p": "جاء في مقدمة طبعة وزارة الأوقاف العمانية:",
+   "pEn": "From the introduction to the edition of the Omani Ministry of Endowments:",
+   "pUr": "عمان کی وزارتِ اوقاف کی طبع کے مقدمے سے:",
+   "pFr": "De l'introduction de l'édition du ministère omanais des Waqfs :",
+   "pSw": "Kutoka dibaji ya chapa ya Wizara ya Wakfu ya Oman:"
+  },
+  {
+   "quote": {
+    "b": "الجامع الصحيح: مسند الإمام الربيع بن حبيب الفراهيدي",
+    "a": "مقدمة الطبعة · عبد الله بن محمد السالمي، وزير الأوقاف والشؤون الدينية",
+    "p": "ص ٤",
+    "x": "ومروياته في المسند عن شيوخه الكثيرين، وبخاصة ضمام بن السائب وأبو عبيدة وأبو نوح عن جابر بن زيد عن الصحابة. ويضم المسند ما مجموعه 743 حديثاً. ويُعتبر المسند بين أقدم كتب الرواية. فالإمام الذهبي (ت 748 هـ) يقول في تاريخ الإسلام تحت العام 143 هـ إنه حوالي ذلك الوقت بدأ تدوين الحديث والتفسير واللغة والفقه، في سائر أمصار الإسلام واتخذ تدوين السُّنَّة والحديث إحدى صيغتين صيغة المسند، وصيغة المصنف (على أبواب الفقه). وهكذا فإنّ مسند الربيع، والذي صنفه في الأعم الأغلب في أواسط القرن الثاني الهجري، [[يُعتبر بين أوائل ما صُنف من المسانيد]].",
+    "e": "The Ministry's introduction: al-Rabi' narrates mainly from Dimam ibn al-Sa'ib, Abu Ubayda and Abu Nuh, from Jabir ibn Zayd, from the Companions; the Musnad holds 743 hadiths and, compiled in the mid-second century, \"is among the earliest musnads ever compiled\".",
+    "eUr": "وزارت کا مقدمہ: الربیع زیادہ تر ضمام بن السائب، ابو عبیدہ اور ابو نوح سے، جابر بن زید سے، صحابہ سے روایت کرتے ہیں؛ مسند میں ۷۴۳ احادیث ہیں، اور دوسری صدی کے وسط میں مرتب ہونے کی وجہ سے «یہ سب سے پہلے مرتب ہونے والی مسانید میں شمار ہوتی ہے»۔",
+    "eFr": "L'introduction du ministère : al-Rabî' rapporte surtout de Dimâm ibn al-Sâ'ib, Abû 'Ubayda et Abû Nûh, d'après Jâbir ibn Zayd, d'après les Compagnons ; le Musnad compte 743 hadiths et, composé au milieu du IIe siècle, « compte parmi les tout premiers musnads composés ».",
+    "eSw": "Dibaji ya wizara: al-Rabi' anapokea zaidi kutoka kwa Dimam bin al-Sa'ib, Abu Ubayda na Abu Nuh, kutoka kwa Jabir bin Zayd, kutoka kwa masahaba; Musnad ina hadithi 743 na, kwa kuwa ilikusanywa katikati ya karne ya pili, «inahesabiwa miongoni mwa musnad za mwanzo kabisa kukusanywa»."
+   }
+  },
+  {
+   "h": "سند قصير إلى النبي ﷺ",
+   "hEn": "A short chain to the Prophet ﷺ",
+   "hUr": "نبی ﷺ تک مختصر سند",
+   "hFr": "Une chaîne courte jusqu'au Prophète ﷺ",
+   "hSw": "Mnyororo mfupi hadi kwa Mtume ﷺ"
+  },
+  {
+   "p": "أول حديث في المسند يوضح طريقته: الربيع عن أبي عبيدة عن جابر بن زيد عن ابن عباس عن النبي ﷺ، أي بين الربيع والنبي ﷺ ثلاثة رواة فقط:",
+   "pEn": "The first hadith of the Musnad shows its method: al-Rabi', from Abu Ubayda, from Jabir ibn Zayd, from Ibn Abbas, from the Prophet ﷺ. Only three narrators stand between al-Rabi' and the Prophet ﷺ:",
+   "pUr": "مسند کی پہلی حدیث اس کا طریقہ دکھاتی ہے: الربیع، ابو عبیدہ سے، وہ جابر بن زید سے، وہ ابن عباس سے، وہ نبی ﷺ سے۔ الربیع اور نبی ﷺ کے درمیان صرف تین راوی ہیں:",
+   "pFr": "Le premier hadith du Musnad montre sa méthode : al-Rabî', d'après Abû 'Ubayda, d'après Jâbir ibn Zayd, d'après Ibn 'Abbâs, d'après le Prophète ﷺ. Trois narrateurs seulement séparent al-Rabî' du Prophète ﷺ :",
+   "pSw": "Hadithi ya kwanza ya Musnad inaonyesha njia yake: al-Rabi', kutoka kwa Abu Ubayda, kutoka kwa Jabir bin Zayd, kutoka kwa Ibn Abbas, kutoka kwa Mtume ﷺ. Kati ya al-Rabi' na Mtume ﷺ kuna wapokezi watatu tu:"
+  },
+  {
+   "quote": {
+    "b": "الجامع الصحيح: مسند الإمام الربيع بن حبيب الفراهيدي",
+    "a": "الربيع بن حبيب الفراهيدي · ق ٢هـ",
+    "p": "باب في النية · ص ٧",
+    "x": "1 - قال أبو عمرو الرَّبيعُ بنُ حَبِيبٍ بن عَمْرٍو البَصْرِيُّ: حَدَّثَنِي أَبو عُبَيدةَ مُسلِمُ ابنُ أَبي كَريمَةَ التَّميمي عن جابر بن زَيدِ الأزدي عن عبد الله ابن عباس عن النبي صلى الله عليه وسلم قَالَ: «نيَّةُ المُؤْمِن خِيرٌ مِن عَمَلِهِ».",
+    "e": "Hadith 1, with its chain: \"The believer's intention is better than his deed.\"",
+    "eUr": "حدیث ۱، اپنی سند کے ساتھ: «مومن کی نیت اس کے عمل سے بہتر ہے۔»",
+    "eFr": "Hadith 1, avec sa chaîne : « L'intention du croyant vaut mieux que son action. »",
+    "eSw": "Hadithi ya 1, pamoja na mnyororo wake: «Nia ya muumini ni bora kuliko amali yake.»"
+   }
+  },
+  {
+   "quote": {
+    "b": "الجامع الصحيح: مسند الإمام الربيع بن حبيب الفراهيدي",
+    "a": "الربيع بن حبيب الفراهيدي · ق ٢هـ",
+    "p": "باب في النية · ص ٧",
+    "x": "2 - قال الربيع بنُ حَبِيبٍ: حَدَّثَنِي أَبُو عُبَيدةَ عن جابر بن زيد عن عبد الله ابن عباس عن النبي صلى الله عليه وسلم قَالَ: «الأَعمَالُ بالنِّيَّاتِ وَلِكُلِّ امْرِئٍ مَا نَوَى».",
+    "e": "Hadith 2: \"Deeds are by intentions, and each person has what he intended.\"",
+    "eUr": "حدیث ۲: «اعمال کا دار و مدار نیتوں پر ہے، اور ہر شخص کے لیے وہی ہے جس کی اس نے نیت کی۔»",
+    "eFr": "Hadith 2 : « Les actes ne valent que par les intentions, et chacun n'a que ce qu'il a eu l'intention de faire. »",
+    "eSw": "Hadithi ya 2: «Hakika amali ni kwa nia, na kila mtu atapata alichokinuia.»"
+   }
+  },
+  {
+   "h": "ترتيب الوارجلاني",
+   "hEn": "Al-Warjalani's arrangement",
+   "hUr": "الوارجلانی کی ترتیب",
+   "hFr": "Le classement d'al-Warjalânî",
+   "hSw": "Mpangilio wa al-Warjalani"
+  },
+  {
+   "p": "كان المسند مرتبًا على أسماء الرواة، فرتّبه أبو يعقوب يوسف بن إبراهيم الوارجلاني (ق ٦هـ) على أبواب الفقه، وأضاف إليه زيادات. قال نور الدين السالمي، كما نقلته مقدمة الطبعة:",
+   "pEn": "The Musnad was originally arranged by narrator. Abu Yaqub Yusuf ibn Ibrahim al-Warjalani (6th century AH) rearranged it by legal topic and added supplements. Nur al-Din al-Salimi, as quoted in the edition's introduction:",
+   "pUr": "مسند اصل میں راویوں کے ناموں پر مرتب تھی۔ ابو یعقوب یوسف بن ابراہیم الوارجلانی (چھٹی صدی ہجری) نے اسے فقہی ابواب پر دوبارہ مرتب کیا اور اس میں اضافے کیے۔ نور الدین السالمی، جیسا کہ طبع کے مقدمے میں نقل ہوا:",
+   "pFr": "Le Musnad était à l'origine classé par narrateur. Abû Ya'qûb Yûsuf ibn Ibrâhîm al-Warjalânî (VIe s. H) le reclassa par thèmes juridiques et y ajouta des compléments. Nûr al-Dîn al-Sâlimî, tel que le cite l'introduction de l'édition :",
+   "pSw": "Musnad asili yake ilipangwa kwa majina ya wapokezi. Abu Ya'qub Yusuf bin Ibrahim al-Warjalani (karne ya 6 H) aliipanga upya kwa milango ya fiqhi na akaongeza nyongeza. Nur al-Din al-Salimi, kama ilivyonukuliwa katika dibaji ya chapa:"
+  },
+  {
+   "quote": {
+    "b": "الجامع الصحيح: مسند الإمام الربيع بن حبيب الفراهيدي",
+    "a": "نور الدين السالمي · نقلًا في مقدمة الطبعة",
+    "p": "ص ٤–٥",
+    "x": "إعلم أنّ مُرتب الكتاب - وهو أبو يعقوب الوارجلاني، قد ضم إلى المسند آثاراً احتج بها الربيع على مخالفيه في مسائل الاعتقاد وغيرها وهي أحاديث صحاح يعترف الخصم بصحتها وجعلها المُرتّب في الجزء الثالث من الكتاب. ثم إنه ضم إلى ذلك روايات محبوب بن الرحيل بن هبيرة القُرشي عن الربيع - وروايات الإمام أفلح بن عبد الوهاب بن عبد الرحمن الرَّستَمي عن أبي غانم بشر بن غانم الخراساني ـ ومراسيل جابر بن زيد. وجعل الجميع في الجزء الرابع من الكتاب فكانت أجزاء الكتاب أربعة، [[الأولان في أحكام الشريعة من أولها إلى آخرها بالسند العالي]]",
+    "e": "Al-Salimi: al-Warjalani added al-Rabi''s proofs in matters of creed as part three, and the narrations of Mahbub ibn al-Ruhayl, of Imam Aflah and of Jabir's mursal reports as part four; \"the first two parts cover the rulings of the law from beginning to end with the high chain\".",
+    "eUr": "السالمی: الوارجلانی نے عقیدے کے مسائل میں الربیع کے دلائل تیسرے جز میں، اور محبوب بن الرحیل کی روایات، امام افلح کی روایات اور جابر کی مرسل روایات چوتھے جز میں شامل کیں؛ «پہلے دو جز شریعت کے احکام کو شروع سے آخر تک عالی سند کے ساتھ بیان کرتے ہیں»۔",
+    "eFr": "Al-Sâlimî : al-Warjalânî a ajouté les arguments d'al-Rabî' sur les questions de croyance en troisième partie, et les narrations de Mahbûb ibn al-Ruhayl, de l'imam Aflah et les hadiths mursal de Jâbir en quatrième partie ; « les deux premières parties couvrent les règles de la Loi du début à la fin avec la chaîne élevée ».",
+    "eSw": "Al-Salimi: al-Warjalani aliongeza hoja za al-Rabi' katika masuala ya itikadi kama sehemu ya tatu, na riwaya za Mahbub bin al-Ruhayl, za Imamu Aflah na mursal za Jabir kama sehemu ya nne; «sehemu mbili za kwanza zinahusu hukumu za sheria tangu mwanzo hadi mwisho kwa mnyororo wa juu»."
+   }
+  },
+  {
+   "p": "ولهذا تختلف أعداد الأحاديث في المصادر بحسب ما يُعدّ من الأصل وما يُعدّ من الزيادات.",
+   "pEn": "This is why sources give different hadith counts, depending on what is counted as the original and what as later additions.",
+   "pUr": "اسی لیے مآخذ میں احادیث کی تعداد مختلف ملتی ہے، اس پر منحصر کہ کس حصے کو اصل شمار کیا جائے اور کس کو بعد کا اضافہ۔",
+   "pFr": "C'est pourquoi les sources donnent des nombres de hadiths différents, selon ce qui est compté comme l'original et ce qui l'est comme ajouts ultérieurs.",
+   "pSw": "Ndiyo sababu vyanzo vinatoa idadi tofauti za hadithi, kutegemea kinachohesabiwa kuwa asili na kinachohesabiwa kuwa nyongeza za baadaye."
+  },
+  {
+   "h": "هل المسند كتاب مجهول؟",
+   "hEn": "Is the Musnad an unknown book?",
+   "hUr": "کیا مسند ایک نامعلوم کتاب ہے؟",
+   "hFr": "Le Musnad est-il un livre inconnu ?",
+   "hSw": "Je, Musnad ni kitabu kisichojulikana?"
+  },
+  {
+   "cite": "23",
+   "src": "th",
+   "eUr": "فرقوں پر ان کا اپنا انسائیکلوپیڈیا: مسند الربیع «مطبوع اور متداول» ہے۔",
+   "eFr": "Leur propre encyclopédie des sectes : le Musnad d'al-Rabî' est « imprimé et en circulation ».",
+   "eSw": "Ensaiklopidia yao wenyewe ya madhehebu: Musnad ya al-Rabi' «imechapishwa na inapatikana»."
+  },
+  {
+   "cite": "23",
+   "src": "ou",
+   "eUr": "۶۰ صحابی راویوں پر مشتمل ۷۵۴ احادیث، جن سے اباضی فقہاء تین صدیوں تک استدلال کرتے رہے، پھر الوارجلانی (وفات ۵۷۰ھ) نے انہیں مرتب کیا۔",
+   "eFr": "754 hadiths de 60 Compagnons narrateurs, cités par les juristes ibadites pendant trois siècles, puis classés par al-Warjalânî (m. 570 H).",
+   "eSw": "Hadithi 754 za masahaba wapokezi 60, zilizotumiwa na mafaqihi wa Ibadhi kwa karne tatu, kisha zikapangwa na al-Warjalani (aliyefariki 570 H)."
+  },
+  {
+   "h": "جابر بن زيد في صحيح البخاري",
+   "hEn": "Jabir ibn Zayd in Sahih al-Bukhari",
+   "hUr": "صحیح بخاری میں جابر بن زید",
+   "hFr": "Jâbir ibn Zayd dans le Sahîh d'al-Bukhârî",
+   "hSw": "Jabir bin Zayd katika Sahih al-Bukhari"
+  },
+  {
+   "p": "والراوي الذي يدور عليه المسند، جابر بن زيد، يروي عنه البخاري في صحيحه عن ابن عباس:",
+   "pEn": "The narrator at the centre of the Musnad, Jabir ibn Zayd, is also narrated from by al-Bukhari in his Sahih, from Ibn Abbas:",
+   "pUr": "مسند کے مرکزی راوی جابر بن زید سے بخاری بھی اپنی صحیح میں ابن عباس کے واسطے سے روایت کرتے ہیں:",
+   "pFr": "Le narrateur au cœur du Musnad, Jâbir ibn Zayd, est aussi rapporté par al-Bukhârî dans son Sahîh, d'après Ibn 'Abbâs :",
+   "pSw": "Mpokezi aliye kitovu cha Musnad, Jabir bin Zayd, anapokelewa pia na al-Bukhari katika Sahih yake kutoka kwa Ibn Abbas:"
+  },
+  {
+   "cite": "29",
+   "src": "th",
+   "eUr": "بخاری اپنی صحیح میں روایت کرتے ہیں: «میں نے جابر بن زید کو ابن عباس سے روایت کرتے سنا…»",
+   "eFr": "Al-Bukhârî rapporte dans son Sahîh : « J'ai entendu Jâbir ibn Zayd, d'après Ibn 'Abbâs… »",
+   "eSw": "Al-Bukhari anapokea katika Sahih yake: «Nilimsikia Jabir bin Zayd, kutoka kwa Ibn Abbas…»"
+  },
+  {
+   "cite": "29",
+   "src": "ou",
+   "eUr": "مسند الربیع اسی جابر بن زید کے واسطے سے ابن عباس سے روایت کرتی ہے۔",
+   "eFr": "Le Musnad d'al-Rabî' rapporte par ce même Jâbir ibn Zayd d'après Ibn 'Abbâs.",
+   "eSw": "Musnad ya al-Rabi' inapokea kupitia Jabir bin Zayd huyo huyo kutoka kwa Ibn Abbas."
+  }
+ ],
+ "see": [
+  "23",
+  "29",
+  "27",
+  "28",
+  "25"
+ ],
+ "titleUr": "مسند الربیع بن حبیب: کتاب، اس کی سند اور ترتیب",
+ "summaryUr": "مسند الربیع کیا ہے؟ اس کے راوی کون ہیں؟ اسے فقہی ابواب پر کس نے مرتب کیا؟ اور کیا یہ مذہب سے باہر معروف ہے؟ خود مسند اور اس کے مقدموں کی عبارتوں سے۔",
+ "titleFr": "Le Musnad d'al-Rabî' ibn Habîb : le livre, sa chaîne et son classement",
+ "summaryFr": "Qu'est-ce que le Musnad d'al-Rabî', qui sont ses narrateurs, qui l'a classé par thèmes, et est-il connu hors de l'école ? Avec des textes du Musnad et de ses introductions.",
+ "titleSw": "Musnad ya al-Rabi' bin Habib: kitabu, mnyororo wake na mpangilio wake",
+ "summarySw": "Musnad ya al-Rabi' ni nini, wapokezi wake ni akina nani, nani aliyeipanga kwa milango ya fiqhi, na je inajulikana nje ya madhehebu? Kwa maandishi kutoka Musnad yenyewe na dibaji zake."
+}

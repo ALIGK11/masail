@@ -1,104 +1,173 @@
 {
-  "slug": "madhhab",
-  "order": 1,
-  "title": "المذهب الإباضي في دقائق",
-  "titleEn": "The Ibadi school in a few minutes",
-  "summary": "تعريف مختصر بالمذهب: نشأته، وسبب تسميته، وإمامه، وانتشاره، ومصادر أحكامه، وتعامله مع سائر المسلمين.",
-  "summaryEn": "A short introduction: how the school began, why it is called Ibadi, its imam, how it spread, its sources of rulings, and how it treats other Muslims.",
-  "blocks": [
-    {
-      "h": "النشأة",
-      "hEn": "How it began"
-    },
-    {
-      "p": "قال الشيخ طارق الشيباني في التعريف بالمذهب ونشأته:",
-      "pEn": "Al-Shaybani, introducing the school and its beginnings:"
-    },
-    {
-      "cite": "i1",
-      "src": 0
-    },
-    {
-      "h": "لماذا سُمّي «الإباضية»؟",
-      "hEn": "Why is it called \"Ibadi\"?"
-    },
-    {
-      "p": "ذكر الشيباني أنهم كانوا يسمّون أنفسهم «أهل الدعوة» و «أهل الحق» و «أهل الاستقامة» و «جماعة المسلمين»، ثم عُرفوا بالإباضية فارتضوها، قال الإمام السالمي في نظمه:",
-      "pEn": "Al-Shaybani notes they called themselves Ahl al-Da'wa, Ahl al-Haqq, Ahl al-Istiqama and Jama'at al-Muslimin; later they became known as Ibadis and accepted it. Al-Salimi says in verse:"
-    },
-    {
-      "cite": "i2",
-      "src": 0
-    },
-    {
-      "cite": "i2",
-      "src": 1
-    },
-    {
-      "h": "إمام المذهب: جابر بن زيد",
-      "hEn": "The imam of the school: Jabir ibn Zayd"
-    },
-    {
-      "p": "قال ابن سعد عن إياس: «أدركت البصرة ومفتيهم رجل من أهل عمان جابر بن زيد»، وقال الدرجيني في «الطبقات»:",
-      "pEn": "Ibn Sa'd reports from Iyas: \"I found Basra with its mufti a man from Oman, Jabir ibn Zayd.\" Al-Darjini writes in al-Tabaqat:"
-    },
-    {
-      "cite": "25",
-      "src": "th"
-    },
-    {
-      "cite": "i3",
-      "src": 0
-    },
-    {
-      "h": "كيف انتشر المذهب؟",
-      "hEn": "How did the school spread?"
-    },
-    {
-      "p": "قال الشيباني:",
-      "pEn": "Al-Shaybani:"
-    },
-    {
-      "cite": "i4",
-      "src": 0
-    },
-    {
-      "h": "من أين يأخذون أحكامهم؟",
-      "hEn": "Where do they take their rulings from?"
-    },
-    {
-      "p": "قال أبو عبد الله الكندي في «بيان الشرع»:",
-      "pEn": "Abu Abdullah al-Kindi in Bayan al-Shar':"
-    },
-    {
-      "cite": "i5",
-      "src": 0
-    },
-    {
-      "h": "مع سائر المسلمين",
-      "hEn": "With other Muslims"
-    },
-    {
-      "p": "قال الشيخ اطفيش: «يقال للمخالفين: أهل التوحيد وأهل القبلة وأهل الجملة»، ووصف القلهاتي سيرتهم:",
-      "pEn": "Shaykh Atfayyish: \"Those who differ are called the people of tawhid, the people of the qibla.\" Al-Qalhati describes their conduct:"
-    },
-    {
-      "cite": "12",
-      "src": "ou"
-    },
-    {
-      "cite": "s1",
-      "src": 0
-    }
-  ],
-  "see": [
-    "i1",
-    "i2",
-    "i3",
-    "25",
-    "i4",
-    "i5",
-    "23",
-    "s1"
-  ]
+ "slug": "madhhab",
+ "order": 1,
+ "title": "المذهب الإباضي في دقائق",
+ "titleEn": "The Ibadi school in a few minutes",
+ "summary": "تعريف مختصر بالمذهب: نشأته، وسبب تسميته، وإمامه، وانتشاره، ومصادر أحكامه، وتعامله مع سائر المسلمين.",
+ "summaryEn": "A short introduction: how the school began, why it is called Ibadi, its imam, how it spread, its sources of rulings, and how it treats other Muslims.",
+ "blocks": [
+  {
+   "h": "النشأة",
+   "hEn": "How it began",
+   "hUr": "ابتدا کیسے ہوئی",
+   "hFr": "Les débuts",
+   "hSw": "Jinsi yalivyoanza"
+  },
+  {
+   "p": "قال الشيخ طارق الشيباني في التعريف بالمذهب ونشأته:",
+   "pEn": "Al-Shaybani, introducing the school and its beginnings:",
+   "pUr": "الشیبانی مذہب اور اس کی ابتدا کا تعارف کراتے ہوئے:",
+   "pFr": "Al-Chaybânî, présentant l'école et ses débuts :",
+   "pSw": "Al-Shaybani, akitambulisha madhehebu na mwanzo wake:"
+  },
+  {
+   "cite": "i1",
+   "src": 0,
+   "eUr": "الشیبانی: اباضی مذہب ایک اصیل اسلامی مذہب ہے اور سب سے پہلے وجود میں آنے والا مذہب ہے، جس کی بنیاد تابعی جابر بن زید (وفات ۹۳ھ) نے رکھی۔",
+   "eFr": "Al-Chaybânî : l'école ibadite est une école islamique authentique et la première à s'être constituée, fondée par le Successeur Jâbir ibn Zayd (m. 93 H).",
+   "eSw": "Al-Shaybani: madhehebu ya Ibadhi ni madhehebu halisi ya Kiislamu na ya kwanza kuundika, yaliyoasisiwa na Tabii Jabir bin Zayd (aliyefariki 93 H)."
+  },
+  {
+   "h": "لماذا سُمّي «الإباضية»؟",
+   "hEn": "Why is it called \"Ibadi\"?",
+   "hUr": "اسے «اباضی» کیوں کہا جاتا ہے؟",
+   "hFr": "Pourquoi l'appelle-t-on « ibadite » ?",
+   "hSw": "Kwa nini yanaitwa \"Ibadhi\"?"
+  },
+  {
+   "p": "ذكر الشيباني أنهم كانوا يسمّون أنفسهم «أهل الدعوة» و «أهل الحق» و «أهل الاستقامة» و «جماعة المسلمين»، ثم عُرفوا بالإباضية فارتضوها، قال الإمام السالمي في نظمه:",
+   "pEn": "Al-Shaybani notes they called themselves Ahl al-Da'wa, Ahl al-Haqq, Ahl al-Istiqama and Jama'at al-Muslimin; later they became known as Ibadis and accepted it. Al-Salimi says in verse:",
+   "pUr": "الشیبانی بتاتے ہیں کہ وہ اپنے آپ کو اہل الدعوہ، اہل الحق، اہل الاستقامہ اور جماعۃ المسلمین کہتے تھے؛ بعد میں اباضی کے نام سے مشہور ہوئے اور اسے قبول کر لیا۔ السالمی اپنے منظوم کلام میں کہتے ہیں:",
+   "pFr": "Al-Chaybânî rapporte qu'ils se nommaient eux-mêmes Ahl al-Da'wa, Ahl al-Haqq, Ahl al-Istiqâma et Jamâ'at al-Muslimîn ; puis on les connut sous le nom d'ibadites, qu'ils acceptèrent. Al-Sâlimî dit en vers :",
+   "pSw": "Al-Shaybani anaeleza kwamba walijiita Ahl al-Da'wa, Ahl al-Haqq, Ahl al-Istiqama na Jama'at al-Muslimin; baadaye wakajulikana kama Ibadhi na wakalikubali jina hilo. Al-Salimi anasema kwa shairi:"
+  },
+  {
+   "cite": "i2",
+   "src": 0,
+   "eUr": "السالمی (منظوم): «ہمارے مخالفین نے ہمیں یہ نام دیا، پھر بھی ہم نے اسے قبول کیا؛ اس کی اصل یہ ہے کہ ابن اباض نے ہمارا دفاع کیا۔»",
+   "eFr": "Al-Sâlimî (en vers) : « Nos contradicteurs nous ont donné ce nom, et nous l'avons pourtant accepté ; son origine est qu'Ibn Ibâd nous a défendus. »",
+   "eSw": "Al-Salimi (kwa shairi): «Wapinzani wetu ndio waliotupa jina hili, nasi tukalikubali; asili yake ni kwamba Ibn Ibad alitutetea.»"
+  },
+  {
+   "cite": "i2",
+   "src": 1,
+   "eUr": "الشیبانی: شروع میں وہ اپنے آپ کو «اہل الدعوہ»، «اہل الحق»، «اہل الاستقامہ» اور «جماعۃ المسلمین» کہتے تھے۔",
+   "eFr": "Al-Chaybânî : au début, ils se nommaient « Ahl al-Da'wa », « Ahl al-Haqq », « Ahl al-Istiqâma » et « Jamâ'at al-Muslimîn ».",
+   "eSw": "Al-Shaybani: mwanzoni walijiita «Ahl al-Da'wa», «Ahl al-Haqq», «Ahl al-Istiqama» na «Jama'at al-Muslimin»."
+  },
+  {
+   "h": "إمام المذهب: جابر بن زيد",
+   "hEn": "The imam of the school: Jabir ibn Zayd",
+   "hUr": "مذہب کے امام: جابر بن زید",
+   "hFr": "L'imam de l'école : Jâbir ibn Zayd",
+   "hSw": "Imamu wa madhehebu: Jabir bin Zayd"
+  },
+  {
+   "p": "قال ابن سعد عن إياس: «أدركت البصرة ومفتيهم رجل من أهل عمان جابر بن زيد»، وقال الدرجيني في «الطبقات»:",
+   "pEn": "Ibn Sa'd reports from Iyas: \"I found Basra with its mufti a man from Oman, Jabir ibn Zayd.\" Al-Darjini writes in al-Tabaqat:",
+   "pUr": "ابن سعد، ایاس سے روایت کرتے ہیں: «میں نے بصرہ کو اس حال میں پایا کہ اس کا مفتی اہلِ عمان کا ایک شخص جابر بن زید تھا۔» اور الدرجینی «الطبقات» میں لکھتے ہیں:",
+   "pFr": "Ibn Sa'd rapporte d'Iyâs : « J'ai connu Bassora alors que son mufti était un homme d'Oman, Jâbir ibn Zayd. » Al-Darjînî écrit dans al-Tabaqât :",
+   "pSw": "Ibn Sa'd anapokea kutoka kwa Iyas: «Niliikuta Basra mufti wake akiwa mtu wa Oman, Jabir bin Zayd.» Na al-Darjini anaandika katika al-Tabaqat:"
+  },
+  {
+   "cite": "25",
+   "src": "th",
+   "eUr": "ابن سعد: عمان کے رہنے والے جابر بصرہ کے مفتی تھے۔ ابن عباس: «اگر اہلِ بصرہ جابر کی بات پر چلیں تو کتاب اللہ کے بارے میں انہیں وہی کافی ہو۔»",
+   "eFr": "Ibn Sa'd : Jâbir, un homme d'Oman, était le mufti de Bassora. Ibn 'Abbâs : « Si les gens de Bassora suivaient la parole de Jâbir, elle leur suffirait quant au Livre d'Allah. »",
+   "eSw": "Ibn Sa'd: Jabir, mtu wa Oman, alikuwa mufti wa Basra. Ibn Abbas: «Lau watu wa Basra wangefuata kauli ya Jabir, ingewatosha katika Kitabu cha Allah.»"
+  },
+  {
+   "cite": "i3",
+   "src": 0,
+   "eUr": "الدرجینی: جابر بن زید «مذہب کی اصل اور اس کی بنیاد» ہیں، ابن عباس کے ساتھی اور شاگرد، جنہوں نے کہا: «جابر بن زید سے پوچھو؛ اگر مشرق و مغرب والے ان سے پوچھیں تو ان کا علم انہیں کافی ہو۔»",
+   "eFr": "Al-Darjînî : Jâbir ibn Zayd est « la racine de l'école et son fondement », compagnon et élève d'Ibn 'Abbâs, qui disait : « Interrogez Jâbir ibn Zayd ; si les gens de l'Orient et de l'Occident l'interrogeaient, son savoir leur suffirait. »",
+   "eSw": "Al-Darjini: Jabir bin Zayd ndiye «asili ya madhehebu na msingi wake», sahaba na mwanafunzi wa Ibn Abbas, aliyesema: «Mulizeni Jabir bin Zayd; lau watu wa mashariki na magharibi wangemuuliza, elimu yake ingewatosha.»"
+  },
+  {
+   "h": "كيف انتشر المذهب؟",
+   "hEn": "How did the school spread?",
+   "hUr": "مذہب کیسے پھیلا؟",
+   "hFr": "Comment l'école s'est-elle répandue ?",
+   "hSw": "Madhehebu yalienea vipi?"
+  },
+  {
+   "p": "قال الشيباني:",
+   "pEn": "Al-Shaybani:",
+   "pUr": "الشیبانی:",
+   "pFr": "Al-Chaybânî :",
+   "pSw": "Al-Shaybani:"
+  },
+  {
+   "cite": "i4",
+   "src": 0,
+   "eUr": "الشیبانی: ابو عبیدہ مسلم بن ابی کریمہ (وفات ۱۴۵ھ) نے مذہب کی تعمیر کی اور اس کے داعی بھیجے؛ مغرب، حجاز، یمن اور عمان کے طلبہ نے بصرہ میں پڑھا اور پھر اپنے وطن لوٹ گئے۔",
+   "eFr": "Al-Chaybânî : Abû 'Ubayda Muslim ibn Abî Karîma (m. 145 H) consolida l'école et envoya ses prédicateurs ; des étudiants du Maghreb, du Hedjaz, du Yémen et d'Oman étudièrent à Bassora puis rentrèrent chez eux.",
+   "eSw": "Al-Shaybani: Abu Ubayda Muslim bin Abi Karima (aliyefariki 145 H) aliyaimarisha madhehebu na akatuma walinganiaji wake; wanafunzi kutoka Maghrib, Hijaz, Yemen na Oman walisoma Basra kisha wakarudi makwao."
+  },
+  {
+   "h": "من أين يأخذون أحكامهم؟",
+   "hEn": "Where do they take their rulings from?",
+   "hUr": "وہ اپنے احکام کہاں سے لیتے ہیں؟",
+   "hFr": "D'où tirent-ils leurs règles ?",
+   "hSw": "Wanachukua hukumu zao wapi?"
+  },
+  {
+   "p": "قال أبو عبد الله الكندي في «بيان الشرع»:",
+   "pEn": "Abu Abdullah al-Kindi in Bayan al-Shar':",
+   "pUr": "ابو عبداللہ الکندی «بیان الشرع» میں:",
+   "pFr": "Abû 'Abd Allâh al-Kindî dans Bayân al-Char' :",
+   "pSw": "Abu Abdullah al-Kindi katika Bayan al-Shar':"
+  },
+  {
+   "cite": "i5",
+   "src": 0,
+   "eUr": "الکندی: دین کی بنیادیں وہ ہیں جو کتاب اللہ، سنتِ رسول یا مسلمانوں کے اجماع سے ثابت ہوں؛ کسی عالم کی رائے صرف وہاں معتبر ہے جہاں وہ ان بنیادوں کے خلاف نہ ہو۔",
+   "eFr": "Al-Kindî : les fondements de la religion sont ce qu'établissent le Livre d'Allah, la Sunna du Messager ou le consensus des musulmans ; l'avis raisonné (ra'y) d'un savant ne vaut que là où il ne contredit pas ces fondements.",
+   "eSw": "Al-Kindi: misingi ya dini ni kile kilichothibitishwa na Kitabu cha Allah, Sunna ya Mtume au makubaliano ya Waislamu; rai ya mwanazuoni inakubalika tu pale isipopingana na misingi hiyo."
+  },
+  {
+   "h": "مع سائر المسلمين",
+   "hEn": "With other Muslims",
+   "hUr": "دوسرے مسلمانوں کے ساتھ",
+   "hFr": "Avec les autres musulmans",
+   "hSw": "Pamoja na Waislamu wengine"
+  },
+  {
+   "p": "قال الشيخ اطفيش: «يقال للمخالفين: أهل التوحيد وأهل القبلة وأهل الجملة»، ووصف القلهاتي سيرتهم:",
+   "pEn": "Shaykh Atfayyish: \"Those who differ are called the people of tawhid, the people of the qibla.\" Al-Qalhati describes their conduct:",
+   "pUr": "شیخ اطفیش: «مخالفین کو اہلِ توحید اور اہلِ قبلہ کہا جاتا ہے۔» اور القلہاتی ان کے طرزِ عمل کو بیان کرتے ہیں:",
+   "pFr": "Cheikh Atfayyach : « Ceux qui divergent sont appelés gens du tawhîd, gens de la qibla. » Al-Qalhâtî décrit leur conduite :",
+   "pSw": "Shekhe Atfayyish: «Wanaotofautiana nasi huitwa watu wa tawhidi, watu wa kibla.» Na al-Qalhati anaeleza mwenendo wao:"
+  },
+  {
+   "cite": "12",
+   "src": "ou",
+   "eUr": "اطفیش: «جو ہم سے اختلاف کرے ہم اسے مشرک نہیں کہتے… انہیں اہلِ توحید اور اہلِ قبلہ کہا جاتا ہے۔»",
+   "eFr": "Atfayyach : « Celui qui diverge de nous, nous ne l'appelons pas associateur… on les appelle gens du tawhîd et gens de la qibla. »",
+   "eSw": "Atfayyish: «Anayetofautiana nasi hatumwiti mshirikina… wao huitwa watu wa tawhidi na watu wa kibla.»"
+  },
+  {
+   "cite": "s1",
+   "src": 0,
+   "eUr": "القلہاتی: اس مذہب کے ابتدائی مسلمان اپنی قوم سے نکاح کرتے اور ان سے وراثت پاتے، ان کے ساتھ نماز پڑھتے اور حج کرتے، ان کا ذبیحہ کھاتے، ان کی امانتیں لوٹاتے اور ان سے صلہ رحمی کرتے تھے۔",
+   "eFr": "Al-Qalhâtî : les premiers musulmans de cette école se mariaient parmi leurs gens et héritaient d'eux, priaient et faisaient le pèlerinage avec eux, mangeaient de leurs bêtes égorgées, leur rendaient leurs dépôts et entretenaient avec eux les liens de parenté.",
+   "eSw": "Al-Qalhati: Waislamu wa mwanzo wa madhehebu haya walioana na watu wao na kurithiana nao, waliswali na kuhiji pamoja nao, walikula vichinjwa vyao, waliwarudishia amana zao na kuunga udugu nao."
+  }
+ ],
+ "see": [
+  "i1",
+  "i2",
+  "i3",
+  "25",
+  "i4",
+  "i5",
+  "23",
+  "s1"
+ ],
+ "titleUr": "اباضی مذہب چند منٹوں میں",
+ "summaryUr": "مختصر تعارف: مذہب کی ابتدا، اسے اباضی کیوں کہا جاتا ہے، اس کے امام، اس کا پھیلاؤ، احکام کے مآخذ، اور دوسرے مسلمانوں سے اس کا برتاؤ۔",
+ "titleFr": "L'école ibadite en quelques minutes",
+ "summaryFr": "Une brève introduction : comment l'école est née, pourquoi on l'appelle ibadite, son imam, sa diffusion, ses sources juridiques et son attitude envers les autres musulmans.",
+ "titleSw": "Madhehebu ya Ibadhi kwa dakika chache",
+ "summarySw": "Utangulizi mfupi: jinsi madhehebu yalivyoanza, kwa nini yanaitwa Ibadhi, imamu wake, jinsi yalivyoenea, vyanzo vya hukumu zake, na jinsi yanavyowatendea Waislamu wengine."
 }

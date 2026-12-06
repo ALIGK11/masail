@@ -263,3 +263,6 @@ dialog.sharebox::backdrop{background:#0b1a17bb}
 .l-ur .qlist[lang=en]{font-family:"Cormorant Garamond",Georgia,serif}
 .l-en details.langmenu{margin:0;border:0;padding:0}
 .l-en .langmenu summary{color:var(--cream);font-size:16px;min-height:40px}
+.cite.quran{border-inline-start-color:var(--gold);background:#fbf6ea}
+.cite.quran blockquote{font-size:23px;line-height:1.9}
+.homeh{margin:26px 0 10px;font-size:26px;color:var(--green)}

@@ -1,146 +1,212 @@
 {
-  "slug": "tarikh",
-  "order": 5,
-  "title": "الإباضية عبر التاريخ: أين انتشروا وماذا قدّموا؟",
-  "titleEn": "The Ibadis through history: where they spread and what they built",
-  "summary": "انتشار المذهب من البصرة إلى عُمان وشرق إفريقيا وبلاد المغرب، ومراحل تاريخه، ونظام العزابة، وأثر الإباضية في الحضارة الإسلامية.",
-  "summaryEn": "How the school spread from Basra to Oman, East Africa and the Maghreb, the stages of its history, the 'Azzaba system, and the Ibadis' contribution to Islamic civilisation.",
-  "blocks": [
-    {
-      "p": "جاء في «معجم مصطلحات الإباضية» في تعريف الإباضية:",
-      "pEn": "The Dictionary of Ibadi Terms defines the Ibadis as:"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «إباضية»",
-        "p": "١/ ٢٢",
-        "x": "تسمية اصطلاحية تُطلق على أتباع الإمام أبي الشعثاء جابر بن زيد الأزدي (ت: 93 هـ/ 711 م)، في العقيدة والفقه والحضارة",
-        "e": "A technical name for the followers of Imam Abu al-Sha'tha' Jabir ibn Zayd al-Azdi (d. 93 AH / 711 CE) in creed, jurisprudence and civilisation."
-      }
-    },
-    {
-      "h": "من البصرة إلى المشرق",
-      "hEn": "From Basra to the East"
-    },
-    {
-      "p": "وفيه عن انتشار المذهب في المشرق:",
-      "pEn": "On the school's spread in the East:"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «إباضية»",
-        "p": "١/ ٢٢",
-        "x": "وخلف أبو عبيدة مسلم بن أبي كريمة التميمي جابر بن زيد في إمامة المذهب، فكان العامل على نشر الإباضية في المشرق والمغرب، انطلاقا من البصرة في العراق إلى عُمان بحدودها السياسية القديمة التي تصل إلى البحرين شمالا، وإلى سوقطرة جنوبا. ووُجدت الإباضية في اليمن وفي خراسان.",
-        "e": "Abu Ubayda Muslim ibn Abi Karima succeeded Jabir ibn Zayd and spread the school east and west, from Basra in Iraq to Oman in its old borders, reaching Bahrain to the north and Socotra to the south. The Ibadis were also found in Yemen and Khurasan."
-      }
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «إباضية»",
-        "p": "١/ ٢٢",
-        "x": "وأسهمت التجارة العُمانية في إيصال الإسلام إلى بلاد الهند وماليزيا والصين، وإلى بعض الجمهوريات الإسلامية المحاذية لروسيا الاتحادية حاليا، وإلى مناطق واسعة من إفريقيا الشرقية …",
-        "e": "Omani trade helped carry Islam to India, Malaysia and China, to some Muslim republics bordering today's Russia, and to wide areas of East Africa..."
-      }
-    },
-    {
-      "h": "إلى بلاد المغرب",
-      "hEn": "To the Maghreb"
-    },
-    {
-      "p": "وعن انتقاله إلى بلاد المغرب:",
-      "pEn": "On its move to the Maghreb:"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «إباضية»",
-        "p": "١/ ٢٢",
-        "x": "انتقل المذهب الإباضي مع حملة العلم إلى بلاد المغرب، واعتنقه البربر في شمال إفريقيا: ليبيا، وتونس والجزائر. ومنها انتقل إلى مصر والأندلس وبلاد السودان الغربي، كالسينغال ومالي والنيجر وتشاد وغانا.",
-        "e": "The school travelled with the 'bearers of knowledge' to the Maghreb and was embraced by the Berbers of North Africa: Libya, Tunisia and Algeria. From there it reached Egypt, al-Andalus and West Africa: Senegal, Mali, Niger, Chad and Ghana."
-      }
-    },
-    {
-      "p": "وكان حملة العلم يدرسون عند أبي عبيدة في البصرة سرًّا:",
-      "pEn": "The bearers of knowledge studied with Abu Ubayda in Basra in secret:"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «حملة العلم»",
-        "p": "١/ ٣٢٧",
-        "x": "ومدرسة أبي عبيدة هي عبارة عن سرداب في الأرض، يحلّق التلاميذ حول شيخهم متظاهرين بصنع القفاف؛ حتى سمي الإمام أبو عبيدة مسلم بالقفاف؛ وذلك احتياطا من عيون بني أمية وبني العباس.",
-        "e": "Abu Ubayda's school was an underground cellar where the students sat around their teacher pretending to weave baskets, so that he became known as 'the basket-maker', a precaution against the eyes of the Umayyads and Abbasids."
-      }
-    },
-    {
-      "h": "مراحل تاريخ المذهب",
-      "hEn": "Stages of the school's history"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «إباضية»",
-        "p": "١/ ٢٢",
-        "x": "أولا: مرحلة التأسيس في القرن الأول وبداية الثاني، وتشمل مرحلة البصرة وانتشار المذهب على يد حملة العلم في المشرق والمغرب. ثانيا: مرحلة إقامة الإمامات في القرن 2 هـ / 8 م كإمامة طالب الحق باليمن، والإمامة الأولى والثانية في عُمان",
-        "e": "First: the founding stage in the first century and the start of the second, covering Basra and the spread of the school through the bearers of knowledge east and west. Second: the stage of establishing imamates in the 2nd century AH / 8th CE, such as the imamate of Talib al-Haqq in Yemen and the first and second imamates in Oman."
-      }
-    },
-    {
-      "h": "نظام العزابة",
-      "hEn": "The 'Azzaba system"
-    },
-    {
-      "p": "وفي بلاد المغرب قام «نظام العزابة»:",
-      "pEn": "In the Maghreb the 'Azzaba system was established:"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «نظام العزابة»",
-        "p": "٢/ ١٢٧",
-        "x": "نظام العزابة: هيئة تقوم مقام إمامة الظهور في مسلك الكتمان عند إباضية المغرب.",
-        "e": "The 'Azzaba system: a council that takes the place of an open imamate, in the state of concealment, among the Ibadis of the Maghreb."
-      }
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «نظام العزابة»",
-        "p": "٢/ ١٢٧",
-        "x": "ومن مهام نظام العزابة: - العناية بشؤون المجتمع الدينية والاجتماعية والثقافية والاقتصادية والسياسية. - رعاية المساجد بناء وتسييرا. - الإشراف على الأوقاف. - التكفل بالتعليم.",
-        "e": "Its tasks include caring for the community's religious, social, cultural, economic and political affairs; building and running mosques; supervising endowments; and providing education."
-      }
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «نظام العزابة»",
-        "p": "٢/ ١٢٧",
-        "x": "ولكنه لا يزال قائما في وادي مزاب ووارجلان بالجزائر إلى يومنا",
-        "e": "It is still in place in the M'zab Valley and Ouargla in Algeria to this day."
-      }
-    },
-    {
-      "h": "ماذا قدّم الإباضية؟",
-      "hEn": "What did the Ibadis contribute?"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «إباضية»",
-        "p": "١/ ٢٢",
-        "x": "لقد أسهم الإباضية بتراثهم المكتوب في الفكر الإسلامي، وفي الفكر السياسي ببناء كيانات الإمامة، وتطبيق السياسة الشرعية المقتفية آثار الخلفاء الراشدين، ولهم دور بارز في نشر الإسلام وحضارته وذلك في حقول التجارة، والعمران والري والنظم الاجتماعية والتربوية.",
-        "e": "The Ibadis contributed through their written heritage to Islamic thought, and to political thought by building imamates that followed the way of the Rightly Guided Caliphs; they had a prominent role in spreading Islam and its civilisation through trade, building, irrigation and social and educational systems."
-      }
-    }
-  ],
-  "see": [
-    "i1",
-    "i4",
-    "i3",
-    "s1"
-  ]
+ "slug": "tarikh",
+ "order": 5,
+ "title": "الإباضية عبر التاريخ: أين انتشروا وماذا قدّموا؟",
+ "titleEn": "The Ibadis through history: where they spread and what they built",
+ "summary": "انتشار المذهب من البصرة إلى عُمان وشرق إفريقيا وبلاد المغرب، ومراحل تاريخه، ونظام العزابة، وأثر الإباضية في الحضارة الإسلامية.",
+ "summaryEn": "How the school spread from Basra to Oman, East Africa and the Maghreb, the stages of its history, the 'Azzaba system, and the Ibadis' contribution to Islamic civilisation.",
+ "blocks": [
+  {
+   "p": "جاء في «معجم مصطلحات الإباضية» في تعريف الإباضية:",
+   "pEn": "The Dictionary of Ibadi Terms defines the Ibadis as:",
+   "pUr": "«معجم مصطلحات الاباضیہ» اباضیوں کی تعریف یوں کرتی ہے:",
+   "pFr": "Le Dictionnaire des termes ibadites définit les ibadites ainsi :",
+   "pSw": "Kamusi ya Istilahi za Ibadhi inawaeleza Ibadhi hivi:"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «إباضية»",
+    "p": "١/ ٢٢",
+    "x": "تسمية اصطلاحية تُطلق على أتباع الإمام أبي الشعثاء جابر بن زيد الأزدي (ت: 93 هـ/ 711 م)، في العقيدة والفقه والحضارة",
+    "e": "A technical name for the followers of Imam Abu al-Sha'tha' Jabir ibn Zayd al-Azdi (d. 93 AH / 711 CE) in creed, jurisprudence and civilisation.",
+    "eUr": "امام ابو الشعثاء جابر بن زید الازدی (وفات ۹۳ھ / ۷۱۱ء) کے پیروکاروں کا اصطلاحی نام، عقیدہ، فقہ اور تہذیب میں۔",
+    "eFr": "Nom technique des disciples de l'imam Abû al-Cha'thâ' Jâbir ibn Zayd al-Azdî (m. 93 H / 711) en croyance, en droit et en civilisation.",
+    "eSw": "Jina la kiistilahi la wafuasi wa Imamu Abu al-Sha'tha' Jabir bin Zayd al-Azdi (aliyefariki 93 H / 711 M) katika itikadi, fiqhi na ustaarabu."
+   }
+  },
+  {
+   "h": "من البصرة إلى المشرق",
+   "hEn": "From Basra to the East",
+   "hUr": "بصرہ سے مشرق تک",
+   "hFr": "De Bassora vers l'Orient",
+   "hSw": "Kutoka Basra kwenda Mashariki"
+  },
+  {
+   "p": "وفيه عن انتشار المذهب في المشرق:",
+   "pEn": "On the school's spread in the East:",
+   "pUr": "مشرق میں مذہب کے پھیلاؤ کے بارے میں:",
+   "pFr": "Sur la diffusion de l'école en Orient :",
+   "pSw": "Kuhusu kuenea kwa madhehebu Mashariki:"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «إباضية»",
+    "p": "١/ ٢٢",
+    "x": "وخلف أبو عبيدة مسلم بن أبي كريمة التميمي جابر بن زيد في إمامة المذهب، فكان العامل على نشر الإباضية في المشرق والمغرب، انطلاقا من البصرة في العراق إلى عُمان بحدودها السياسية القديمة التي تصل إلى البحرين شمالا، وإلى سوقطرة جنوبا. ووُجدت الإباضية في اليمن وفي خراسان.",
+    "e": "Abu Ubayda Muslim ibn Abi Karima succeeded Jabir ibn Zayd and spread the school east and west, from Basra in Iraq to Oman in its old borders, reaching Bahrain to the north and Socotra to the south. The Ibadis were also found in Yemen and Khurasan.",
+    "eUr": "ابو عبیدہ مسلم بن ابی کریمہ جابر بن زید کے جانشین ہوئے اور مذہب کو مشرق و مغرب میں پھیلایا، عراق کے بصرہ سے اپنی پرانی حدود والے عمان تک، شمال میں بحرین اور جنوب میں سقطری تک۔ اباضی یمن اور خراسان میں بھی موجود تھے۔",
+    "eFr": "Abû 'Ubayda Muslim ibn Abî Karîma succéda à Jâbir ibn Zayd et répandit l'école à l'est et à l'ouest, de Bassora en Irak jusqu'à l'Oman dans ses anciennes frontières, atteignant Bahreïn au nord et Socotra au sud. Les ibadites étaient aussi présents au Yémen et au Khorassan.",
+    "eSw": "Abu Ubayda Muslim bin Abi Karima alichukua nafasi ya Jabir bin Zayd na akaeneza madhehebu mashariki na magharibi, kutoka Basra nchini Iraq hadi Oman kwa mipaka yake ya zamani, ikifika Bahrain kaskazini na Socotra kusini. Ibadhi walikuwepo pia Yemen na Khurasan."
+   }
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «إباضية»",
+    "p": "١/ ٢٢",
+    "x": "وأسهمت التجارة العُمانية في إيصال الإسلام إلى بلاد الهند وماليزيا والصين، وإلى بعض الجمهوريات الإسلامية المحاذية لروسيا الاتحادية حاليا، وإلى مناطق واسعة من إفريقيا الشرقية …",
+    "e": "Omani trade helped carry Islam to India, Malaysia and China, to some Muslim republics bordering today's Russia, and to wide areas of East Africa...",
+    "eUr": "عمانی تجارت نے اسلام کو ہندوستان، ملائیشیا اور چین تک، آج کے روس سے متصل بعض مسلم جمہوریتوں تک، اور مشرقی افریقہ کے وسیع علاقوں تک پہنچانے میں مدد کی...",
+    "eFr": "Le commerce omanais a contribué à porter l'islam en Inde, en Malaisie et en Chine, dans certaines républiques musulmanes voisines de la Russie actuelle, et dans de vastes régions d'Afrique de l'Est...",
+    "eSw": "Biashara ya Waomani ilisaidia kuufikisha Uislamu India, Malaysia na China, katika baadhi ya jamhuri za Kiislamu zinazopakana na Urusi ya leo, na katika maeneo mapana ya Afrika Mashariki..."
+   }
+  },
+  {
+   "h": "إلى بلاد المغرب",
+   "hEn": "To the Maghreb",
+   "hUr": "مغرب کی طرف",
+   "hFr": "Vers le Maghreb",
+   "hSw": "Kwenda Maghrib"
+  },
+  {
+   "p": "وعن انتقاله إلى بلاد المغرب:",
+   "pEn": "On its move to the Maghreb:",
+   "pUr": "مغرب کی طرف اس کی منتقلی کے بارے میں:",
+   "pFr": "Sur son passage au Maghreb :",
+   "pSw": "Kuhusu kuhamia kwake Maghrib:"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «إباضية»",
+    "p": "١/ ٢٢",
+    "x": "انتقل المذهب الإباضي مع حملة العلم إلى بلاد المغرب، واعتنقه البربر في شمال إفريقيا: ليبيا، وتونس والجزائر. ومنها انتقل إلى مصر والأندلس وبلاد السودان الغربي، كالسينغال ومالي والنيجر وتشاد وغانا.",
+    "e": "The school travelled with the 'bearers of knowledge' to the Maghreb and was embraced by the Berbers of North Africa: Libya, Tunisia and Algeria. From there it reached Egypt, al-Andalus and West Africa: Senegal, Mali, Niger, Chad and Ghana.",
+    "eUr": "مذہب «حملۃ العلم» کے ساتھ مغرب پہنچا اور شمالی افریقہ کے بربروں نے اسے اپنایا: لیبیا، تیونس اور الجزائر۔ وہاں سے یہ مصر، اندلس اور مغربی افریقہ تک پہنچا: سینیگال، مالی، نائجر، چاڈ اور گھانا۔",
+    "eFr": "L'école gagna le Maghreb avec les « porteurs du savoir » et fut adoptée par les Berbères d'Afrique du Nord : Libye, Tunisie et Algérie. De là, elle atteignit l'Égypte, al-Andalus et l'Afrique de l'Ouest : Sénégal, Mali, Niger, Tchad et Ghana.",
+    "eSw": "Madhehebu yalifika Maghrib pamoja na \"wabebaji wa elimu\" na yakakubaliwa na Waberberi wa Afrika Kaskazini: Libya, Tunisia na Algeria. Kutoka huko yalifika Misri, Andalusia na Afrika Magharibi: Senegal, Mali, Niger, Chad na Ghana."
+   }
+  },
+  {
+   "p": "وكان حملة العلم يدرسون عند أبي عبيدة في البصرة سرًّا:",
+   "pEn": "The bearers of knowledge studied with Abu Ubayda in Basra in secret:",
+   "pUr": "حملۃ العلم نے بصرہ میں ابو عبیدہ سے خفیہ طور پر پڑھا:",
+   "pFr": "Les porteurs du savoir étudièrent en secret auprès d'Abû 'Ubayda à Bassora :",
+   "pSw": "Wabebaji wa elimu walisoma kwa siri kwa Abu Ubayda huko Basra:"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «حملة العلم»",
+    "p": "١/ ٣٢٧",
+    "x": "ومدرسة أبي عبيدة هي عبارة عن سرداب في الأرض، يحلّق التلاميذ حول شيخهم متظاهرين بصنع القفاف؛ حتى سمي الإمام أبو عبيدة مسلم بالقفاف؛ وذلك احتياطا من عيون بني أمية وبني العباس.",
+    "e": "Abu Ubayda's school was an underground cellar where the students sat around their teacher pretending to weave baskets, so that he became known as 'the basket-maker', a precaution against the eyes of the Umayyads and Abbasids.",
+    "eUr": "ابو عبیدہ کا مدرسہ ایک زیرِ زمین تہہ خانہ تھا جہاں طلبہ اپنے استاد کے گرد ٹوکریاں بنانے کا بہانہ کر کے بیٹھتے تھے، یہاں تک کہ وہ «ٹوکری ساز» مشہور ہو گئے؛ یہ اموی اور عباسی نگاہوں سے بچنے کی احتیاط تھی۔",
+    "eFr": "L'école d'Abû 'Ubayda était une cave souterraine où les étudiants s'asseyaient autour de leur maître en faisant mine de tresser des paniers, si bien qu'on le surnomma « le vannier » : une précaution contre les regards omeyyades et abbassides.",
+    "eSw": "Shule ya Abu Ubayda ilikuwa handaki la chini ya ardhi ambapo wanafunzi waliketi kumzunguka mwalimu wao wakijifanya wanasuka vikapu, hata akajulikana kama \"msuka vikapu\"; ilikuwa tahadhari dhidi ya macho ya Bani Umayya na Bani Abbas."
+   }
+  },
+  {
+   "h": "مراحل تاريخ المذهب",
+   "hEn": "Stages of the school's history",
+   "hUr": "مذہب کی تاریخ کے مراحل",
+   "hFr": "Les étapes de l'histoire de l'école",
+   "hSw": "Hatua za historia ya madhehebu"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «إباضية»",
+    "p": "١/ ٢٢",
+    "x": "أولا: مرحلة التأسيس في القرن الأول وبداية الثاني، وتشمل مرحلة البصرة وانتشار المذهب على يد حملة العلم في المشرق والمغرب. ثانيا: مرحلة إقامة الإمامات في القرن 2 هـ / 8 م كإمامة طالب الحق باليمن، والإمامة الأولى والثانية في عُمان",
+    "e": "First: the founding stage in the first century and the start of the second, covering Basra and the spread of the school through the bearers of knowledge east and west. Second: the stage of establishing imamates in the 2nd century AH / 8th CE, such as the imamate of Talib al-Haqq in Yemen and the first and second imamates in Oman.",
+    "eUr": "پہلا: پہلی صدی اور دوسری کے آغاز میں تاسیس کا مرحلہ، جو بصرہ اور حملۃ العلم کے ذریعے مشرق و مغرب میں مذہب کے پھیلاؤ پر مشتمل ہے۔ دوسرا: دوسری صدی ہجری / آٹھویں صدی عیسوی میں امامتیں قائم کرنے کا مرحلہ، جیسے یمن میں طالب الحق کی امامت اور عمان میں پہلی اور دوسری امامت۔",
+    "eFr": "Premièrement : l'étape de fondation, au Ier siècle et au début du IIe, qui couvre Bassora et la diffusion de l'école par les porteurs du savoir à l'est et à l'ouest. Deuxièmement : l'étape de l'établissement d'imamats au IIe siècle H / VIIIe s., comme l'imamat de Tâlib al-Haqq au Yémen et le premier et le second imamat en Oman.",
+    "eSw": "Kwanza: hatua ya kuasisiwa katika karne ya kwanza na mwanzo wa ya pili, ikihusisha Basra na kuenea kwa madhehebu kupitia wabebaji wa elimu mashariki na magharibi. Pili: hatua ya kusimamisha maimamu katika karne ya 2 H / 8 M, kama uimamu wa Talib al-Haqq huko Yemen na uimamu wa kwanza na wa pili huko Oman."
+   }
+  },
+  {
+   "h": "نظام العزابة",
+   "hEn": "The 'Azzaba system",
+   "hUr": "نظامِ عزابہ",
+   "hFr": "Le système des 'Azzâba",
+   "hSw": "Mfumo wa Azzaba"
+  },
+  {
+   "p": "وفي بلاد المغرب قام «نظام العزابة»:",
+   "pEn": "In the Maghreb the 'Azzaba system was established:",
+   "pUr": "مغرب میں نظامِ عزابہ قائم کیا گیا:",
+   "pFr": "Au Maghreb fut établi le système des 'Azzâba :",
+   "pSw": "Huko Maghrib ulianzishwa mfumo wa Azzaba:"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «نظام العزابة»",
+    "p": "٢/ ١٢٧",
+    "x": "نظام العزابة: هيئة تقوم مقام إمامة الظهور في مسلك الكتمان عند إباضية المغرب.",
+    "e": "The 'Azzaba system: a council that takes the place of an open imamate, in the state of concealment, among the Ibadis of the Maghreb.",
+    "eUr": "نظامِ عزابہ: ایک مجلس جو مغرب کے اباضیوں میں، کتمان کی حالت میں، ظاہری امامت کی جگہ لیتی ہے۔",
+    "eFr": "Le système des 'Azzâba : un conseil qui tient lieu d'imamat déclaré, en état de discrétion (kitmân), chez les ibadites du Maghreb.",
+    "eSw": "Mfumo wa Azzaba: baraza linalochukua nafasi ya uimamu wa dhahiri, katika hali ya kujificha, miongoni mwa Ibadhi wa Maghrib."
+   }
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «نظام العزابة»",
+    "p": "٢/ ١٢٧",
+    "x": "ومن مهام نظام العزابة: - العناية بشؤون المجتمع الدينية والاجتماعية والثقافية والاقتصادية والسياسية. - رعاية المساجد بناء وتسييرا. - الإشراف على الأوقاف. - التكفل بالتعليم.",
+    "e": "Its tasks include caring for the community's religious, social, cultural, economic and political affairs; building and running mosques; supervising endowments; and providing education.",
+    "eUr": "اس کے کاموں میں جماعت کے دینی، سماجی، ثقافتی، معاشی اور سیاسی امور کی نگہداشت؛ مساجد کی تعمیر اور انتظام؛ اوقاف کی نگرانی؛ اور تعلیم کی فراہمی شامل ہے۔",
+    "eFr": "Ses tâches comprennent le soin des affaires religieuses, sociales, culturelles, économiques et politiques de la communauté ; la construction et la gestion des mosquées ; la supervision des biens de mainmorte ; et l'enseignement.",
+    "eSw": "Kazi zake ni pamoja na kusimamia mambo ya kidini, kijamii, kitamaduni, kiuchumi na kisiasa ya jamii; kujenga na kuendesha misikiti; kusimamia wakfu; na kutoa elimu."
+   }
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «نظام العزابة»",
+    "p": "٢/ ١٢٧",
+    "x": "ولكنه لا يزال قائما في وادي مزاب ووارجلان بالجزائر إلى يومنا",
+    "e": "It is still in place in the M'zab Valley and Ouargla in Algeria to this day.",
+    "eUr": "یہ آج تک الجزائر میں وادیٔ میزاب اور ورقلہ میں قائم ہے۔",
+    "eFr": "Il est toujours en place dans la vallée du M'zab et à Ouargla, en Algérie, jusqu'à aujourd'hui.",
+    "eSw": "Bado unaendelea katika Bonde la M'zab na Ouargla nchini Algeria hadi leo."
+   }
+  },
+  {
+   "h": "ماذا قدّم الإباضية؟",
+   "hEn": "What did the Ibadis contribute?",
+   "hUr": "اباضیوں نے کیا حصہ ڈالا؟",
+   "hFr": "Qu'ont apporté les ibadites ?",
+   "hSw": "Ibadhi wamechangia nini?"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «إباضية»",
+    "p": "١/ ٢٢",
+    "x": "لقد أسهم الإباضية بتراثهم المكتوب في الفكر الإسلامي، وفي الفكر السياسي ببناء كيانات الإمامة، وتطبيق السياسة الشرعية المقتفية آثار الخلفاء الراشدين، ولهم دور بارز في نشر الإسلام وحضارته وذلك في حقول التجارة، والعمران والري والنظم الاجتماعية والتربوية.",
+    "e": "The Ibadis contributed through their written heritage to Islamic thought, and to political thought by building imamates that followed the way of the Rightly Guided Caliphs; they had a prominent role in spreading Islam and its civilisation through trade, building, irrigation and social and educational systems.",
+    "eUr": "اباضیوں نے اپنے تحریری ورثے سے اسلامی فکر میں، اور خلفائے راشدین کے طریقے پر امامتیں قائم کر کے سیاسی فکر میں حصہ ڈالا؛ تجارت، تعمیر، آبپاشی اور سماجی و تعلیمی نظاموں کے ذریعے اسلام اور اس کی تہذیب پھیلانے میں ان کا نمایاں کردار رہا۔",
+    "eFr": "Les ibadites ont contribué par leur patrimoine écrit à la pensée islamique, et à la pensée politique en bâtissant des imamats suivant la voie des califes bien guidés ; ils ont joué un rôle marquant dans la diffusion de l'islam et de sa civilisation par le commerce, la construction, l'irrigation et les systèmes sociaux et éducatifs.",
+    "eSw": "Ibadhi wamechangia fikra za Kiislamu kupitia urithi wao wa maandishi, na fikra za kisiasa kwa kusimamisha maimamu waliofuata njia ya Makhalifa Waongofu; walikuwa na nafasi kubwa katika kueneza Uislamu na ustaarabu wake kupitia biashara, ujenzi, umwagiliaji na mifumo ya kijamii na kielimu."
+   }
+  }
+ ],
+ "see": [
+  "i1",
+  "i4",
+  "i3",
+  "s1"
+ ],
+ "titleUr": "تاریخ میں اباضی: کہاں پھیلے اور کیا تعمیر کیا",
+ "summaryUr": "مذہب بصرہ سے عمان، مشرقی افریقہ اور مغرب تک کیسے پھیلا، اس کی تاریخ کے مراحل، نظامِ عزابہ، اور اسلامی تہذیب میں اباضیوں کا حصہ۔",
+ "titleFr": "Les ibadites dans l'histoire : où ils se sont répandus et ce qu'ils ont bâti",
+ "summaryFr": "Comment l'école s'est répandue de Bassora à l'Oman, à l'Afrique de l'Est et au Maghreb, les étapes de son histoire, le système des 'Azzâba et l'apport des ibadites à la civilisation islamique.",
+ "titleSw": "Ibadhi katika historia: walikoenea na walichojenga",
+ "summarySw": "Jinsi madhehebu yalivyoenea kutoka Basra hadi Oman, Afrika Mashariki na Maghrib, hatua za historia yake, mfumo wa Azzaba, na mchango wa Ibadhi katika ustaarabu wa Kiislamu."
 }

@@ -1,0 +1,149 @@
+{
+ "slug": "alam",
+ "order": 10,
+ "title": "أعلام الإباضية: من جابر بن زيد إلى نور الدين السالمي",
+ "titleEn": "Leading Ibadi scholars: from Jabir ibn Zayd to Nur al-Din al-Salimi",
+ "summary": "تعريف موجز بأشهر أئمة المذهب: جابر بن زيد، وأبي عبيدة مسلم، والربيع بن حبيب، وحملة العلم إلى المغرب، ونور الدين السالمي، من كتب التراجم.",
+ "summaryEn": "A short introduction to the best-known imams of the school, Jabir ibn Zayd, Abu Ubayda Muslim, al-Rabi' ibn Habib, the bearers of knowledge to the Maghrib and Nur al-Din al-Salimi, from the biographical works.",
+ "blocks": [
+  {
+   "p": "حمل المذهبَ الإباضي سلسلةٌ من العلماء، يأخذ كل جيل عن الذي قبله. وهذه تراجم مختصرة لأشهرهم، منقولة من كتب الطبقات والسير.",
+   "pEn": "The Ibadi school was carried by a chain of scholars, each generation learning from the one before. These are short notes on the best known of them, taken from the books of biography.",
+   "pUr": "اباضی مذہب کو علماء کی ایک کڑی نے آگے بڑھایا، ہر نسل نے اپنے سے پہلی نسل سے سیکھا۔ یہ ان میں سے مشہور ترین کے مختصر حالات ہیں، طبقات اور سیر کی کتابوں سے۔",
+   "pFr": "L'école ibadite a été portée par une chaîne de savants, chaque génération apprenant de la précédente. Voici de brèves notices sur les plus connus d'entre eux, tirées des livres de biographies.",
+   "pSw": "Madhehebu ya Ibadhi yalibebwa na mfululizo wa wanazuoni, kila kizazi kikijifunza kutoka kilichotangulia. Hizi ni habari fupi za walio maarufu zaidi kati yao, kutoka vitabu vya tabaka na wasifu."
+  },
+  {
+   "h": "جابر بن زيد (ت ٩٣هـ)",
+   "hEn": "Jabir ibn Zayd (d. 93 AH)",
+   "hUr": "جابر بن زید (وفات ۹۳ھ)",
+   "hFr": "Jâbir ibn Zayd (m. 93 H)",
+   "hSw": "Jabir bin Zayd (aliyefariki 93 H)"
+  },
+  {
+   "p": "إمام المذهب، عماني الأصل، تلميذ ابن عباس، ومفتي البصرة في زمانه، كما نقل ابن سعد:",
+   "pEn": "The imam of the school, Omani by origin, a student of Ibn Abbas and the mufti of Basra in his time, as Ibn Sa'd reports:",
+   "pUr": "مذہب کے امام، اصلاً عمانی، ابن عباس کے شاگرد اور اپنے زمانے میں بصرہ کے مفتی، جیسا کہ ابن سعد نقل کرتے ہیں:",
+   "pFr": "L'imam de l'école, Omanais d'origine, élève d'Ibn 'Abbâs et mufti de Bassora en son temps, comme le rapporte Ibn Sa'd :",
+   "pSw": "Imamu wa madhehebu, Mwomani kwa asili, mwanafunzi wa Ibn Abbas na mufti wa Basra katika zama zake, kama anavyosimulia Ibn Sa'd:"
+  },
+  {
+   "cite": "25",
+   "src": "th",
+   "eUr": "ابن سعد: عمان کے رہنے والے جابر بصرہ کے مفتی تھے۔ ابن عباس: «اگر اہلِ بصرہ جابر کی بات پر چلیں تو کتاب اللہ کے بارے میں انہیں وہی کافی ہو۔»",
+   "eFr": "Ibn Sa'd : Jâbir, un homme d'Oman, était le mufti de Bassora. Ibn 'Abbâs : « Si les gens de Bassora suivaient la parole de Jâbir, elle leur suffirait quant au Livre d'Allah. »",
+   "eSw": "Ibn Sa'd: Jabir, mtu wa Oman, alikuwa mufti wa Basra. Ibn Abbas: «Lau watu wa Basra wangefuata kauli ya Jabir, ingewatosha katika Kitabu cha Allah.»"
+  },
+  {
+   "cite": "i3",
+   "src": 0,
+   "eUr": "الدرجینی: جابر بن زید «مذہب کی اصل اور اس کی بنیاد» ہیں، ابن عباس کے ساتھی اور شاگرد، جنہوں نے کہا: «جابر بن زید سے پوچھو؛ اگر مشرق و مغرب والے ان سے پوچھیں تو ان کا علم انہیں کافی ہو۔»",
+   "eFr": "Al-Darjînî : Jâbir ibn Zayd est « la racine de l'école et son fondement », compagnon et élève d'Ibn 'Abbâs, qui disait : « Interrogez Jâbir ibn Zayd ; si les gens de l'Orient et de l'Occident l'interrogeaient, son savoir leur suffirait. »",
+   "eSw": "Al-Darjini: Jabir bin Zayd ndiye «asili ya madhehebu na msingi wake», sahaba na mwanafunzi wa Ibn Abbas, aliyesema: «Mulizeni Jabir bin Zayd; lau watu wa mashariki na magharibi wangemuuliza, elimu yake ingewatosha.»"
+  },
+  {
+   "h": "أبو عبيدة مسلم بن أبي كريمة",
+   "hEn": "Abu Ubayda Muslim ibn Abi Karima",
+   "hUr": "ابو عبیدہ مسلم بن ابی کریمہ",
+   "hFr": "Abû 'Ubayda Muslim ibn Abî Karîma",
+   "hSw": "Abu Ubayda Muslim bin Abi Karima"
+  },
+  {
+   "p": "خلف جابرًا في قيادة المذهب بالبصرة. وتذكر كتب السير، ومنها كتاب السيرة لأبي زكرياء الوارجلاني، أنه كان يعلّم تلاميذه سرًّا في مكان مستتر خوفًا من ولاة البصرة، ويتظاهر بصنع القفاف. قال الدرجيني:",
+   "pEn": "He succeeded Jabir as leader of the school in Basra. The biographies, among them Abu Zakariya al-Warjalani's Kitab al-Sira, relate that he taught his students in secret, in a hidden place, for fear of the governors of Basra, and pretended to be weaving baskets. Al-Darjini writes:",
+   "pUr": "وہ بصرہ میں مذہب کی قیادت میں جابر کے جانشین بنے۔ سیرت کی کتابیں، جن میں ابو زکریا الوارجلانی کی کتاب السیرہ بھی ہے، بتاتی ہیں کہ وہ بصرہ کے حکام کے خوف سے اپنے شاگردوں کو ایک پوشیدہ جگہ میں چھپ کر پڑھاتے تھے اور ٹوکریاں بنانے کا بہانہ کرتے تھے۔ الدرجینی لکھتے ہیں:",
+   "pFr": "Il succéda à Jâbir à la tête de l'école à Bassora. Les biographies, dont le Kitâb al-Sîra d'Abû Zakariyyâ al-Warjalânî, rapportent qu'il enseignait à ses élèves en secret, dans un lieu caché, par crainte des gouverneurs de Bassora, en faisant mine de tresser des paniers. Al-Darjînî écrit :",
+   "pSw": "Alichukua nafasi ya Jabir katika kuongoza madhehebu huko Basra. Vitabu vya wasifu, kikiwemo Kitab al-Sira cha Abu Zakariya al-Warjalani, vinasimulia kwamba aliwafundisha wanafunzi wake kwa siri, mahali palipofichika, kwa kuwaogopa watawala wa Basra, akijifanya anasuka vikapu. Al-Darjini anaandika:"
+  },
+  {
+   "quote": {
+    "b": "طبقات المشائخ بالمغرب",
+    "a": "أبو العباس أحمد بن سعيد الدرجيني · ت نحو ٦٧٠هـ",
+    "p": "٢/ ٤٢",
+    "x": "منهم أبو عبيدة مسلم بن أبي كريمة -رحمه الله- [[كبير تلامذة جابر]] وممن حسنت أخباره والمخابر، تعلم العلوم وعلمها، ورتب الأحاديث وأحكمها، وحافظ في خفية على الدين حتى ظهر على يد الخمسة الميامين، حسب ما تقدم من ذكر دراستهم وحملهم العلوم وما شفى الله به وبهم من الكلوم، وكان عالما مع الزهد في الدنيا والتواضع مع نيل الدرجات العليا، والاعتراف بضيق الباع على ما عليه من الاتساع.",
+    "e": "Al-Darjini: Abu Ubayda was \"the foremost student of Jabir\"; he learned and taught, arranged the hadiths, and quietly preserved the religion until it appeared through the five blessed students, combining learning with detachment from the world and humility.",
+    "eUr": "الدرجینی: ابو عبیدہ «جابر کے سب سے بڑے شاگرد» تھے؛ انہوں نے علم سیکھا اور سکھایا، احادیث کو مرتب کیا، اور خاموشی سے دین کی حفاظت کی یہاں تک کہ وہ پانچ مبارک شاگردوں کے ہاتھوں ظاہر ہوا؛ ان میں علم کے ساتھ دنیا سے بے رغبتی اور تواضع جمع تھی۔",
+    "eFr": "Al-Darjînî : Abû 'Ubayda était « le plus grand des élèves de Jâbir » ; il apprit et enseigna, ordonna les hadiths, et préserva discrètement la religion jusqu'à ce qu'elle apparaisse par les cinq élèves bénis, unissant le savoir au détachement du monde et à l'humilité.",
+    "eSw": "Al-Darjini: Abu Ubayda alikuwa «mkubwa wa wanafunzi wa Jabir»; alijifunza na kufundisha, akapanga hadithi, na akaihifadhi dini kwa siri mpaka ikadhihirika kupitia wanafunzi watano waliobarikiwa, akichanganya elimu na kuipa dunia mgongo na unyenyekevu."
+   }
+  },
+  {
+   "h": "حملة العلم إلى المغرب",
+   "hEn": "The bearers of knowledge to the Maghrib",
+   "hUr": "مغرب تک علم لے جانے والے (حملۃ العلم)",
+   "hFr": "Les porteurs du savoir au Maghreb",
+   "hSw": "Wabebaji wa elimu kwenda Maghrib"
+  },
+  {
+   "p": "الخمسة الذين يذكرهم الدرجيني طلاب من المغرب درسوا عند أبي عبيدة سنوات ثم رجعوا إلى بلادهم بالعلم، ويُعرفون بـ«حملة العلم»، ومنهم عبد الرحمن بن رستم الذي قامت على يده بعد ذلك الدولة الرستمية في تاهرت.",
+   "pEn": "The five students al-Darjini mentions came from the Maghrib, studied with Abu Ubayda for several years, and returned home with what they had learned. They are known as the \"bearers of knowledge\". Among them was Abd al-Rahman ibn Rustam, who later founded the Rustamid state in Tahert.",
+   "pUr": "الدرجینی جن پانچ شاگردوں کا ذکر کرتے ہیں وہ مغرب سے آئے، کئی سال ابو عبیدہ سے پڑھا، اور سیکھا ہوا علم لے کر اپنے وطن لوٹے۔ انہیں «حملۃ العلم» کہا جاتا ہے۔ ان میں عبدالرحمن بن رستم بھی تھے، جن کے ہاتھوں بعد میں تاہرت میں رستمی ریاست قائم ہوئی۔",
+   "pFr": "Les cinq élèves que mentionne al-Darjînî venaient du Maghreb, étudièrent plusieurs années auprès d'Abû 'Ubayda et rentrèrent chez eux avec ce qu'ils avaient appris. On les appelle les « porteurs du savoir ». Parmi eux se trouvait 'Abd al-Rahmân ibn Rustum, qui fonda plus tard l'État rustumide à Tahert.",
+   "pSw": "Wanafunzi watano wanaotajwa na al-Darjini walitoka Maghrib, wakasoma kwa Abu Ubayda kwa miaka kadhaa, kisha wakarudi makwao na walichojifunza. Wanajulikana kama \"wabebaji wa elimu\". Miongoni mwao alikuwa Abd al-Rahman bin Rustam, ambaye baadaye alisimamisha dola ya Rustamiyya huko Tahert."
+  },
+  {
+   "h": "الربيع بن حبيب الفراهيدي",
+   "hEn": "Al-Rabi' ibn Habib al-Farahidi",
+   "hUr": "الربیع بن حبیب الفراہیدی",
+   "hFr": "Al-Rabî' ibn Habîb al-Farâhîdî",
+   "hSw": "Al-Rabi' bin Habib al-Farahidi"
+  },
+  {
+   "p": "خلف أبا عبيدة، وإليه يُنسب «المسند» أشهر كتب الحديث عند الإباضية. وفي «الطبقات»:",
+   "pEn": "He succeeded Abu Ubayda, and the Musnad, the best-known hadith collection among Ibadis, is attributed to him. In al-Tabaqat:",
+   "pUr": "وہ ابو عبیدہ کے جانشین ہوئے، اور اباضیوں میں حدیث کی سب سے مشہور کتاب «المسند» انہی کی طرف منسوب ہے۔ «الطبقات» میں ہے:",
+   "pFr": "Il succéda à Abû 'Ubayda, et le Musnad, le recueil de hadiths le plus connu chez les ibadites, lui est attribué. Dans al-Tabaqât :",
+   "pSw": "Alichukua nafasi ya Abu Ubayda, na Musnad, mkusanyiko wa hadithi unaojulikana zaidi kwa Ibadhi, unanasibishwa kwake. Katika al-Tabaqat:"
+  },
+  {
+   "quote": {
+    "b": "طبقات المشائخ بالمغرب",
+    "a": "أبو العباس أحمد بن سعيد الدرجيني · ت نحو ٦٧٠هـ",
+    "p": "٢/ ٨٠",
+    "x": "قال أبو سفيان: وسمعت أبا طاهر ذكر الربيع عند أبي عبيدة فقال: [[فقيهنا وإمامنا وتقينا]]، قال: وكان الربيع إذا سئل عن مسألة فقيل: يا أبا عمرو ممن سمعت هذه المسألة؟ فيقول: [[إنما حفظت الفقه عن ثلاثة، عن أبي عبيدة، وأبي نوح وضمام]]، هذا قول أحدهم",
+    "e": "Al-Rabi' was described in Abu Ubayda's circle as \"our jurist, our imam and our God-fearing one\". Asked where he learned a ruling, he would say: \"I learned fiqh from three: Abu Ubayda, Abu Nuh and Dimam.\"",
+    "eUr": "ابو عبیدہ کی مجلس میں الربیع کو «ہمارے فقیہ، ہمارے امام اور ہمارے متقی» کہا گیا۔ جب ان سے پوچھا جاتا کہ کوئی مسئلہ کہاں سے سنا، تو کہتے: «میں نے فقہ تین سے یاد کی: ابو عبیدہ، ابو نوح اور ضمام۔»",
+    "eFr": "Dans le cercle d'Abû 'Ubayda, al-Rabî' fut décrit comme « notre juriste, notre imam et notre homme pieux ». Quand on lui demandait d'où il tenait une règle, il disait : « J'ai appris le fiqh de trois : Abû 'Ubayda, Abû Nûh et Dimâm. »",
+    "eSw": "Katika baraza la Abu Ubayda, al-Rabi' alielezwa kuwa «faqihi wetu, imamu wetu na mchamungu wetu». Akiulizwa alikosikia hukumu fulani, alisema: «Nimehifadhi fiqhi kutoka kwa watatu: Abu Ubayda, Abu Nuh na Dimam.»"
+   }
+  },
+  {
+   "h": "نور الدين السالمي (ت ١٣٣٢هـ)",
+   "hEn": "Nur al-Din al-Salimi (d. 1332 AH)",
+   "hUr": "نور الدین السالمی (وفات ۱۳۳۲ھ)",
+   "hFr": "Nûr al-Dîn al-Sâlimî (m. 1332 H)",
+   "hSw": "Nur al-Din al-Salimi (aliyefariki 1332 H)"
+  },
+  {
+   "p": "عالم عمان في عصره، وصاحب شرح الجامع الصحيح، ومشارق أنوار العقول، وتحفة الأعيان، وتلقين الصبيان المنشور في هذا الموقع. ومن عنايته بالمسند أنه جمع نسخه وقابل بينها قبل شرحه، كما نقل عنه الباحث مصطفى شريفي:",
+   "pEn": "The leading scholar of Oman in his age, author of Sharh al-Jami' al-Sahih, Mashariq Anwar al-'Uqul, Tuhfat al-A'yan and Talqin al-Subyan, published on this site. He gathered and compared the manuscripts of the Musnad before commenting on it, as the researcher Mustafa Sharifi quotes him:",
+   "pUr": "اپنے زمانے میں عمان کے سب سے بڑے عالم، شرح الجامع الصحیح، مشارق انوار العقول، تحفۃ الاعیان، اور اس ویب سائٹ پر شائع تلقین الصبیان کے مصنف۔ انہوں نے مسند کی شرح سے پہلے اس کے نسخے جمع کر کے ان کا مقابلہ کیا، جیسا کہ محقق مصطفیٰ شریفی ان سے نقل کرتے ہیں:",
+   "pFr": "Le plus grand savant d'Oman en son temps, auteur de Charh al-Jâmi' al-Sahîh, de Machâriq Anwâr al-'Uqûl, de Tuhfat al-A'yân et de Talqîn al-Subyân, publié sur ce site. Il rassembla et compara les manuscrits du Musnad avant de le commenter, comme le cite le chercheur Mustafâ Charîfî :",
+   "pSw": "Mwanazuoni mkubwa wa Oman katika zama zake, mwandishi wa Sharh al-Jami' al-Sahih, Mashariq Anwar al-'Uqul, Tuhfat al-A'yan na Talqin al-Subyan uliochapishwa katika tovuti hii. Alikusanya na kulinganisha nakala za Musnad kabla ya kuisherehesha, kama anavyomnukuu mtafiti Mustafa Sharifi:"
+  },
+  {
+   "quote": {
+    "b": "الشيخ نور الدين السالمي: حياته وآثاره ومواقفه الإصلاحية والسياسية",
+    "a": "مصطفى بن محمد شريفي · نقلًا عن مقدمة السالمي لشرح الجامع الصحيح",
+    "p": "ص ١٨١",
+    "x": "«لكن لطول العهد وسوء الجد، وقع فيه التحريف من النساخ من غير قصد، فأجمعتُ عَلَى تصحيحه عزمي، على قدر مبلغ علمي وفهمي، [[فجمعت من نُسَخِه ما أمكن، واخترت من مجموعها ما هو أليق وأحسن]]، فخرجت من الجميع نسخة أرى أَنَّهَا أصح من غيرها، ولا أدَّعي سلامتها على الإطلاق»",
+    "e": "Al-Salimi: copyists' errors had crept into the Musnad over time, so \"I gathered as many of its manuscripts as I could, and chose from them what was most fitting\", producing a copy he judged more accurate than the others, without claiming it was flawless.",
+    "eUr": "السالمی: مدت گزرنے کے ساتھ مسند میں نقل کرنے والوں کی غلطیاں آ گئی تھیں، اس لیے «میں نے جتنے نسخے ممکن تھے جمع کیے، اور ان میں سے جو سب سے مناسب اور بہتر تھا اسے چنا»، اور ایسا نسخہ تیار کیا جسے وہ دوسروں سے زیادہ صحیح سمجھتے تھے، بغیر اس کے کہ اسے بے عیب ہونے کا دعویٰ کریں۔",
+    "eFr": "Al-Sâlimî : avec le temps, des erreurs de copistes s'étaient glissées dans le Musnad ; alors « j'ai rassemblé autant de ses manuscrits que possible, et j'en ai choisi ce qui convenait le mieux », produisant une copie qu'il jugeait plus exacte que les autres, sans prétendre qu'elle soit sans défaut.",
+    "eSw": "Al-Salimi: kwa kupita kwa muda makosa ya wanakili yaliingia katika Musnad, kwa hivyo «nilikusanya nakala zake kadiri nilivyoweza, na nikachagua kutoka kwazo iliyofaa na bora zaidi», akatoa nakala aliyoiona sahihi kuliko nyingine, bila kudai haina kasoro."
+   }
+  }
+ ],
+ "see": [
+  "25",
+  "i3",
+  "29",
+  "22"
+ ],
+ "titleUr": "اباضی ائمہ: جابر بن زید سے نور الدین السالمی تک",
+ "summaryUr": "مذہب کے مشہور ترین ائمہ کا مختصر تعارف: جابر بن زید، ابو عبیدہ مسلم، الربیع بن حبیب، مغرب تک علم لے جانے والے، اور نور الدین السالمی، تراجم کی کتابوں سے۔",
+ "titleFr": "Grands savants ibadites : de Jâbir ibn Zayd à Nûr al-Dîn al-Sâlimî",
+ "summaryFr": "Une brève présentation des imams les plus connus de l'école, Jâbir ibn Zayd, Abû 'Ubayda Muslim, al-Rabî' ibn Habîb, les porteurs du savoir au Maghreb et Nûr al-Dîn al-Sâlimî, d'après les ouvrages biographiques.",
+ "titleSw": "Maimamu wa Ibadhi: kutoka Jabir bin Zayd hadi Nur al-Din al-Salimi",
+ "summarySw": "Utangulizi mfupi wa maimamu maarufu zaidi wa madhehebu, Jabir bin Zayd, Abu Ubayda Muslim, al-Rabi' bin Habib, wabebaji wa elimu kwenda Maghrib na Nur al-Din al-Salimi, kutoka vitabu vya wasifu."
+}

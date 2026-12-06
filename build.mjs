@@ -134,17 +134,17 @@ const LANGS = {
 const XL = {
   ur: { code: 'ur', dir: 'rtl', name: 'اردو', locale: 'ur_PK', sfx: 'Ur', title: 'اباضی مذہب', subtitle: 'سوالات و جوابات', fullTitle: 'اباضی مذہب: سوالات و جوابات',
     sourcesNote: 'عربی متن اباضی انسائیکلوپیڈیا (الموسوعة الإباضية) سے حرف بہ حرف نقل کیا گیا ہے',
-    ui: { skip: 'مواد پر جائیں', home: 'سرورق', books: 'کتابیں', booksSub: 'اباضی علمی ورثے کی مختصر کتابیں، اسباق میں تقسیم، ترجمے کے ساتھ', lesson: 'سبق', author: 'مصنف', startBook: 'پہلا سبق شروع کریں',
+    ui: { articles: 'مضامین', articlesSub: 'اہم موضوعات کی آسان وضاحت، مستند عبارتوں کی بنیاد پر', article: 'مضمون', readArt: 'مضمون پڑھیں', original: 'اصل عربی عبارت', fullQ: 'مکمل سوال (انگریزی میں)', artNote: 'وضاحت آسان زبان میں ہے؛ کارڈز میں درج عبارتیں اپنے مآخذ سے حرف بہ حرف نقل کی گئی ہیں، اور ان کے نیچے ان کا ترجمہ ہے۔', skip: 'مواد پر جائیں', home: 'سرورق', books: 'کتابیں', booksSub: 'اباضی علمی ورثے کی مختصر کتابیں، اسباق میں تقسیم، ترجمے کے ساتھ', lesson: 'سبق', author: 'مصنف', startBook: 'پہلا سبق شروع کریں',
       prevL: 'پچھلا سبق', nextL: 'اگلا سبق', read: 'کتاب پڑھیں', related: 'متعلقہ سوالات (انگریزی میں)', copy: 'لنک کاپی کریں', suggest: 'تجویز یا تصحیح بھیجیں', sections: 'حصے', fullSite: 'مکمل ویب سائٹ (English)',
       dmGeneral: 'ویب سائٹ کے بارے میں ایک تجویز: ', suggestTitle: 'کوئی سوال یا تجویز؟', suggestText: 'اگر آپ کا کوئی سوال ہے یا ترجمے میں کوئی تصحیح ہو تو ہمیں انسٹاگرام پر پیغام بھیجیں۔', dm: 'انسٹاگرام پر پیغام بھیجیں', follow: 'انسٹاگرام پر فالو کریں', book: 'کتاب', langs: 'زبان' } },
   fr: { code: 'fr', dir: 'ltr', name: 'Français', locale: 'fr_FR', sfx: 'Fr', title: "L'école ibadite", subtitle: 'Questions et réponses', fullTitle: "Questions et réponses sur l'école ibadite",
     sourcesNote: "Le texte arabe est reproduit lettre pour lettre de l'Encyclopédie ibadite",
-    ui: { skip: 'Aller au contenu', home: 'Accueil', books: 'Livres', booksSub: "Courts ouvrages classiques de la tradition ibadite, découpés en leçons et traduits", lesson: 'Leçon', author: 'Auteur', startBook: 'Commencer la première leçon',
+    ui: { articles: 'Articles', articlesSub: 'Explications simples des grands thèmes, fondées sur des textes documentés', article: 'Article', readArt: "Lire l'article", original: 'Texte arabe original', fullQ: 'Question complète (en anglais)', artNote: "L'explication est en langage simple ; les textes cités dans les cartes sont reproduits lettre pour lettre de leurs sources, avec leur traduction.", skip: 'Aller au contenu', home: 'Accueil', books: 'Livres', booksSub: "Courts ouvrages classiques de la tradition ibadite, découpés en leçons et traduits", lesson: 'Leçon', author: 'Auteur', startBook: 'Commencer la première leçon',
       prevL: 'Leçon précédente', nextL: 'Leçon suivante', read: 'Lire le livre', related: 'Questions liées (en anglais)', copy: 'Copier le lien', suggest: 'Proposer un ajout ou une correction', sections: 'Rubriques', fullSite: 'Site complet (English)',
       dmGeneral: 'Une suggestion pour le site : ', suggestTitle: 'Une question ou une suggestion ?', suggestText: "Si vous avez une question ou une correction à proposer pour la traduction, écrivez-nous sur Instagram.", dm: 'Nous écrire sur Instagram', follow: 'Nous suivre sur Instagram', book: 'Livre', langs: 'Langue' } },
   sw: { code: 'sw', dir: 'ltr', name: 'Kiswahili', locale: 'sw_KE', sfx: 'Sw', title: 'Madhehebu ya Ibadhi', subtitle: 'Maswali na majibu', fullTitle: 'Maswali na Majibu kuhusu Madhehebu ya Ibadhi',
     sourcesNote: 'Maandishi ya Kiarabu yamenakiliwa herufi kwa herufi kutoka Ensaiklopidia ya Ibadhi',
-    ui: { skip: 'Nenda kwenye maudhui', home: 'Mwanzo', books: 'Vitabu', booksSub: 'Vitabu vifupi vya urithi wa Ibadhi, vimegawanywa katika masomo, pamoja na tafsiri', lesson: 'Somo', author: 'Mwandishi', startBook: 'Anza somo la kwanza',
+    ui: { articles: 'Makala', articlesSub: 'Maelezo mepesi ya mada kuu, yaliyojengwa juu ya maandishi yaliyothibitishwa', article: 'Makala', readArt: 'Soma makala', original: 'Maandishi asilia ya Kiarabu', fullQ: 'Swali kamili (kwa Kiingereza)', artNote: 'Maelezo yako kwa lugha nyepesi; maandishi yaliyonukuliwa kwenye kadi yamenakiliwa herufi kwa herufi kutoka vyanzo vyake, pamoja na tafsiri yake.', skip: 'Nenda kwenye maudhui', home: 'Mwanzo', books: 'Vitabu', booksSub: 'Vitabu vifupi vya urithi wa Ibadhi, vimegawanywa katika masomo, pamoja na tafsiri', lesson: 'Somo', author: 'Mwandishi', startBook: 'Anza somo la kwanza',
       prevL: 'Somo lililotangulia', nextL: 'Somo linalofuata', read: 'Soma kitabu', related: 'Maswali yanayohusiana (kwa Kiingereza)', copy: 'Nakili kiungo', suggest: 'Pendekeza nyongeza au marekebisho', sections: 'Sehemu', fullSite: 'Tovuti kamili (English)',
       dmGeneral: 'Pendekezo kwa tovuti: ', suggestTitle: 'Una swali au pendekezo?', suggestText: 'Ikiwa una swali, au marekebisho ya tafsiri, tuandikie kupitia Instagram.', dm: 'Tuandikie Instagram', follow: 'Tufuate Instagram', book: 'Kitabu', langs: 'Lugha' } }
 };
@@ -170,7 +170,7 @@ const IG_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="tru
 
 function layout(L, { pre, rel, title, desc, og, body, active, type = 'website', alts = ['ar', 'en'] }) {
   const ui = L.ui, O = LANGS[L.other];
-  const nav = L.mini ? `<a href="${link(pre, L.base + 'kutub/')}" aria-current="page">${ui.books}</a><a href="${link(pre, 'en/')}" lang="en">${ui.fullSite}</a>` : `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a>` + (books.length ? `<a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a>` : '') + site.sections.map(s =>
+  const nav = L.mini ? `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a><a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a><a href="${link(pre, 'en/')}" lang="en">${ui.fullSite}</a>` : `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a>` + (books.length ? `<a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a>` : '') + site.sections.map(s =>
     `<a href="${link(pre, L.base + sUrl(s))}"${active === s.id ? ' aria-current="page"' : ''}>${esc(L.secName(s))}</a>`).join('');
   const url = L.base + rel, otherUrl = O.base + rel;
   return `<!DOCTYPE html>
@@ -350,24 +350,30 @@ function masala(L, it, i) {
 }
 
 // ---------- المقالات ----------
-const aT = (L, a) => L.code === 'ar' ? a.title : (a.titleEn || a.title);
-const aS = (L, a) => L.code === 'ar' ? a.summary : (a.summaryEn || a.summary);
+const aT = (L, a) => L.code === 'ar' ? a.title : (a['title' + L.sfx] || a.titleEn || a.title);
+const aS = (L, a) => L.code === 'ar' ? a.summary : (a['summary' + L.sfx] || a.summaryEn || a.summary);
+const bTx = (L, b, k) => L.code === 'ar' ? b[k] : (b[k + L.sfx] || b[k + 'En'] || b[k]);
+const cE = (L, b) => { if (L.code === 'ar' || L.code === 'en') return null; return b.quote ? b.quote['e' + L.sfx] : b['e' + L.sfx]; };
+const hasArt = (L, a) => !L.mini || (!!a['title' + L.sfx] && !!a['summary' + L.sfx] && a.blocks.every(b => b.h ? b['h' + L.sfx] : b.p ? b['p' + L.sfx] : (b.cite || b.quote) ? cE(L, b) : true));
+const artLangs = a => ALL.filter(c => hasArt(LANGS[c], a));
+const artsOf = L => articles.filter(a => hasArt(L, a));
 const artCard = (L, pre, a) => `<a class="artcard" href="${link(pre, L.base + 'maqala/' + a.slug + '/')}">
-  <small>${L.ui.article}</small><b${bidi(aT(L, a), L)}>${esc(aT(L, a))}</b><span${bidi(aS(L, a), L)}>${esc(aS(L, a))}</span><em>${L.ui.read} ${L.dir === 'rtl' ? '←' : '→'}</em></a>`;
+  <small>${L.ui.article}</small><b${bidi(aT(L, a), L)}>${esc(aT(L, a))}</b><span${bidi(aS(L, a), L)}>${esc(aS(L, a))}</span><em>${L.ui.readArt || L.ui.read} ${L.dir === 'rtl' ? '←' : '→'}</em></a>`;
 function citeBlock(L, pre, b) {
-  const it = b.cite ? byN[b.cite] : null, s = it ? citeSrc(it, b.src) : { ...b.quote, kind: 'ou' };
+  const it = b.cite ? byN[b.cite] : null, s = it ? citeSrc(it, b.src) : { ...b.quote, kind: b.quote.kind || 'ou' };
   const arabic = `<blockquote lang="ar" dir="rtl">${rich(s.x)}</blockquote>`;
+  const QL = L.mini ? LANGS.en : L, tr = L.mini ? cE(L, b) : s.e;
   return `<figure class="cite ${s.kind}">
   <figcaption><b${bidi(s.b, L)}>${esc(s.b)}</b><span${bidi(s.a, L)}>${esc(s.a)} · ${esc(s.p)}</span></figcaption>
-  ${L.code === 'ar' ? arabic + (s.e ? `<p class="en" lang="en" dir="ltr">${esc(s.e)}</p>` : '') : (s.e ? `<p class="summary">${esc(s.e)}</p>` : '') + `<details><summary>${L.ui.original}</summary>${arabic}</details>`}
-  ${it ? `<a class="fullq" href="${link(pre, L.base + mUrl(it.n))}">${L.ui.fullQ}: <span${bidi(L.q(it), L)}>${esc(L.q(it))}</span></a>` : ''}
+  ${L.code === 'ar' ? arabic + (s.e ? `<p class="en" lang="en" dir="ltr">${esc(s.e)}</p>` : '') : s.kind === 'quran' ? arabic + (tr ? `<p class="summary">${esc(tr)}</p>` : '') : (tr ? `<p class="summary">${esc(tr)}</p>` : '') + `<details><summary>${L.ui.original}</summary>${arabic}</details>`}
+  ${it ? `<a class="fullq" href="${link(pre, QL.base + mUrl(it.n))}"${L.mini ? ' lang="en" dir="ltr"' : ''}>${L.ui.fullQ}: <span${bidi(QL.q(it), QL)}>${esc(QL.q(it))}</span></a>` : ''}
 </figure>`;
 }
 function article(L, a) {
   const pre = L.base ? '../../../' : '../../';
   const body = a.blocks.map(b => {
-    if (b.h) { const t = L.code === 'ar' ? b.h : (b.hEn || b.h); return `<h2${bidi(t, L)}>${esc(t)}</h2>`; }
-    if (b.p) { const t = L.code === 'ar' ? b.p : (b.pEn || b.p); return `<p${bidi(t, L)}>${esc(t)}</p>`; }
+    if (b.h) { const t = bTx(L, b, 'h'); return `<h2${bidi(t, L)}>${esc(t)}</h2>`; }
+    if (b.p) { const t = bTx(L, b, 'p'); return `<p${bidi(t, L)}>${esc(t)}</p>`; }
     if (b.cite || b.quote) return citeBlock(L, pre, b);
     return '';
   }).join('\n');
@@ -378,17 +384,17 @@ function article(L, a) {
   <header class="arthead"><small>${L.ui.article}</small><h1${bidi(aT(L, a), L)}>${esc(aT(L, a))}</h1><p${bidi(aS(L, a), L)}>${esc(aS(L, a))}</p></header>
   <div class="artbody">${body}</div>
   <p class="artnote">${L.ui.artNote}</p>
-  ${see.length ? `<section class="card"><h2 class="relh">${L.ui.related}</h2><ol class="qlist">${see.map(it => qRow(L, pre, it)).join('')}</ol></section>` : ''}
+  ${see.length ? `<section class="card"><h2 class="relh">${L.ui.related}</h2><ol class="qlist"${L.mini ? ' lang="en" dir="ltr"' : ''}>${see.map(it => qRow(L.mini ? LANGS.en : L, pre, it)).join('')}</ol></section>` : ''}
   <div class="actions"><button type="button" class="btn" data-copy-link="${esc(abs(L.base + 'maqala/' + a.slug + '/'))}">${L.ui.copy}</button>
   <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(L.ui.dmGeneral + aT(L, a) + ': ')}">${IG_SVG} ${L.ui.suggest}</a></div>
 </article>`;
-  write(`${L.base}maqala/${a.slug}/index.html`, layout(L, { pre, rel: `maqala/${a.slug}/`, title: `${aT(L, a)} · ${L.title}`, desc: aS(L, a), og: 'og/default.png', body: html, active: 'maqalat', type: 'article' }));
+  write(`${L.base}maqala/${a.slug}/index.html`, layout(L, { pre, rel: `maqala/${a.slug}/`, title: `${aT(L, a)} · ${L.title}`, desc: aS(L, a), og: 'og/default.png', body: html, active: 'maqalat', type: 'article', alts: artLangs(a) }));
 }
 function articlesIndex(L) {
   const pre = L.base ? '../../' : '../';
   const body = `<section class="pagehead"><p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a></p><h1>${L.ui.articles}</h1><p class="tag">${L.ui.articlesSub}</p></section>
-<div class="artgrid">${articles.map(a => artCard(L, pre, a)).join('')}</div>${suggestBand(L, L.ui.dmGeneral)}`;
-  write(`${L.base}maqalat/index.html`, layout(L, { pre, rel: 'maqalat/', title: `${L.ui.articles} · ${L.title}`, desc: L.ui.articlesSub, og: 'og/default.png', body, active: 'maqalat' }));
+<div class="artgrid">${artsOf(L).map(a => artCard(L, pre, a)).join('')}</div>${suggestBand(L, L.ui.dmGeneral)}`;
+  write(`${L.base}maqalat/index.html`, layout(L, { pre, rel: 'maqalat/', title: `${L.ui.articles} · ${L.title}`, desc: L.ui.articlesSub, og: 'og/default.png', body, active: 'maqalat', alts: ALL.filter(c => articles.some(a => hasArt(LANGS[c], a))) }));
 }
 
 // ---------- الكتب والدروس ----------
@@ -411,7 +417,12 @@ function booksIndex(L) {
 <div class="artgrid">${books.map(b => bookCard(L, pre, b)).join('')}</div>${suggestBand(L, L.ui.dmGeneral)}`;
   const alts = ALL.filter(c => books.some(b => bookLangs(b).includes(c)));
   write(`${L.base}kutub/index.html`, layout(L, { pre, rel: 'kutub/', title: `${L.ui.books} · ${L.title}`, desc: L.ui.booksSub, og: 'og/default.png', body, active: 'kutub', alts }));
-  if (L.mini) write(`${L.base}index.html`, layout(L, { pre: '../', rel: '', title: `${L.ui.books} · ${L.title}`, desc: L.ui.booksSub, og: 'og/default.png', body: body.replaceAll('href="../../', 'href="../'), active: 'kutub', alts: ['ar', 'en', L.code] }));
+  if (L.mini) {
+    const hb = `<section class="pagehead"><h1>${esc(L.fullTitle)}</h1><p class="tag">${L.ui.articlesSub}</p></section>
+<h2 class="homeh">${L.ui.articles}</h2><div class="artgrid">${artsOf(L).map(a => artCard(L, '../', a)).join('')}</div>
+<h2 class="homeh">${L.ui.books}</h2><div class="artgrid">${books.map(b => bookCard(L, '../', b)).join('')}</div>${suggestBand(L, L.ui.dmGeneral)}`;
+    write(`${L.base}index.html`, layout(L, { pre: '../', rel: '', title: L.fullTitle, desc: L.ui.articlesSub, og: 'og/default.png', body: hb, active: '', alts: ['ar', 'en', L.code] }));
+  }
 }
 function bookPage(L, b) {
   const pre = L.base ? '../../../' : '../../';
@@ -479,7 +490,7 @@ function extras() {
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${
     [LANGS.ar, LANGS.en].flatMap(L => urls.map(u => `<url><loc>${esc(abs(L.base + u))}</loc>${alt(u)}</url>`)).join('\n')}\n</urlset>\n`);
   write('sitemap-kutub.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
-    Object.keys(XL).flatMap(c => books.flatMap(b => [bUrl(b), ...b.lessons.filter(l => hasLang(LANGS[c], l)).map(l => lUrl(b, l))].filter((u, k) => k === 0 ? bookLangs(b).includes(c) : true).map(u => `<url><loc>${esc(abs(c + '/' + u))}</loc></url>`))).join('\n')}\n</urlset>\n`);
+    Object.keys(XL).flatMap(c => [...(artsOf(LANGS[c]).length ? ['maqalat/'] : []), ...artsOf(LANGS[c]).map(a => `maqala/${a.slug}/`)].map(u => `<url><loc>${esc(abs(c + '/' + u))}</loc></url>`)).concat(Object.keys(XL).flatMap(c => books.flatMap(b => [bUrl(b), ...b.lessons.filter(l => hasLang(LANGS[c], l)).map(l => lUrl(b, l))].filter((u, k) => k === 0 ? bookLangs(b).includes(c) : true).map(u => `<url><loc>${esc(abs(c + '/' + u))}</loc></url>`)))).join('\n')}\n</urlset>\n`);
   write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\nSitemap: ${abs('sitemap-kutub.xml')}\n`);
   const L = LANGS.ar;
   write('404.html', layout(L, { pre: '/', rel: '', title: `${L.ui.notFound} · ${L.title}`, desc: L.fullTitle, og: 'og/default.png',
@@ -500,6 +511,7 @@ for (const L of [LANGS.ar, LANGS.en]) {
 }
 for (const c of Object.keys(XL)) { const L = LANGS[c];
   if (!books.some(b => bookLangs(b).includes(c))) continue;
+  artsOf(L).forEach(a => article(L, a)); articlesIndex(L);
   booksIndex(L); books.forEach(b => { if (bookLangs(b).includes(c)) bookPage(L, b); b.lessons.forEach((l, i) => { if (hasLang(L, l)) lessonPage(L, b, l, i); }); });
 }
 extras();

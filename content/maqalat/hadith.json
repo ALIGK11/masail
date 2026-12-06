@@ -1,87 +1,144 @@
 {
-  "slug": "hadith",
-  "order": 4,
-  "title": "الإباضية وأهل الحديث: سندٌ واحد",
-  "titleEn": "The Ibadis and the hadith scholars: one chain",
-  "summary": "كيف يلتقي الإباضية وأهل الحديث في الرواية عن جابر بن زيد عن ابن عباس، وما موقف المحدّثين من رواية من نُسب إلى «الخوارج».",
-  "summaryEn": "How the Ibadis and the hadith scholars meet in narrating from Jabir ibn Zayd from Ibn Abbas, and how hadith scholars treated narrators labelled \"Kharijite\".",
-  "blocks": [
-    {
-      "p": "يروي البخاري في صحيحه عن جابر بن زيد عن ابن عباس، ويروي الإباضية بالسند نفسه في «مسند الربيع».",
-      "pEn": "Al-Bukhari narrates in his Sahih from Jabir ibn Zayd from Ibn Abbas, and the Ibadis narrate with the same chain in the Musnad of al-Rabi'."
-    },
-    {
-      "h": "جابر بن زيد في الكتابين",
-      "hEn": "Jabir ibn Zayd in both books"
-    },
-    {
-      "cite": "29",
-      "src": "th"
-    },
-    {
-      "cite": "29",
-      "src": "ou"
-    },
-    {
-      "h": "مكانته عند علماء الرجال",
-      "hEn": "His standing with the scholars of narrators"
-    },
-    {
-      "p": "قال ابن سعد في «الطبقات»:",
-      "pEn": "Ibn Sa'd in al-Tabaqat:"
-    },
-    {
-      "cite": "25",
-      "src": "th"
-    },
-    {
-      "h": "مسند الربيع كتابٌ معروف",
-      "hEn": "The Musnad of al-Rabi' is a known book"
-    },
-    {
-      "p": "جاء في «الموسوعة الميسرة» عن «مسند الربيع»:",
-      "pEn": "Al-Mawsu'a al-Muyassara on the Musnad of al-Rabi':"
-    },
-    {
-      "cite": "23",
-      "src": "th"
-    },
-    {
-      "h": "هل تُردّ رواية من نُسب إلى «الخوارج»؟",
-      "hEn": "Are narrators labelled \"Kharijite\" rejected?"
-    },
-    {
-      "p": "روى البخاري عن عمران بن حطان، واحتجّ بعكرمة مع نسبته إلى رأي الصفرية:",
-      "pEn": "Al-Bukhari narrated from Imran ibn Hittan and relied on Ikrima despite his being attributed to the Sufri view:"
-    },
-    {
-      "cite": "27",
-      "src": "th"
-    },
-    {
-      "cite": "28",
-      "src": "th"
-    },
-    {
-      "h": "خبر الواحد",
-      "hEn": "Single-chain reports"
-    },
-    {
-      "p": "قال النووي في «شرح صحيح مسلم»:",
-      "pEn": "Al-Nawawi in his commentary on Sahih Muslim:"
-    },
-    {
-      "cite": "32",
-      "src": "th"
-    }
-  ],
-  "see": [
-    "29",
-    "25",
-    "23",
-    "27",
-    "28",
-    "32",
-    "22"
-  ]
+ "slug": "hadith",
+ "order": 4,
+ "title": "الإباضية وأهل الحديث: سندٌ واحد",
+ "titleEn": "The Ibadis and the hadith scholars: one chain",
+ "summary": "كيف يلتقي الإباضية وأهل الحديث في الرواية عن جابر بن زيد عن ابن عباس، وما موقف المحدّثين من رواية من نُسب إلى «الخوارج».",
+ "summaryEn": "How the Ibadis and the hadith scholars meet in narrating from Jabir ibn Zayd from Ibn Abbas, and how hadith scholars treated narrators labelled \"Kharijite\".",
+ "blocks": [
+  {
+   "p": "يروي البخاري في صحيحه عن جابر بن زيد عن ابن عباس، ويروي الإباضية بالسند نفسه في «مسند الربيع».",
+   "pEn": "Al-Bukhari narrates in his Sahih from Jabir ibn Zayd from Ibn Abbas, and the Ibadis narrate with the same chain in the Musnad of al-Rabi'.",
+   "pUr": "بخاری اپنی صحیح میں جابر بن زید عن ابن عباس روایت کرتے ہیں، اور اباضی مسند الربیع میں اسی سند سے روایت کرتے ہیں۔",
+   "pFr": "Al-Bukhârî rapporte dans son Sahîh de Jâbir ibn Zayd d'après Ibn 'Abbâs, et les ibadites rapportent par la même chaîne dans le Musnad d'al-Rabî'.",
+   "pSw": "Al-Bukhari anapokea katika Sahih yake kutoka kwa Jabir bin Zayd kutoka kwa Ibn Abbas, na Ibadhi wanapokea kwa mnyororo huo huo katika Musnad ya al-Rabi'."
+  },
+  {
+   "h": "جابر بن زيد في الكتابين",
+   "hEn": "Jabir ibn Zayd in both books",
+   "hUr": "دونوں کتابوں میں جابر بن زید",
+   "hFr": "Jâbir ibn Zayd dans les deux livres",
+   "hSw": "Jabir bin Zayd katika vitabu vyote viwili"
+  },
+  {
+   "cite": "29",
+   "src": "th",
+   "eUr": "بخاری اپنی صحیح میں روایت کرتے ہیں: «میں نے جابر بن زید کو ابن عباس سے روایت کرتے سنا…»",
+   "eFr": "Al-Bukhârî rapporte dans son Sahîh : « J'ai entendu Jâbir ibn Zayd, d'après Ibn 'Abbâs… »",
+   "eSw": "Al-Bukhari anapokea katika Sahih yake: «Nilimsikia Jabir bin Zayd, kutoka kwa Ibn Abbas…»"
+  },
+  {
+   "cite": "29",
+   "src": "ou",
+   "eUr": "مسند الربیع اسی جابر بن زید کے واسطے سے ابن عباس سے روایت کرتی ہے۔",
+   "eFr": "Le Musnad d'al-Rabî' rapporte par ce même Jâbir ibn Zayd d'après Ibn 'Abbâs.",
+   "eSw": "Musnad ya al-Rabi' inapokea kupitia Jabir bin Zayd huyo huyo kutoka kwa Ibn Abbas."
+  },
+  {
+   "h": "مكانته عند علماء الرجال",
+   "hEn": "His standing with the scholars of narrators",
+   "hUr": "ائمۂ رجال کے ہاں ان کا مقام",
+   "hFr": "Son rang auprès des spécialistes des narrateurs",
+   "hSw": "Hadhi yake kwa wanazuoni wa wapokezi"
+  },
+  {
+   "p": "قال ابن سعد في «الطبقات»:",
+   "pEn": "Ibn Sa'd in al-Tabaqat:",
+   "pUr": "ابن سعد «الطبقات» میں:",
+   "pFr": "Ibn Sa'd dans al-Tabaqât :",
+   "pSw": "Ibn Sa'd katika al-Tabaqat:"
+  },
+  {
+   "cite": "25",
+   "src": "th",
+   "eUr": "ابن سعد: عمان کے رہنے والے جابر بصرہ کے مفتی تھے۔ ابن عباس: «اگر اہلِ بصرہ جابر کی بات پر چلیں تو کتاب اللہ کے بارے میں انہیں وہی کافی ہو۔»",
+   "eFr": "Ibn Sa'd : Jâbir, un homme d'Oman, était le mufti de Bassora. Ibn 'Abbâs : « Si les gens de Bassora suivaient la parole de Jâbir, elle leur suffirait quant au Livre d'Allah. »",
+   "eSw": "Ibn Sa'd: Jabir, mtu wa Oman, alikuwa mufti wa Basra. Ibn Abbas: «Lau watu wa Basra wangefuata kauli ya Jabir, ingewatosha katika Kitabu cha Allah.»"
+  },
+  {
+   "h": "مسند الربيع كتابٌ معروف",
+   "hEn": "The Musnad of al-Rabi' is a known book",
+   "hUr": "مسند الربیع ایک معروف کتاب ہے",
+   "hFr": "Le Musnad d'al-Rabî' est un livre connu",
+   "hSw": "Musnad ya al-Rabi' ni kitabu kinachojulikana"
+  },
+  {
+   "p": "جاء في «الموسوعة الميسرة» عن «مسند الربيع»:",
+   "pEn": "Al-Mawsu'a al-Muyassara on the Musnad of al-Rabi':",
+   "pUr": "«الموسوعۃ المیسرۃ» مسند الربیع کے بارے میں:",
+   "pFr": "Al-Mawsû'a al-Muyassara, au sujet du Musnad d'al-Rabî' :",
+   "pSw": "Al-Mawsu'a al-Muyassara kuhusu Musnad ya al-Rabi':"
+  },
+  {
+   "cite": "23",
+   "src": "th",
+   "eUr": "فرقوں پر ان کا اپنا انسائیکلوپیڈیا: مسند الربیع «مطبوع اور متداول» ہے۔",
+   "eFr": "Leur propre encyclopédie des sectes : le Musnad d'al-Rabî' est « imprimé et en circulation ».",
+   "eSw": "Ensaiklopidia yao wenyewe ya madhehebu: Musnad ya al-Rabi' «imechapishwa na inapatikana»."
+  },
+  {
+   "h": "هل تُردّ رواية من نُسب إلى «الخوارج»؟",
+   "hEn": "Are narrators labelled \"Kharijite\" rejected?",
+   "hUr": "کیا «خارجی» کہلانے والے راوی رد کیے جاتے ہیں؟",
+   "hFr": "Les narrateurs qualifiés de « kharijites » sont-ils rejetés ?",
+   "hSw": "Je, wapokezi wanaoitwa \"Khawarij\" wanakataliwa?"
+  },
+  {
+   "p": "روى البخاري عن عمران بن حطان، واحتجّ بعكرمة مع نسبته إلى رأي الصفرية:",
+   "pEn": "Al-Bukhari narrated from Imran ibn Hittan and relied on Ikrima despite his being attributed to the Sufri view:",
+   "pUr": "بخاری نے عمران بن حطان سے روایت کی، اور عکرمہ پر اعتماد کیا حالانکہ انہیں صفریہ کی رائے سے منسوب کیا گیا:",
+   "pFr": "Al-Bukhârî a rapporté d'Imrân ibn Hittân et s'est appuyé sur 'Ikrima malgré son rattachement à l'opinion sufrite :",
+   "pSw": "Al-Bukhari alipokea kutoka kwa Imran bin Hittan, na alimtegemea Ikrima licha ya kunasibishwa na rai ya Sufriyya:"
+  },
+  {
+   "cite": "27",
+   "src": "th",
+   "eUr": "بخاری اپنی صحیح میں عمران بن حطان سے روایت کرتے ہیں۔",
+   "eFr": "Al-Bukhârî rapporte dans son Sahîh d'Imrân ibn Hittân.",
+   "eSw": "Al-Bukhari anapokea katika Sahih yake kutoka kwa Imran bin Hittan."
+  },
+  {
+   "cite": "28",
+   "src": "th",
+   "eUr": "ابو حاتم: عکرمہ «ثقہ ہیں، ان کی حدیث سے حجت پکڑی جاتی ہے»۔ ابن معین: وہ «صفریہ کی رائے رکھتے تھے»۔ اور بخاری نے ان سے روایت کی۔",
+   "eFr": "Abû Hâtim : 'Ikrima est « digne de confiance, son hadith fait preuve ». Ibn Ma'în : il « avait l'opinion des sufrites ». Et al-Bukhârî a rapporté de lui.",
+   "eSw": "Abu Hatim: Ikrima ni «mwaminifu, hadithi yake ni hoja». Ibn Ma'in: alikuwa «na rai ya Sufriyya». Na al-Bukhari alipokea kutoka kwake."
+  },
+  {
+   "h": "خبر الواحد",
+   "hEn": "Single-chain reports",
+   "hUr": "خبرِ واحد",
+   "hFr": "Les nouvelles à chaîne unique",
+   "hSw": "Habari za mpokezi mmoja"
+  },
+  {
+   "p": "قال النووي في «شرح صحيح مسلم»:",
+   "pEn": "Al-Nawawi in his commentary on Sahih Muslim:",
+   "pUr": "النووی صحیح مسلم کی شرح میں:",
+   "pFr": "Al-Nawawî dans son commentaire du Sahîh de Muslim :",
+   "pSw": "Al-Nawawi katika sherehe yake ya Sahih Muslim:"
+  },
+  {
+   "cite": "32",
+   "src": "th",
+   "eUr": "النووی: جمہور مسلمانوں کے نزدیک خبرِ واحد پر عمل واجب ہے اور وہ «ظن کا فائدہ دیتی ہے، علم کا نہیں»۔",
+   "eFr": "Al-Nawawî : la majorité des musulmans tiennent que la nouvelle à chaîne unique oblige à agir et « donne une probabilité, non une certitude ».",
+   "eSw": "Al-Nawawi: Waislamu wengi wanaona habari ya mpokezi mmoja inawajibisha kutenda na «inatoa dhana, si yakini»."
+  }
+ ],
+ "see": [
+  "29",
+  "25",
+  "23",
+  "27",
+  "28",
+  "32",
+  "22"
+ ],
+ "titleUr": "اباضی اور اہلِ حدیث: ایک ہی سند",
+ "summaryUr": "جابر بن زید عن ابن عباس کی روایت میں اباضی اور محدثین کیسے ملتے ہیں، اور محدثین نے «خارجی» کہلانے والے راویوں کے ساتھ کیا برتاؤ کیا۔",
+ "titleFr": "Les ibadites et les gens du hadith : une même chaîne",
+ "summaryFr": "Comment ibadites et traditionnistes se rejoignent en rapportant de Jâbir ibn Zayd d'après Ibn 'Abbâs, et comment les traditionnistes ont traité les narrateurs qualifiés de « kharijites ».",
+ "titleSw": "Ibadhi na Watu wa Hadithi: mnyororo mmoja",
+ "summarySw": "Jinsi Ibadhi na wanazuoni wa hadithi wanavyokutana katika kupokea kutoka kwa Jabir bin Zayd kutoka kwa Ibn Abbas, na jinsi wanazuoni wa hadithi walivyowatendea wapokezi walioitwa \"Khawarij\"."
 }

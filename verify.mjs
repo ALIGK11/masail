@@ -37,8 +37,10 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.starts
 const adir = path.join(ROOT, 'content/maqalat');
 for (const f of (fs.existsSync(adir) ? fs.readdirSync(adir) : []).filter(f => f.endsWith('.json') && !f.startsWith('_'))) {
   const a = JSON.parse(fs.readFileSync(path.join(adir, f), 'utf8'));
-  for (const lang of ['', 'en/']) {
-    const html = fs.readFileSync(path.join(ROOT, 'dist', lang, 'maqala', a.slug, 'index.html'), 'utf8');
+  for (const lang of ['', 'en/', 'ur/', 'fr/', 'sw/']) {
+    const fp = path.join(ROOT, 'dist', lang, 'maqala', a.slug, 'index.html');
+    if (!fs.existsSync(fp)) { if (lang === '' || lang === 'en/') { bad++; console.error(`✗ مقالة ${lang}${a.slug} غير موجودة`); } continue; }
+    const html = fs.readFileSync(fp, 'utf8');
     const text = unesc(html.replace(/<mark>/g, '[[').replace(/<\/mark>/g, ']]').replace(/<[^>]+>/g, ''));
     for (const b of a.blocks.filter(b => b.quote)) { checked++; if (!text.includes(b.quote.x)) { bad++; console.error(`✗ مقالة ${lang}${a.slug} · نص مقتبس`); } }
     for (const b of a.blocks.filter(b => b.cite)) {

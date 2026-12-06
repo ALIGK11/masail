@@ -1,129 +1,189 @@
 {
-  "slug": "mustalahat",
-  "order": 6,
-  "title": "مصطلحات إباضية يحتاجها القارئ",
-  "titleEn": "Ibadi terms every reader should know",
-  "summary": "معاني أهم المصطلحات التي ترد في كتب الإباضية وفي هذا الموقع، من «معجم مصطلحات الإباضية».",
-  "summaryEn": "The meanings of key terms found in Ibadi books and on this site, from the Dictionary of Ibadi Terms.",
-  "blocks": [
-    {
-      "p": "هذه أهم المصطلحات التي ترد في كتب الإباضية، بتعريفها من «معجم مصطلحات الإباضية».",
-      "pEn": "These are the key terms found in Ibadi books, defined from the Dictionary of Ibadi Terms."
-    },
-    {
-      "h": "الإباضية",
-      "hEn": "Ibadi"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «إباضية»",
-        "p": "١/ ٢٢",
-        "x": "تسمية اصطلاحية تُطلق على أتباع الإمام أبي الشعثاء جابر بن زيد الأزدي (ت: 93 هـ/ 711 م)، في العقيدة والفقه والحضارة",
-        "e": "A technical name for the followers of Imam Abu al-Sha'tha' Jabir ibn Zayd al-Azdi (d. 93 AH / 711 CE) in creed, jurisprudence and civilisation."
-      }
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «إباضية»",
-        "p": "١/ ٢٢",
-        "x": "تستند الإباضية في منهجها المعرفي إلى المصادر المتفق عليها بين المسلمين: الكتاب والسنة والاجتهاد بأوسع معانيه واتسمت هذه المنهجية بالاعتدال بين التزام النص وإعمال الرأي والتعليل وباعتماد الدليل الشرعي في كل الأحوال.",
-        "e": "The Ibadis base their method on the sources agreed upon by Muslims: the Book, the Sunnah and ijtihad in its widest sense. This method is marked by moderation between holding to the text and using reason, always relying on legal evidence."
-      }
-    },
-    {
-      "h": "كفر النعمة",
-      "hEn": "Kufr al-ni'ma (ingratitude for a blessing)"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «كفر النعمة»",
-        "p": "٢/ ٣٤٦",
-        "x": "هو الفسق، والعصيان، وفعل الكبائر، ويسمى كفرا دون كفر، وكفر نفاق، وكفر فسق وكفر أفعال وصاحبه فاسق ومنافق. ولا يخرج صاحبه من الملة التي دخلها بالإقرار",
-        "e": "It is sinfulness, disobedience and committing major sins; it is also called 'kufr below kufr'. Its doer is a sinner, and he does not leave the religion he entered by declaring faith."
-      }
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «كفر النعمة»",
-        "p": "٢/ ٣٤٦",
-        "x": "وللكافر كفر نعمة أحكام الموحدين؛ حيث يحرم دمه وماله وعرضه ويصلى خلفه ويزاوج، ويوارث ويصلى عليه ويدفن في مقابر المسلمين",
-        "e": "Such a person keeps the rulings of the monotheists: his blood, property and honour are sacred; one may pray behind him, marry and inherit with him; the funeral prayer is said over him and he is buried in the Muslims' graveyards."
-      }
-    },
-    {
-      "h": "الوقوف",
-      "hEn": "Al-wuquf (suspending judgement)"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «الوقوف»",
-        "p": "٢/ ٥١٩",
-        "x": "الوقوف في أحكام الولاية والبراءة هو الإمساك عن ولاية شخص أو البراءة حتى يتبين أمره",
-        "e": "Al-wuquf ('suspending judgement') means holding back from declaring allegiance to or dissociation from a person until his case becomes clear."
-      }
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «الوقوف»",
-        "p": "٢/ ٥١٩",
-        "x": "وثمرة الوقوف كف العبد عن التجسُّس على أحوال العباد، والبحث عن ذنوبهم التي لم تعلم",
-        "e": "Its fruit is that a person refrains from spying on people's affairs and digging into their unknown sins."
-      }
-    },
-    {
-      "h": "حملة العلم",
-      "hEn": "The bearers of knowledge"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «حملة العلم»",
-        "p": "١/ ٣٢٧",
-        "x": "التلاميذ الذين تخرجوا في مدرسة الإمام أبي عبيدة مسلم بن أبي كريمة في البصرة في النصف الأول من القرن 2 هـ/8 م أخذوا عنه أصول الدين والفقه الإسلامي ومبادئ السياسة الشرعية",
-        "e": "The students who graduated from the school of Imam Abu Ubayda in Basra in the first half of the 2nd century AH, learning from him the foundations of religion, Islamic jurisprudence and the principles of governance."
-      }
-    },
-    {
-      "h": "العزابة",
-      "hEn": "Al-'Azzaba"
-    },
-    {
-      "quote": {
-        "b": "معجم مصطلحات الإباضية",
-        "a": "مجموعة باحثين · مادة «نظام العزابة»",
-        "p": "٢/ ١٢٧",
-        "x": "نظام العزابة: هيئة تقوم مقام إمامة الظهور في مسلك الكتمان عند إباضية المغرب.",
-        "e": "The 'Azzaba system: a council that takes the place of an open imamate, in the state of concealment, among the Ibadis of the Maghreb."
-      }
-    },
-    {
-      "h": "التوجيه",
-      "hEn": "Al-tawjih"
-    },
-    {
-      "cite": "p1",
-      "src": 0
-    },
-    {
-      "h": "الولاية",
-      "hEn": "Al-walaya"
-    },
-    {
-      "cite": "r1",
-      "src": 0
-    }
-  ],
-  "see": [
-    "01",
-    "05",
-    "p1",
-    "r1",
-    "i4"
-  ]
+ "slug": "mustalahat",
+ "order": 6,
+ "title": "مصطلحات إباضية يحتاجها القارئ",
+ "titleEn": "Ibadi terms every reader should know",
+ "summary": "معاني أهم المصطلحات التي ترد في كتب الإباضية وفي هذا الموقع، من «معجم مصطلحات الإباضية».",
+ "summaryEn": "The meanings of key terms found in Ibadi books and on this site, from the Dictionary of Ibadi Terms.",
+ "blocks": [
+  {
+   "p": "هذه أهم المصطلحات التي ترد في كتب الإباضية، بتعريفها من «معجم مصطلحات الإباضية».",
+   "pEn": "These are the key terms found in Ibadi books, defined from the Dictionary of Ibadi Terms.",
+   "pUr": "یہ اباضی کتابوں میں آنے والی اہم اصطلاحات ہیں، «معجم مصطلحات الاباضیہ» کی تعریفوں کے ساتھ۔",
+   "pFr": "Voici les termes clés des livres ibadites, définis d'après le Dictionnaire des termes ibadites.",
+   "pSw": "Hizi ni istilahi muhimu zinazopatikana katika vitabu vya Ibadhi, pamoja na maana zake kutoka Kamusi ya Istilahi za Ibadhi."
+  },
+  {
+   "h": "الإباضية",
+   "hEn": "Ibadi",
+   "hUr": "اباضی",
+   "hFr": "Ibadite",
+   "hSw": "Ibadhi"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «إباضية»",
+    "p": "١/ ٢٢",
+    "x": "تسمية اصطلاحية تُطلق على أتباع الإمام أبي الشعثاء جابر بن زيد الأزدي (ت: 93 هـ/ 711 م)، في العقيدة والفقه والحضارة",
+    "e": "A technical name for the followers of Imam Abu al-Sha'tha' Jabir ibn Zayd al-Azdi (d. 93 AH / 711 CE) in creed, jurisprudence and civilisation.",
+    "eUr": "امام ابو الشعثاء جابر بن زید الازدی (وفات ۹۳ھ / ۷۱۱ء) کے پیروکاروں کا اصطلاحی نام، عقیدہ، فقہ اور تہذیب میں۔",
+    "eFr": "Nom technique des disciples de l'imam Abû al-Cha'thâ' Jâbir ibn Zayd al-Azdî (m. 93 H / 711) en croyance, en droit et en civilisation.",
+    "eSw": "Jina la kiistilahi la wafuasi wa Imamu Abu al-Sha'tha' Jabir bin Zayd al-Azdi (aliyefariki 93 H / 711 M) katika itikadi, fiqhi na ustaarabu."
+   }
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «إباضية»",
+    "p": "١/ ٢٢",
+    "x": "تستند الإباضية في منهجها المعرفي إلى المصادر المتفق عليها بين المسلمين: الكتاب والسنة والاجتهاد بأوسع معانيه واتسمت هذه المنهجية بالاعتدال بين التزام النص وإعمال الرأي والتعليل وباعتماد الدليل الشرعي في كل الأحوال.",
+    "e": "The Ibadis base their method on the sources agreed upon by Muslims: the Book, the Sunnah and ijtihad in its widest sense. This method is marked by moderation between holding to the text and using reason, always relying on legal evidence.",
+    "eUr": "اباضی اپنے علمی منہج میں ان مآخذ پر اعتماد کرتے ہیں جن پر مسلمان متفق ہیں: کتاب، سنت، اور اپنے وسیع معنی میں اجتہاد۔ یہ منہج نص کی پابندی اور عقل کے استعمال کے درمیان اعتدال سے متصف ہے، اور ہر حال میں شرعی دلیل پر اعتماد کرتا ہے۔",
+    "eFr": "Les ibadites fondent leur méthode sur les sources admises par les musulmans : le Livre, la Sunna et l'ijtihâd au sens le plus large. Cette méthode se caractérise par la modération entre l'attachement au texte et l'usage de la raison, en s'appuyant toujours sur la preuve légale.",
+    "eSw": "Ibadhi wanajenga mfumo wao wa kielimu juu ya vyanzo vinavyokubaliwa na Waislamu: Kitabu, Sunna na ijtihadi kwa maana yake pana. Mfumo huu una sifa ya wastani kati ya kushikamana na maandiko na kutumia akili, ukitegemea daima dalili ya kisheria."
+   }
+  },
+  {
+   "h": "كفر النعمة",
+   "hEn": "Kufr al-ni'ma (ingratitude for a blessing)",
+   "hUr": "کفرانِ نعمت",
+   "hFr": "Kufr al-ni'ma (ingratitude envers le bienfait)",
+   "hSw": "Kufr al-ni'ma (kukufuru neema)"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «كفر النعمة»",
+    "p": "٢/ ٣٤٦",
+    "x": "هو الفسق، والعصيان، وفعل الكبائر، ويسمى كفرا دون كفر، وكفر نفاق، وكفر فسق وكفر أفعال وصاحبه فاسق ومنافق. ولا يخرج صاحبه من الملة التي دخلها بالإقرار",
+    "e": "It is sinfulness, disobedience and committing major sins; it is also called 'kufr below kufr'. Its doer is a sinner, and he does not leave the religion he entered by declaring faith.",
+    "eUr": "یہ فسق، نافرمانی اور کبیرہ گناہوں کا ارتکاب ہے؛ اسے «کفر دون کفر» بھی کہا جاتا ہے۔ اس کا مرتکب فاسق ہے، اور وہ اس دین سے خارج نہیں ہوتا جس میں ایمان کے اقرار سے داخل ہوا۔",
+    "eFr": "C'est la perversité, la désobéissance et la commission des péchés majeurs ; on l'appelle aussi « kufr en deçà du kufr ». Son auteur est un pécheur, et il ne sort pas de la religion où il est entré par l'attestation de foi.",
+    "eSw": "Ni ufasiki, uasi na kufanya madhambi makubwa; pia huitwa \"kufru iliyo chini ya kufru\". Mwenye kuifanya ni fasiki, wala hatoki katika dini aliyoingia kwa kutamka imani."
+   }
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «كفر النعمة»",
+    "p": "٢/ ٣٤٦",
+    "x": "وللكافر كفر نعمة أحكام الموحدين؛ حيث يحرم دمه وماله وعرضه ويصلى خلفه ويزاوج، ويوارث ويصلى عليه ويدفن في مقابر المسلمين",
+    "e": "Such a person keeps the rulings of the monotheists: his blood, property and honour are sacred; one may pray behind him, marry and inherit with him; the funeral prayer is said over him and he is buried in the Muslims' graveyards.",
+    "eUr": "ایسا شخص اہلِ توحید کے احکام رکھتا ہے: اس کا خون، مال اور عزت محترم ہے؛ اس کے پیچھے نماز، اس سے نکاح اور وراثت جائز ہے؛ اس کی نمازِ جنازہ پڑھی جاتی ہے اور اسے مسلمانوں کے قبرستان میں دفن کیا جاتا ہے۔",
+    "eFr": "Une telle personne garde le statut des monothéistes : son sang, ses biens et son honneur sont sacrés ; on peut prier derrière elle, se marier et hériter avec elle ; on prie sur elle à sa mort et elle est enterrée dans les cimetières des musulmans.",
+    "eSw": "Mtu kama huyo anabaki na hukumu za watu wa tawhidi: damu yake, mali yake na heshima yake ni tukufu; inajuzu kuswali nyuma yake, kuoana na kurithiana naye; huswaliwa anapokufa na huzikwa katika makaburi ya Waislamu."
+   }
+  },
+  {
+   "h": "الوقوف",
+   "hEn": "Al-wuquf (suspending judgement)",
+   "hUr": "الوقوف (توقف)",
+   "hFr": "Al-wuqûf (suspension du jugement)",
+   "hSw": "Al-wuquf (kusimamisha hukumu)"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «الوقوف»",
+    "p": "٢/ ٥١٩",
+    "x": "الوقوف في أحكام الولاية والبراءة هو الإمساك عن ولاية شخص أو البراءة حتى يتبين أمره",
+    "e": "Al-wuquf ('suspending judgement') means holding back from declaring allegiance to or dissociation from a person until his case becomes clear.",
+    "eUr": "الوقوف کا مطلب ہے کسی شخص کے بارے میں ولایت یا براءت کا حکم لگانے سے رکے رہنا، یہاں تک کہ اس کا معاملہ واضح ہو جائے۔",
+    "eFr": "Al-wuqûf consiste à s'abstenir de déclarer l'allégeance ou le désaveu envers quelqu'un jusqu'à ce que son cas devienne clair.",
+    "eSw": "Al-wuquf ni kujizuia kutangaza walaya au baraa juu ya mtu mpaka hali yake ibainike."
+   }
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «الوقوف»",
+    "p": "٢/ ٥١٩",
+    "x": "وثمرة الوقوف كف العبد عن التجسُّس على أحوال العباد، والبحث عن ذنوبهم التي لم تعلم",
+    "e": "Its fruit is that a person refrains from spying on people's affairs and digging into their unknown sins.",
+    "eUr": "اس کا ثمرہ یہ ہے کہ آدمی لوگوں کے حالات کی جاسوسی اور ان کے نامعلوم گناہوں کی کرید سے باز رہتا ہے۔",
+    "eFr": "Son fruit est que l'on s'abstient d'espionner les affaires des gens et de fouiller leurs péchés inconnus.",
+    "eSw": "Faida yake ni kwamba mtu anajizuia kupeleleza mambo ya watu na kuchimbua madhambi yao yasiyojulikana."
+   }
+  },
+  {
+   "h": "حملة العلم",
+   "hEn": "The bearers of knowledge",
+   "hUr": "حملۃ العلم",
+   "hFr": "Les porteurs du savoir",
+   "hSw": "Wabebaji wa elimu"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «حملة العلم»",
+    "p": "١/ ٣٢٧",
+    "x": "التلاميذ الذين تخرجوا في مدرسة الإمام أبي عبيدة مسلم بن أبي كريمة في البصرة في النصف الأول من القرن 2 هـ/8 م أخذوا عنه أصول الدين والفقه الإسلامي ومبادئ السياسة الشرعية",
+    "e": "The students who graduated from the school of Imam Abu Ubayda in Basra in the first half of the 2nd century AH, learning from him the foundations of religion, Islamic jurisprudence and the principles of governance.",
+    "eUr": "وہ طلبہ جو دوسری صدی ہجری کے نصفِ اول میں بصرہ میں امام ابو عبیدہ کے مدرسے سے فارغ ہوئے، اور ان سے اصولِ دین، اسلامی فقہ اور حکمرانی کے اصول سیکھے۔",
+    "eFr": "Les étudiants sortis de l'école de l'imam Abû 'Ubayda à Bassora dans la première moitié du IIe siècle H, qui apprirent de lui les fondements de la religion, le droit islamique et les principes du gouvernement.",
+    "eSw": "Wanafunzi waliohitimu katika shule ya Imamu Abu Ubayda huko Basra katika nusu ya kwanza ya karne ya 2 H, wakajifunza kwake misingi ya dini, fiqhi ya Kiislamu na misingi ya utawala."
+   }
+  },
+  {
+   "h": "العزابة",
+   "hEn": "Al-'Azzaba",
+   "hUr": "العزابہ",
+   "hFr": "Al-'Azzâba",
+   "hSw": "Al-Azzaba"
+  },
+  {
+   "quote": {
+    "b": "معجم مصطلحات الإباضية",
+    "a": "مجموعة باحثين · مادة «نظام العزابة»",
+    "p": "٢/ ١٢٧",
+    "x": "نظام العزابة: هيئة تقوم مقام إمامة الظهور في مسلك الكتمان عند إباضية المغرب.",
+    "e": "The 'Azzaba system: a council that takes the place of an open imamate, in the state of concealment, among the Ibadis of the Maghreb.",
+    "eUr": "نظامِ عزابہ: ایک مجلس جو مغرب کے اباضیوں میں، کتمان کی حالت میں، ظاہری امامت کی جگہ لیتی ہے۔",
+    "eFr": "Le système des 'Azzâba : un conseil qui tient lieu d'imamat déclaré, en état de discrétion (kitmân), chez les ibadites du Maghreb.",
+    "eSw": "Mfumo wa Azzaba: baraza linalochukua nafasi ya uimamu wa dhahiri, katika hali ya kujificha, miongoni mwa Ibadhi wa Maghrib."
+   }
+  },
+  {
+   "h": "التوجيه",
+   "hEn": "Al-tawjih",
+   "hUr": "التوجیہ",
+   "hFr": "Al-tawjîh",
+   "hSw": "Al-tawjih"
+  },
+  {
+   "cite": "p1",
+   "src": 0,
+   "eUr": "ابو بکر الکندی: عمان میں عمل یہ ہے کہ توجیہ تکبیرِ تحریمہ سے پہلے سنت ہے: «اے اللہ، تو پاک ہے اور تیری ہی حمد ہے، تیرا نام بابرکت ہے، تیری شان بلند ہے، تیرے سوا کوئی معبود نہیں۔ میں نے اپنا رخ اس ذات کی طرف کیا جس نے آسمانوں اور زمین کو پیدا کیا، یکسو ہو کر، اور میں مشرکوں میں سے نہیں۔»",
+   "eFr": "Abû Bakr al-Kindî : la pratique en Oman est que le tawjîh est une sunna avant le takbîr d'ouverture : « Gloire à Toi, ô Allah, et louange ; béni soit Ton nom, exaltée soit Ta majesté, il n'y a de dieu que Toi. J'ai tourné mon visage vers Celui qui a créé les cieux et la terre, en monothéiste sincère, et je ne suis pas du nombre des associateurs. »",
+   "eSw": "Abu Bakr al-Kindi: desturi ya Oman ni kwamba tawjihi ni sunna kabla ya takbiri ya kuhirimia: «Umetakasika ewe Allah na sifa njema ni zako; limebarikiwa jina lako, umetukuka utukufu wako, hakuna mungu ila Wewe. Nimeuelekeza uso wangu kwa Yule aliyeumba mbingu na ardhi, nikiwa mwenye kuelekea haki, wala mimi si miongoni mwa washirikina.»"
+  },
+  {
+   "h": "الولاية",
+   "hEn": "Al-walaya",
+   "hUr": "الولایہ",
+   "hFr": "Al-walâya",
+   "hSw": "Al-walaya"
+  },
+  {
+   "cite": "r1",
+   "src": 0,
+   "eUr": "ابو سعید الکدمی: «جیسے ابو بکر الصدیق اور عمر بن الخطاب کی ولایت ہمارے ہاں ثابت ہے» منقول خبر کے ذریعے۔",
+   "eFr": "Abû Sa'îd al-Kudamî : « de même que la walâya d'Abû Bakr al-Siddîq et d'Umar ibn al-Khattâb est établie chez nous » par la nouvelle transmise.",
+   "eSw": "Abu Sa'id al-Kudami: «kama vile walaya ya Abu Bakr al-Siddiq na Umar bin al-Khattab ilivyothibiti kwetu» kwa habari iliyopokelewa."
+  }
+ ],
+ "see": [
+  "01",
+  "05",
+  "p1",
+  "r1",
+  "i4"
+ ],
+ "titleUr": "اباضی اصطلاحات جو ہر قاری کو جاننی چاہئیں",
+ "summaryUr": "اباضی کتابوں اور اس ویب سائٹ میں آنے والی اہم اصطلاحات کے معانی، «معجم مصطلحات الاباضیہ» سے۔",
+ "titleFr": "Termes ibadites que tout lecteur devrait connaître",
+ "summaryFr": "Le sens des termes clés des livres ibadites et de ce site, d'après le Dictionnaire des termes ibadites.",
+ "titleSw": "Istilahi za Ibadhi ambazo kila msomaji anahitaji",
+ "summarySw": "Maana ya istilahi muhimu zinazopatikana katika vitabu vya Ibadhi na katika tovuti hii, kutoka Kamusi ya Istilahi za Ibadhi."
 }
