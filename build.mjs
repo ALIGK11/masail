@@ -175,7 +175,7 @@ const crumbs = (L, items) => ({ '@type': 'BreadcrumbList', itemListElement: item
 const ldArticle = (L, url, headline, description, extra = {}) => ({ '@type': 'Article', headline, description, inLanguage: L.code, url: abs(url), mainEntityOfPage: abs(url), image: abs('og/default.png'), author: ORG, publisher: ORG, ...extra });
 const HOME_TITLE = { ar: 'المذهب الإباضي: مسائل وأجوبة موثّقة بالمصادر', en: 'Ibadi Islam (Ibadism): Questions and Answers with Sources', ur: 'اباضی مذہب (Ibadi): سوالات و جوابات مستند حوالوں کے ساتھ', fr: "L'ibadisme (école ibadite) : questions et réponses sourcées", sw: 'Madhehebu ya Ibadhi (Ibadi): maswali na majibu yenye vyanzo' };
 const ldSite = L => [
-  { '@type': 'Organization', '@id': ORG['@id'], name: site.brand, alternateName: [site.brandAr, 'Ahl al-Istiqama', 'ibadi_en'], url: SITE + '/', logo: abs('logo-192.png'), sameAs: [site.instagram, site.x], description: site.taglineEn },
+  { '@type': 'Organization', '@id': ORG['@id'], name: site.brand, alternateName: [site.brandAr, 'Ahl al-Istiqama', 'ibadi_en'], url: SITE + '/', logo: abs('logo-192.png'), sameAs: [site.instagram, site.x, site.youtube], description: site.taglineEn },
   { '@type': 'WebSite', '@id': SITE + '/#site', name: site.fullTitle, alternateName: [site.fullTitleEn, 'Ibadi Islam Q&A', 'المذهب الإباضي'], url: SITE + '/', inLanguage: ALL, publisher: ORG, about: { '@type': 'Thing', name: 'Ibadi Islam', sameAs: 'https://en.wikipedia.org/wiki/Ibadi_Islam' } }];
 
 function layout(L, { pre, rel, title, desc, og, body, active, type = 'website', alts = ['ar', 'en'], ld = null }) {
@@ -208,7 +208,7 @@ ${alts.map(c => `<link rel="alternate" hreflang="${c}" href="${esc(abs(LANGS[c].
 <link rel="apple-touch-icon" href="${pre}logo-192.png">
 ${L.dir === 'rtl' ? `<link rel="preload" href="${pre}fonts/amiri-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>` : `<link rel="preload" href="${pre}fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>`}
 <link rel="stylesheet" href="${pre}style.css">
-<link rel="me" href="${esc(site.instagram)}"><link rel="me" href="${esc(site.x)}">
+<link rel="me" href="${esc(site.instagram)}"><link rel="me" href="${esc(site.x)}"><link rel="me" href="${esc(site.youtube)}">
 ${ldTag(ld)}</head>
 <body class="${L.dir === 'ltr' && L.code !== 'en' ? 'l-en ' : ''}l-${L.code}">
 <a class="skip" href="#main">${ui.skip}</a>
