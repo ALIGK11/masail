@@ -167,8 +167,18 @@ const sUrl = s => `qism/${s.slug}/`;
 const posInSec = it => bySec[it.sec].indexOf(it) + 1;
 const write = (rel, html) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 const IG_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>';
+const X_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>';
+const SITE = site.siteUrl.replace(/\/$/, '');
+const ORG = { '@id': SITE + '/#org' };
+const ldTag = ld => ld ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [].concat(ld) }).replace(/</g, '\\u003c')}</script>\n` : '';
+const crumbs = (L, items) => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, u], k) => ({ '@type': 'ListItem', position: k + 1, name, item: abs(u) })) });
+const ldArticle = (L, url, headline, description, extra = {}) => ({ '@type': 'Article', headline, description, inLanguage: L.code, url: abs(url), mainEntityOfPage: abs(url), image: abs('og/default.png'), author: ORG, publisher: ORG, ...extra });
+const HOME_TITLE = { ar: 'المذهب الإباضي: مسائل وأجوبة موثّقة بالمصادر', en: 'Ibadi Islam (Ibadism): Questions and Answers with Sources', ur: 'اباضی مذہب (Ibadi): سوالات و جوابات مستند حوالوں کے ساتھ', fr: "L'ibadisme (école ibadite) : questions et réponses sourcées", sw: 'Madhehebu ya Ibadhi (Ibadi): maswali na majibu yenye vyanzo' };
+const ldSite = L => [
+  { '@type': 'Organization', '@id': ORG['@id'], name: site.brand, alternateName: [site.brandAr, 'Ahl al-Istiqama', 'ibadi_en'], url: SITE + '/', logo: abs('logo-192.png'), sameAs: [site.instagram, site.x], description: site.taglineEn },
+  { '@type': 'WebSite', '@id': SITE + '/#site', name: site.fullTitle, alternateName: [site.fullTitleEn, 'Ibadi Islam Q&A', 'المذهب الإباضي'], url: SITE + '/', inLanguage: ALL, publisher: ORG, about: { '@type': 'Thing', name: 'Ibadi Islam', sameAs: 'https://en.wikipedia.org/wiki/Ibadi_Islam' } }];
 
-function layout(L, { pre, rel, title, desc, og, body, active, type = 'website', alts = ['ar', 'en'] }) {
+function layout(L, { pre, rel, title, desc, og, body, active, type = 'website', alts = ['ar', 'en'], ld = null }) {
   const ui = L.ui, O = LANGS[L.other];
   const nav = L.mini ? `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a><a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a><a href="${link(pre, 'en/')}" lang="en">${ui.fullSite}</a>` : `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a>` + (books.length ? `<a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a>` : '') + site.sections.map(s =>
     `<a href="${link(pre, L.base + sUrl(s))}"${active === s.id ? ' aria-current="page"' : ''}>${esc(L.secName(s))}</a>`).join('');
@@ -198,7 +208,8 @@ ${alts.map(c => `<link rel="alternate" hreflang="${c}" href="${esc(abs(LANGS[c].
 <link rel="apple-touch-icon" href="${pre}logo-192.png">
 ${L.dir === 'rtl' ? `<link rel="preload" href="${pre}fonts/amiri-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>` : `<link rel="preload" href="${pre}fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>`}
 <link rel="stylesheet" href="${pre}style.css">
-</head>
+<link rel="me" href="${esc(site.instagram)}"><link rel="me" href="${esc(site.x)}">
+${ldTag(ld)}</head>
 <body class="${L.dir === 'ltr' && L.code !== 'en' ? 'l-en ' : ''}l-${L.code}">
 <a class="skip" href="#main">${ui.skip}</a>
 <header class="top">
@@ -219,7 +230,7 @@ ${body}
 </main>
 <footer class="foot">
   <p>${esc(L.sourcesNote)}</p>
-  <p><a href="${esc(site.instagram)}" target="_blank" rel="noopener" lang="en" dir="ltr">${IG_SVG} ${esc(site.handle)}</a> · <span lang="en" dir="ltr">${esc(site.brand)}</span></p>
+  <p><a href="${esc(site.instagram)}" target="_blank" rel="noopener me" lang="en" dir="ltr">${IG_SVG} ${esc(site.handle)}</a> · <a href="${esc(site.x)}" target="_blank" rel="noopener me" lang="en" dir="ltr">${X_SVG} ${esc(site.xHandle)}</a> · <span lang="en" dir="ltr">${esc(site.brand)}</span></p>
 </footer>
 <script>window.SITE_ROOT=${JSON.stringify(pre)};window.LINK_IDX=${JSON.stringify(idx)};window.LANG=${JSON.stringify(L.code)};</script>
 <script src="${pre}app.js" defer></script>
@@ -276,7 +287,7 @@ ${books.length ? `<div class="block"><h2>${L.ui.books}</h2><p>${L.ui.booksSub}</
 <div class="block"><h2>${L.ui.qa}</h2><p>${L.ui.qaSub}</p></div>
 <div class="secgrid" id="sections">${rest.map(secCard).join('')}</div>
 ${suggestBand(L, L.ui.dmGeneral)}`;
-  write(`${L.base}index.html`, layout(L, { pre, rel: '', title: L.fullTitle, desc: L.tagline, og: 'og/default.png', body }));
+  write(`${L.base}index.html`, layout(L, { pre, rel: '', title: HOME_TITLE[L.code], desc: L.tagline, og: 'og/default.png', body, ld: ldSite(L) }));
 }
 
 // ---------- صفحة القسم ----------
@@ -346,7 +357,10 @@ function masala(L, it, i) {
   </nav>
 </article>
 <script type="application/json" id="share-data">${JSON.stringify(share).replace(/</g, '\\u003c')}</script>`;
-  write(`${L.base}${mUrl(it.n)}index.html`, layout(L, { pre, rel: mUrl(it.n), title: `${q} · ${L.title}`, desc: plain(k), og: ogFor(it.n), body, active: it.sec, type: 'article' }));
+  write(`${L.base}${mUrl(it.n)}index.html`, layout(L, { pre, rel: mUrl(it.n), title: `${q} · ${L.title}`, desc: plain(k), og: ogFor(it.n), body, active: it.sec, type: 'article',
+    ld: [{ '@type': 'WebPage', url: abs(L.base + mUrl(it.n)), name: q, inLanguage: L.code, isPartOf: { '@id': SITE + '/#site' }, publisher: ORG, image: abs(ogFor(it.n)),
+      mainEntity: { '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(k), author: ORG, url: abs(L.base + mUrl(it.n)) } } },
+      crumbs(L, [[L.ui.home, L.base], [L.secName(secOf[it.sec]), L.base + sUrl(secOf[it.sec])], [q, L.base + mUrl(it.n)]])] }));
 }
 
 // ---------- المقالات ----------
@@ -388,7 +402,8 @@ function article(L, a) {
   <div class="actions"><button type="button" class="btn" data-copy-link="${esc(abs(L.base + 'maqala/' + a.slug + '/'))}">${L.ui.copy}</button>
   <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(L.ui.dmGeneral + aT(L, a) + ': ')}">${IG_SVG} ${L.ui.suggest}</a></div>
 </article>`;
-  write(`${L.base}maqala/${a.slug}/index.html`, layout(L, { pre, rel: `maqala/${a.slug}/`, title: `${aT(L, a)} · ${L.title}`, desc: aS(L, a), og: 'og/default.png', body: html, active: 'maqalat', type: 'article', alts: artLangs(a) }));
+  write(`${L.base}maqala/${a.slug}/index.html`, layout(L, { pre, rel: `maqala/${a.slug}/`, title: `${aT(L, a)} · ${L.title}`, desc: aS(L, a), og: 'og/default.png', body: html, active: 'maqalat', type: 'article', alts: artLangs(a),
+    ld: [ldArticle(L, L.base + 'maqala/' + a.slug + '/', aT(L, a), aS(L, a), { about: { '@type': 'Thing', name: 'Ibadi Islam' } }), crumbs(L, [[L.ui.home, L.base], [L.ui.articles, L.base + 'maqalat/'], [aT(L, a), L.base + 'maqala/' + a.slug + '/']])] }));
 }
 function articlesIndex(L) {
   const pre = L.base ? '../../' : '../';
@@ -421,7 +436,7 @@ function booksIndex(L) {
     const hb = `<section class="pagehead"><h1>${esc(L.fullTitle)}</h1><p class="tag">${L.ui.articlesSub}</p></section>
 <h2 class="homeh">${L.ui.articles}</h2><div class="artgrid">${artsOf(L).map(a => artCard(L, '../', a)).join('')}</div>
 <h2 class="homeh">${L.ui.books}</h2><div class="artgrid">${books.map(b => bookCard(L, '../', b)).join('')}</div>${suggestBand(L, L.ui.dmGeneral)}`;
-    write(`${L.base}index.html`, layout(L, { pre: '../', rel: '', title: L.fullTitle, desc: L.ui.articlesSub, og: 'og/default.png', body: hb, active: '', alts: ['ar', 'en', L.code] }));
+    write(`${L.base}index.html`, layout(L, { pre: '../', rel: '', title: HOME_TITLE[L.code], desc: L.ui.articlesSub, og: 'og/default.png', body: hb, active: '', alts: ['ar', 'en', L.code], ld: ldSite(L) }));
   }
 }
 function bookPage(L, b) {
@@ -462,7 +477,9 @@ function lessonPage(L, b, l, i) {
   <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(L.ui.dmGeneral + bT(L, b) + ' · ' + lNum(L, l) + ': ')}">${IG_SVG} ${L.ui.suggest}</a></div>
   <nav class="pager">${prev ? `<a href="${link(pre, L.base + lUrl(b, prev))}">${L.dir === 'rtl' ? '→' : '←'} ${L.ui.prevL}<small>${esc(lT(L, prev))}</small></a>` : '<span></span>'}${next ? `<a class="next" href="${link(pre, L.base + lUrl(b, next))}">${L.ui.nextL} ${L.dir === 'rtl' ? '←' : '→'}<small>${esc(lT(L, next))}</small></a>` : '<span></span>'}</nav>
 </article>`;
-  write(`${L.base}${lUrl(b, l)}index.html`, layout(L, { pre, rel: lUrl(b, l), title: `${lT(L, l)} · ${bT(L, b)}`, desc: `${lNum(L, l)}: ${lS(L, l)}`, og: 'og/default.png', body, active: 'kutub', type: 'article', alts: lessonLangs(l) }));
+  write(`${L.base}${lUrl(b, l)}index.html`, layout(L, { pre, rel: lUrl(b, l), title: `${lT(L, l)} · ${bT(L, b)}`, desc: `${lNum(L, l)}: ${lS(L, l)}`, og: 'og/default.png', body, active: 'kutub', type: 'article', alts: lessonLangs(l),
+    ld: [ldArticle(L, L.base + lUrl(b, l), lT(L, l), lS(L, l), { isPartOf: { '@type': 'Book', name: b.title, alternateName: b.titleEn, author: { '@type': 'Person', name: b.author || T(L, b, 'author') }, url: abs(L.base + bUrl(b)) } }),
+      crumbs(L, [[L.ui.home, L.base], [L.ui.books, L.base + 'kutub/'], [bT(L, b), L.base + bUrl(b)], [lT(L, l), L.base + lUrl(b, l)]])] }));
 }
 
 // ---------- فهرس البحث، الخريطة، 404 ----------
