@@ -1,28 +1,164 @@
 {
  "part": "makan",
- "t": "كيف نشأ المذهب",
- "tEn": "How the School Arose",
- "sum": "نشأة المذهب في مجلس جابر بن زيد، وتلاميذه، وتهمة الخارجية.",
- "sumEn": "How the school grew out of Jabir ibn Zayd's circle, his students, and the charge of being Kharijites.",
+ "t": "فرق انشقت عن الإباضية",
+ "tEn": "Groups That Broke Away from the Ibadis",
+ "sum": "الخلاف داخل المذهب، والفرق الست التي يذكرها مؤرخو الإباضية، وحكم المؤلف عليها.",
+ "sumEn": "Disagreement within the school, the six groups Ibadi historians mention, and the author's assessment of them.",
  "pages": "",
  "see": [],
  "n": "08",
  "body": [
   {
-   "ar": "نشأ المذهب الإباضي في فترة متقدمة بالنسبة إلى غيره من المذاهب الإسلامية. هذا من حيث التاريخ، أما الطريقة التي نشأ بها فهي لا تختلف عن غيرها من طرق نشأة بقية المذاهب إمام من أئمة المسلمين(وبالنسبة إلى الإباضية هو أحد كبار التابعين)يجتمع عليه عدد من طلاب العلم، يلتزمون مجلسه ويأخذون عنه ثم يتفرقون بعد التحصيل في البلاد، فيقف المتفوقون منهم موقف أستاذهم، يتخذ لنفس أسلوبه في السلوك والتدريس، وينقل عنه طلابه روايته ورأيه، ثم تنتقل العملية مع الأجيال وكل جيل ينقل عن الجيل السابق ما حفظه من آثار وأراء تكتسب مع مضي الزمن شيئا من الاحترام يبلغ درجة التقديس أحياناً وتزداد هذه الصورة وتكبر مع الأيام.",
-   "en": "The Ibadi school arose earlier than the other Islamic schools; that is its place in history. The way it arose, though, is no different from how the others did. An imam of the Muslims (for the Ibadis, one of the senior Successors) gathers students who keep to his circle and learn from him, then spread through the lands once their study is done. The most gifted of them take their teacher's place and follow his manner of conduct and teaching, and their own students pass on his narrations and opinions. The process continues down the generations, each passing on what it preserved of reports and opinions, which over time gain a respect that sometimes reaches reverence, a picture that only grows with the years."
+   "ar": "المذهب الإباضي ليس بدعا في المذاهب الإسلامية. فقد كان الخلاف يقع بين علمائه فيتناقشون حتى يقنع بعضهم بعضا.",
+   "en": "The Ibadi school is no exception among the Islamic schools. Its scholars disagreed and debated until they convinced one another."
   },
   {
-   "ar": "هذه الصورة هي الصورة التقريبية التي نشأت عنها جميع المذاهب، وأن اختلفت أزمنة الأئمة فمنهم من كان من الرعيل الأول من التابعين، ومنهم من كان من تابعي التابعين، ومنهم من كان في الدرجة الثالثة، ومنهم من كان أبعد من ذلك بكثير كابن تيميه وكمحمد بن عبد الوهاب.",
-   "en": "This is roughly how every school arose, though their imams lived at different times: some among the first generation of Successors, some among the Successors' successors, some in the third generation, and some much later still, such as Ibn Taymiyya and Muhammad ibn Abd al-Wahhab."
+   "ar": "وقد يصر كل واحد منهم على رأيه وقد يخالف أحد العلماء من سبقه، فينتج عن ذلك تعدد الأقوال فى المسألة الواحدة ومن العسير أن يحدد الباحث الخلاف الأول في المسألة الأولى بين الإباضية، كما يعسر ذلك في كل مذهب، ولكنه يستطيع أن يجزم أن الخلاف داخل المذهب واقع منذ عصوره الأولى، فقد خولف «جابر» في مسائل جرى العمل فيها بغير قوله، كما خولف أبو حنيفة ومالك، وغيرهم من الأئمة في مسائل جرى العمل فيها بغير فتواهم.",
+   "en": "Each might hold to his own view, and a scholar might differ from those before him, so that one question came to have several opinions. It is hard for a researcher to pin down the first disagreement on the first question among the Ibadis, as it is in every school, but he can be sure that disagreement within the school goes back to its earliest days. Jabir himself was differed with on questions where practice followed another view, just as Abu Hanifa, Malik and other imams were differed with on questions where practice did not follow their rulings."
   },
   {
-   "ar": "وبالنسبة إلى الإباضية فقد كان يحضر مجلس جابر بن زيد عدد من الطلاب الأذكياء، منهم من يأخذ عنه وعن غيره، كقتاده، وأيوب، وابن دينار، وحيان الأعرج، وأبي المنذر تميم بن حويص، ومنهم من يأخذ عنه أكثر مما يأخذ عن غيره أو يكاد يختص بمجلسه، كأبي عبيدة مسلم، وضمام، وأبي نوح الدهان، والربيع بن حبيب، وعبد الله بن إباض ومن هؤلاء الطلاب من كان يشتغل أثناء التحصيل وبعد التحصيل بالشؤون العامة ومنهم من اشتغل بالمسائل السياسية ومطارحاتها مع حكام الدولة الأموية في ميدان الكلمة دون استعمال السيف كعبد الله ابن إباض ومنهم من جلس للتدريس وأخذ مكان الإمامة كأبي عبيدة وأبي نوح صالح الدهان، وقام بنفس الدور وتخصص فيه ولما كانت هذه الحركة في عنفوان بناء الدولة الأموية وكانت سيوفها مسلطة على جميع الأئمة والعلماء خوفا منهم أن يجهروا بالإنكار عليها، أو يدعوا الناس إلى الخروج عنها وكان جابر في مجالسه كزملائه الحسن وسعيد وغيرهم من كبار التابعين غير راضين عن الوضع وكثيرا ما يتناولونه بالنقد. فكانت السلطات بدورها تراقبهم هم وتلاميذهم في يقظة وحذر وشدة، وتضيق عليهم الخناق، وتحاول بكل وسيلة أن لا تسمح لنقدهم أن يتسرب إلى الناس وقد احتاطت لذلك من بداية الأمر فنسبتهم إلى التطرف واعتبرتهم ضمن الخوارج. وكانت تهمة الخارجية-تشبه ما يسمى اليوم بالعمالة أو بالخيانة-عملية ليس لها ضوابط توجه بسهولة إلى كل من يراد التخلص منه أو الانتقام منه أو إيقاف نشاطه وتستغل عند اللزوم.",
-   "en": "As for the Ibadis, a number of bright students attended the circle of Jabir ibn Zayd. Some learned from him and from others, such as Qatada, Ayyub, Ibn Dinar, Hayyan al-A'raj and Abu al-Mundhir Tamim ibn Huways. Others learned from him more than from anyone else, or kept almost entirely to his circle, such as Abu Ubayda Muslim, Dumam, Abu Nuh al-Dahhan, al-Rabi' ibn Habib and Abdullah ibn Ibad. Some of these students busied themselves, during and after their studies, with public affairs: some with political questions and debates with the Umayyad rulers, using words and not the sword, like Abdullah ibn Ibad; others sat to teach and took the place of imam, like Abu Ubayda and Abu Nuh Salih al-Dahhan. This was when the Umayyad state was at the height of its building, its swords drawn over every imam and scholar for fear they would speak out against it or call people to rise. Jabir, like his colleagues al-Hasan, Sa'id and other senior Successors, was not content with the situation and often criticised it. So the authorities watched them and their students closely and harshly, tightened the noose around them, and did all they could to stop their criticism reaching the people. From the start they guarded against it by branding them extremists and counting them among the Kharijites. The charge of being a Kharijite, much like what is called today being an agent or a traitor, had no limits: it was easily aimed at anyone they wanted to be rid of, take revenge on or silence, and used whenever needed."
+   "ar": "ويستنتج من كتب الإباضية في التاريخ وكتبهم في المقالات أن أهم خلاف جدي بين الإباضية كان في عهد أبي عبيدة، فقد قال ثلاثة من زملائه وهم عطية وأبو حمزة، وغيلان بالقدر ولم يتمكن من إقناعهم. فأبعدهم الإباضية عنهم وبرئوا منهم وانقطعت الصلة بينهم فانضموا إلى فرق أخرى. وكان هذا الخلاف فرديا وهو عبارة عن أشخاص كانوا من أتباع مذهب معين ثم خطر لهم فانتقلوا بتبعيتهم إلى مذهب ينسجم مع معتقداتهم. ثم خالفه مجموعة من تلاميذه هم: سهل بن صالح، وأبو المعروف شعيب بن معروف، وعبدالله بن عبدالعزيز وأبو المؤرج عمر بن محمد السدوسي في مسائل، فاستطاع أن يقنعهم بالعدول عن أقوالهم والتوبة عنها ولكنهم بعد وفاته عادوا إليها وتمسكوا بها وملخص تلك الأقوال هي:",
+   "en": "From the Ibadis' books of history and on doctrines it appears that the most serious disagreement among them was in the time of Abu Ubayda. Three of his colleagues, Atiyya, Abu Hamza and Ghaylan, held the Qadari view of human will, and he could not convince them. The Ibadis distanced themselves from them, dissociated from them and cut ties, and they joined other groups. This was an individual matter: people who had followed one school and then changed their minds and moved to a school that suited their beliefs. Later a group of his students, Sahl ibn Salih, Abu al-Ma'ruf Shu'ayb ibn Ma'ruf, Abdullah ibn Abd al-Aziz and Abu al-Mu'arrij Amr ibn Muhammad al-Sadusi, differed with him on some questions. He persuaded them to drop their views and repent, but after his death they returned to them and held to them. In short, those views were:"
   },
   {
-   "ar": "ولذلك فلم يسلم منها الإمام جابر بن زيد كما لم يسلم منها الإمام مالك بن أنس، وكان الغرض من إشاعة هذه التهمة هو إشعارهم بأنهم تحت المراقبة وأن تبرير أي موقف يتخذ معهم من السلطات هو موجود في أذهان الناس ولا يحتاج إلا إلى تأكيد عملي من أجهزة الحكم.",
-   "en": "That is why even Imam Jabir ibn Zayd did not escape it, just as Imam Malik ibn Anas did not. The aim of spreading this charge was to let them know they were being watched, and that any action the authorities took against them was already justified in people's minds, needing only to be carried out by the machinery of government."
+   "ar": "1 - صلاة الجمعة وراء أئمة الجور لا تجوز.",
+   "en": "1. Friday prayer behind unjust rulers is not valid."
+  },
+  {
+   "ar": "-2 - أهل القبلة المتأولون بما يوهم التشبيه مشركون.",
+   "en": "2. People of the qibla who interpret in a way that suggests likening Allah to creation are idolaters."
+  },
+  {
+   "ar": "- المرأة التي يعبث بها خارج المحلين لا تكون بذلك كافرة (أي فاسقة).",
+   "en": "3. A woman who is abused outside the two lawful places does not thereby become a kafir (that is, a sinner)."
+  },
+  {
+   "ar": "وذلك الخلاف الذي وقع في عهد أبي عبيدة، وكذلك هذا الخلاف الذي وقع بعده في عهد الربيع لم ينتج عنه تكون فرقة أو فرق منشقة عن الإباضية تابعة لها في الأصول العامة فيقال فيها فرقة من الإباضية. ولافرقة مستقلة داخلة في عموم فرق المسلمين. وإنما كل ما في الأمر أن بعض أصحاب أبي عبيدة خالفوا في أصل هام من أصول العقيدة وهو القدر - فانفصلوا عن الإباضية والتحقوا ببعض الفرق التي تقول بالقدر من المعتزلة. فالحركة فردية، وهي عبارة عن تغيير شخصي أو أشخاص لمذهبهم. ثم إن عددا من تلاميذه خالفوا الإباضية في مسائل فأقصاهم الربيع بن حبيب، وهو عمدة الإباضية بعد أبي عبيدة، عن مجالس أهل الدعوة، وعوملوا بنوع من الجفاء والقسوة، ولكنهم لم يخرجوا عن نطاق أهل الدعوة، ولم يتخذ أقوالهم التي خالفوا فيها، وأخذ بقولهم فيما عداها كما اعتمدت رواياتهم للحديث والآثار فهم بهذا خالفوا خلافا فرديا في مسائل محدودة ردت عليهم وبقوا من أتباع المذهب الإباضي.",
+   "en": "Neither the disagreement in Abu Ubayda's time nor the one after it in al-Rabi's time produced a group, or groups, that broke away from the Ibadis while sharing their general principles, so as to be called an Ibadi sub-sect; nor an independent group among the Muslim sects in general. All that happened is that some of Abu Ubayda's companions differed on an important principle of belief, divine decree, left the Ibadis and joined some of the Mu'tazili groups that hold the Qadari view. It was an individual movement: one person, or a few, changing their school. Then some of his students differed with the Ibadis on certain questions, and al-Rabi' ibn Habib, the Ibadis' main authority after Abu Ubayda, kept them away from the gatherings of Ahl al-Da'wa and treated them with some coldness and severity. Yet they did not leave the fold of Ahl al-Da'wa: their dissenting views were not adopted, their other views were taken, and their narrations of hadith and reports were relied on. Theirs was an individual disagreement on limited questions, which were rejected, and they remained followers of the Ibadi school."
+  },
+  {
+   "ar": "والمؤرخون وكتاب المقالات من الإباضية قد تجاوزوا هؤلاء فلم يذكروهم في الفرق المنشقة لأن خلافهم خلاف فردي كما أوضحت سابقا. ولكنهم مع ذلك، يذكرون أسماء ست فرق انشقت عن الإباضية. وهذه الفرق الست هي ليست من الفرق التي ينسبها كتاب المقالات من غير الإباضية إليهم، مما يدل على أن أولئك الكتاب لا يعرفون شيئا عن حقيقة الإباضية ولا عن فرقهم، ولعلنا نستطيع أن نعطي صورة عن هذه الفرق بإيجاز فيما يلي",
+   "en": "Ibadi historians and writers on doctrines passed over these people and did not list them among the breakaway groups, because, as I explained, their disagreement was individual. They do, however, name six groups that broke away from the Ibadis. These six are not among the groups that non-Ibadi heresiographers attribute to them, which shows that those writers know nothing of the reality of the Ibadis or of their groups. Here is a brief picture of these groups:"
+  },
+  {
+   "ar": "1 - النكار:",
+   "en": "1. The Nukkar"
+  },
+  {
+   "ar": "منشأ هذه الفرقة سياسي محض ثم اتخذت لها بعض الأقوال في الأصول والفروع فأصبحت فرقة متميزة كغيرها من الفرق الإسلامية ولا يربطها بالإباضية كون مؤسسيها كانوا على المذهب الإباضي زعيم هذه الفرقة رجل يقال له أبو قدامة يزيد بن فندين، أنكر إمامة عبدالوهاب الرستمي، بعدما بايع مستندا على مبدأين هما: 1 - لا تجوز الخلافة للمفضول مع وجود الأفضل، وفي الأمة ممن هو أفضل من عبدالوهاب.",
+   "en": "This group's origin was purely political; it then adopted some views on principles and details and became a distinct group like other Islamic groups. That its founders had been Ibadis does not tie it to the Ibadis. Its leader was a man called Abu Qudama Yazid ibn Fandin, who rejected the imamate of Abd al-Wahhab al-Rustami after having pledged allegiance to him, on two grounds: first, that leadership may not go to the less worthy while a worthier person exists, and there were people in the community worthier than Abd al-Wahhab;"
+  },
+  {
+   "ar": "2 - اشترط على عبدالوهاب أن يكون له مجلس شورى خاص لا يقضي في شيء من الأمر دون الرجوع إليه، ولم يتم هذا الشرط، وبناء على هذا فإمامته باطلة، وقد انضم إليه شعيب بن المعروف الذي ذكرناه سابقا وتجاوز مرحلة القول إلى مرحلة العنف فهجموا على العاصمة على حين غرة، وكان الإمام غائبا، إلا أن العاصمة صمدت في وجوههم وقتل ابن فندين» نفسه، وفر «شعيب» إلى ليبيا حيث استمر في دعوته ثم أضاف إلى المبدأين السابقين تلك المسائل التي خالف فيها هو وأصحابه أستاذهم أبا عبيدة ونشطت حركته حتى ورد عليهم شخصية أخرى من الشرق تحمل مجموعة من المقالات الشاذة هو عبد الله بن يزيد الفزاري، فأضافها إليهم وأصبح النكار أصحاب مبدأ يعتمد على رصيد ضخم من المقالات لعل أخطرها ما يلي: 1 - إن ولاية الله وعداوته تتقلب حسب الأحوال.",
+   "en": "second, that Abd al-Wahhab had been required to have a special consultative council and decide nothing without referring to it, that this condition was not met, and that his imamate was therefore void. Shu'ayb ibn al-Ma'ruf, mentioned above, joined him, and they moved from words to violence, attacking the capital by surprise while the imam was away. The capital held out against them, Ibn Fandin himself was killed, and Shu'ayb fled to Libya, where he continued his call and added to those two principles the questions on which he and his companions had differed with their teacher Abu Ubayda. His movement grew until another figure came from the East carrying a set of odd doctrines, Abdullah ibn Yazid al-Fazari, who added them to theirs. The Nukkar thus became a doctrinal group resting on a large stock of views, perhaps the most dangerous being: 1. that Allah's friendship and enmity change according to circumstances;"
+  },
+  {
+   "ar": "2 - لا تقوم الحجة فيما يسع حتى يجتمع المسلمون بأسرهم. - أسماء الله مخلوقة.",
+   "en": "2. that proof is not established in matters one may be excused for not knowing until all Muslims agree; and that the names of Allah are created."
+  },
+  {
+   "ar": "وقد بلغت مبادئهم نيفاً وعشرين مسألة ...",
+   "en": "Their tenets came to more than twenty questions."
+  },
+  {
+   "ar": "2 - الحسينية",
+   "en": "2. The Husayniyya"
+  },
+  {
+   "ar": "زعيمها أبو زياد أحمد بن الحسين الاطرابلسي، عاش في القرن الثالث، وتمتزج مقالاته مع مقالات فرقة أخرى تسمى «العميرية» زعيمها عيسى بن عمير يبدو أن أصلهما كان واحدًا ثم افترقتا فحسبت إحداهما على الإباضية ونسبت الثانية إلى المعتزلة. وقد كان لهذه الفرقة نشاط امتزج بنشاط النكار الفكري وربما تأيد بعضها ببعض في محاربة الإباضية. وقد ذكر كتاب المقالات لهذه الفرقة بضع عشر مقالة لعل أخطرها مايلي:",
+   "en": "Its leader was Abu Ziyad Ahmad ibn al-Husayn al-Atrabulusi, who lived in the third century. His views blend with those of another group called the Umayriyya, led by Isa ibn Umayr; it seems the two had one origin and then split, one being counted with the Ibadis and the other attributed to the Mu'tazila. This group's activity mixed with the intellectual activity of the Nukkar, and they may have supported each other in fighting the Ibadis. Writers on doctrines list a dozen or so views for this group, perhaps the most dangerous being:"
+  },
+  {
+   "ar": "1 - لا يشرك من أنكر ماسوى الله من نبي وكتاب ومعاد وجنة ونار. المتأولون المخطئون من أفراق الأمة مشركون.",
+   "en": "1. that whoever denies everything other than Allah, a prophet, a scripture, the return, Paradise and the Fire, is not an idolater; and that those of the community's groups who interpret wrongly are idolaters;"
+  },
+  {
+   "ar": "3 - يسع جهل محمد.",
+   "en": "3. that one may be excused for not knowing Muhammad."
+  },
+  {
+   "ar": "3 - السكاكية",
+   "en": "3. The Sakkakiyya"
+  },
+  {
+   "ar": "زعيمها عبدالله السكاك اللواتي، كان أبوه رجلا صالحا فأسلمه مؤدبا فحفظ القرآن العظيم وطلب العلم فنال منه فنونا. واحترف الصياغة فجمع مالا جما فأغراه ذلك على طلب الظهور فخالف المسلمين في مسائل قطعوا بها عذره وحكموا عليه وعلى أتباعه بالشرك. ولعل أخطر مقالاته هو مايلي:",
+   "en": "Its leader was Abdullah al-Sakkak al-Lawati. His father, a righteous man, sent him to a teacher, so he memorised the Quran and studied, gaining knowledge in several fields. He became a goldsmith and amassed great wealth, which tempted him to seek prominence. He differed with the Muslims on questions for which they held him without excuse, and they judged him and his followers to be idolaters. Perhaps his most dangerous views were:"
+  },
+  {
+   "ar": "-1 أنكر السنة والإجماع والقياس",
+   "en": "1. He rejected the Sunna, consensus and analogy."
+  },
+  {
+   "ar": "-2 الأذان وصلاة الجمعة بدعة.",
+   "en": "2. He held the call to prayer and the Friday prayer to be innovations."
+  },
+  {
+   "ar": "4 - النفاثية:",
+   "en": "4. The Naffathiyya"
+  },
+  {
+   "ar": "زعيم هذه الفرقة هو فرج بن نصر النفاثي، كان عالما واسع الاطلاع وكان ذكيا حاد الذكاء، درس على بعض الأئمة الرستميين في «تاهرت» وكان يمني النفس بالولاية على جبل نفوسه ولما سنحت له الفرصة حسب ظنه صرفت عنه الولاية إلى أحد زملائه ممن هم أقل منه ذكاء وعلما وكفاءة - فيما يرى - فسخط على الإمام أفلح، وجعل ينتقد سلوكه وشخصيته حتى أغضبه، فأرسل إليه يأمره بالكف عما يقول والتوبة منه وإلا ناله عقاب فرحل إلى المشرق وتلطف حتى وصل إلى بلاط الدولة العباسية، ولم يحقق شيئا من مطامعه فعاد وكف انتقاداته لشخص الإمام وسلوكه، أما آراؤه فلعل أهمها مايلي:",
+   "en": "Its leader was Faraj ibn Nasr al-Naffathi, a widely read and very sharp scholar who studied under some of the Rustamid imams in Tahert. He hoped to be made governor of Jabal Nafusa, and when, as he saw it, the chance came, the post went instead to a colleague less intelligent, learned and able than himself, in his view. He grew resentful of Imam Aflah and began criticising his conduct and character until he angered him. The imam sent word ordering him to stop and repent or face punishment, so he travelled to the East and worked his way to the Abbasid court, but achieved none of his ambitions, returned, and stopped criticising the imam personally. Perhaps his most important views were:"
+  },
+  {
+   "ar": "1 - إن ابن الأخ الشقيق أحق بالميراث من الأخ لأب.",
+   "en": "1. That a full brother's son has a stronger claim to inheritance than a paternal half-brother."
+  },
+  {
+   "ar": "2 - المضطر بالجوع لا يمض بيع ماله إذا باعه لأجل ذلك وعلى من شهد مضرته تنجيته.",
+   "en": "2. That a sale made by someone driven by hunger is not binding, and whoever witnesses his distress must rescue him."
+  },
+  {
+   "ar": "- أنكر الخطبة في الجمعة وقال إنها بدعة.",
+   "en": "3. He rejected the Friday sermon and called it an innovation."
+  },
+  {
+   "ar": "ه - الفرثية",
+   "en": "5. The Farthiyya"
+  },
+  {
+   "ar": "زعيم هذه الفرقة هو أبو سليمان بن يعقوب بن أفلح، عالم واسع الإطلاع يحب الظهور في فترة مزدهرة بالعلماء، أفتى في عدة مسائل بأقوال لم يقل بها أحد من الإباضية فجفاه علماء عصره وقسا عليه والده نفسه ولعل أهم مسائله هو ما يأتي:",
+   "en": "Its leader was Abu Sulayman ibn Ya'qub ibn Aflah, a widely read scholar who liked prominence, in an age rich in scholars. He gave rulings on several questions with views no Ibadi had held, so the scholars of his time shunned him and his own father was harsh with him. Perhaps his most important positions were:"
+  },
+  {
+   "ar": "1 - نجاسة فرث الحيوان المأكول لحمه وما طبخ فيه من طعام. 2 - تحريم أكل الجنين.",
+   "en": "1. That the stomach contents of an animal whose meat is eaten are impure, along with any food cooked with them. 2. That eating the foetus is forbidden."
+  },
+  {
+   "ar": "تحريم دم العروق ولو بعد غسل المذبح",
+   "en": "3. That the blood in the veins is forbidden even after the place of slaughter is washed."
+  },
+  {
+   "ar": "نجاسة عرق الجنب والحائض.",
+   "en": "4. That the sweat of a person in major ritual impurity, or of a menstruating woman, is impure."
+  },
+  {
+   "ar": "6 - الخلفية:",
+   "en": "6. The Khalafiyya"
+  },
+  {
+   "ar": "زعيمها هو «خلف بن أبي الخطاب المعافري، كان والده واليا لعبد الوهاب الرستمي على الجناح الغربي من ليبيا فتوفي فأسرع جماعات من الناس إليه وطلبوا منه أن يتولى مكان أبيه دون الرجوع إلى مركز الدولة فقبل وبدأ يتصرف ولما بلغ الخبر إلى الإمام رفض هذه الولاية وأمره باعتزال أمر الولاية وعين واليا غيره. فغضب لذلك ولم يستجب لأمر الإمام وأعلن استقلال ليبيا عن الجزائر وتابعه على رأيه عدد كبير من الناس واستمرت حركته فترة طويلة حتى تغلبت عليه الدولة المركزية فانتهى أمره، وليس لهذه الفرقة رأي أو مبدأ ما عدا قولهم بجواز انفصال ليبيا عن الجزائر في الحكم.",
+   "en": "Its leader was Khalaf ibn Abi al-Khattab al-Ma'afiri. His father had been Abd al-Wahhab al-Rustami's governor over western Libya. When his father died, groups of people hurried to him and asked him to take his father's place without referring to the capital. He agreed and began to act. When the news reached the imam, he refused this appointment, ordered him to step down and appointed another governor. Angered, Khalaf refused the imam's order and declared Libya independent of Algeria. Many people followed him, and his movement lasted a long time until the central state overcame him and it ended. This group has no view or tenet except that Libya may be governed separately from Algeria."
+  },
+  {
+   "ar": "هذه كل الفرق التي انشقت عن الإباضية فيما نعلم وبالتأمل في أوضاعها المختلفة يتضح لنا مايلي:",
+   "en": "These are all the groups that broke away from the Ibadis, as far as we know. Looking at their different situations, the following becomes clear:"
+  },
+  {
+   "ar": "النكار: فرقة من فرق المسلمين إمامها الحقيقي شعيب بن المعروف فهو الذي جعلها فرقة دينية لها مبادؤها وشعاراتها وهي وإن انشقت عن الإباضية بالفعل فى حركة سياسية محضة إلا أنها صارت فرقة مستقلة ينبغي أن تحسب ضمن الفرق الإسلامية العامة.",
+   "en": "1. The Nukkar are one of the Muslim groups. Their real leader was Shu'ayb ibn al-Ma'ruf, who made them a religious group with its own tenets and slogans. Though they did break away from the Ibadis in a purely political movement, they became an independent group that should be counted among the Islamic groups in general."
+  },
+  {
+   "ar": "2 - الحسينية والسكاكية: خرجتا عن الإسلام بإنكارهما للسنة والإجماع أو إنكارهما لوجوب الإيمان بالرسل والأنبياء والملائكة والجنة والنار ووجوب معرفة سيدنا محمد صلى الله عليه وسلم. وهاتان الفرقتان وإن نبت زعيماهما من أسر على المذهب الإباضي إلا إنهما قد خرجا عنه واشتطا في الخروج ولا نعلم لخروجهما سببا سياسيا. ولكن يلاحظ عنهما وعن النكار أيضا أنهما اعتنقوا بعض المقالات الشاذة التي بقيت تتأرجح بين طوائف المسلمين والتي يقول بها أو ببعضها بعض طلاب الزعامة أو حب الظهور هنا أو هناك، بل ربما يذهب إليها أولئك الأشخاص الذين يرفضون البقاء في مجتمعاتهم يبحثون عن أي شيء يتخذونه وسيلة للرفض وعلى هذا الأساس التقط شعيب وأبو زياد والسكاك ما وقع لهما منهما ثم كونوا فرقهم التي ظهرت ظهور الزوابع ثم اختفت فلم يبق لها أي أثر غير ما دونه خصومها عنها.",
+   "en": "2. The Husayniyya and the Sakkakiyya left Islam by rejecting the Sunna and consensus, or by denying that one must believe in the messengers, the prophets, the angels, Paradise and the Fire, and must know our master Muhammad, peace and blessings be upon him. Though their two leaders grew up in Ibadi families, they left the school and went far astray, and we know of no political reason for their leaving. It can be noted, though, that they, like the Nukkar, took up some odd views that kept drifting among the Muslim sects, views held in whole or part by seekers of leadership or prominence here and there, or by people who refuse to stay within their communities and look for anything to use as a means of rejection. On that basis Shu'ayb, Abu Ziyad and al-Sakkak picked up what came their way and formed their groups, which appeared like whirlwinds and then vanished, leaving no trace but what their opponents recorded about them."
+  },
+  {
+   "ar": "أما الخلفية: فليست فرقة دينية، وأقصى ما يقال فيها إنها فئة باغية على الإمامة الرستمية يرأسها زعيم سياسي وليس إماماً دينيا وقد انتهت تلك المجموعة أيضاً بانتهاء حركتها على مسرح الأحداث. لقد انتهت كل تلك الفرق التي قيل إنها انشقت عن الإباضية ولم يبق منها إلا ماسجل في كتب غيرها وبقيت الإباضية بكتبها وعلمائها تملأ حيزا واضحا بين المذاهب الإسلامية المعتدلة.",
+   "en": "As for the Khalafiyya, it is not a religious group; the most that can be said is that it was a faction in revolt against the Rustamid imamate, led by a political leader and not a religious imam, and it too ended when its movement left the stage. All the groups said to have broken away from the Ibadis have come to an end, leaving nothing but what is recorded in others' books, while the Ibadis, with their books and scholars, still fill a clear place among the moderate Islamic schools."
+  },
+  {
+   "ar": "وأحب أن يدرك القارئ الكريم أنه أثناء تلخيص مقالات الإباضية في جميع الجوانب التي عرضت لها، قد أهملت بعض الأقوال الشاذة الناتجة عن قصور في نظر متفقه جامد لا يرى أبعد من قدميه، أو كلمة نابية صدرت عن محنق أغضبه التعدي، أو دعوى عريضة انطلقت من منفعل أثاره التحدي، فرفضت تلك الكلمات أو المواقف الشاذة من الإباضية، وإن بقيت تذكر في مواقعها من أحداث التاريخ أو مجالات النقاش كشواهد على واقع جرت به الحياة في زمن من الأزمان، وهي على أحسن الفروض لاتزيد على آراء فردية تمثل وجهة نظر قائليها فقط، وهي على أسوأ الفروض لاتزيد عن حركة انفعال أو رد فعل ذهبت مع مسبباتها ثم طواها التاريخ فيما طوى وأمثالها في كل مذهب كثير.",
+   "en": "I would like the reader to know that in summarising the Ibadis' views on every subject I covered, I have left out some odd sayings: the product of a narrow-sighted jurist who sees no further than his feet, a harsh word from someone angered by aggression, or a sweeping claim from someone stirred up by a challenge. I have rejected those odd words and positions among the Ibadis, even if they are still mentioned in their place in historical events or debates as evidence of what happened at some time. At best they are no more than individual opinions representing only those who said them; at worst they are outbursts or reactions that passed with their causes and were folded away by history, and every school has many like them."
   }
  ]
 }

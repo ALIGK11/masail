@@ -2,35 +2,99 @@
  "part": "tarikh",
  "t": "أين يوجد الإباضية",
  "tEn": "Where the Ibadis Are Found",
- "sum": "البلاد التي يوجد فيها الإباضية أو كانوا فيها.",
- "sumEn": "The lands where Ibadis live today or once lived.",
+ "sum": "عُمان وزنجبار وليبيا وتونس والجزائر: أثر الإباضية العلمي والاقتصادي في كل منها.",
+ "sumEn": "Oman, Zanzibar, Libya, Tunisia and Algeria: the Ibadis' contribution to learning and economic life in each.",
  "pages": "",
  "see": [],
  "n": "02",
  "body": [
   {
-   "ar": "ويوجد الإباضية في:",
-   "en": "The Ibadis are found in:"
+   "ar": "وقد انحسر الإباضية من أكثر البلدان التي انتشروا فيها فلم يبقوا إلا في:",
+   "en": "The Ibadis have receded from most of the lands they once spread to, and remain only in:"
   },
   {
-   "ar": "عُمَان: وأغلب سكان عمان إلى الآن على المذهب الإباضي وقد تكونت لهم هناك دولة مستقلة عن دار الخلافة منذ العهد الأموي حتى الآن، تسير أحيانا على منهج الإمامة، وأحيانا على منهج الملكية ، وأحيانا تنقسم إلى دولتين:إمامية، وملكية.",
-   "en": "Oman: most of Oman's people still follow the Ibadi school. A state independent of the caliphate has existed there from Umayyad times until now, sometimes run as an imamate, sometimes as a monarchy, and sometimes split into two states, one an imamate and one a monarchy."
+   "ar": "1 - عمان: وأغلب سكان عمان الآن على المذهب الإباضي، وقد تكونت لهم هناك دولة مستقلة عن دار الخلافة منذ العهد الأموي حتى الآن، تسير أحيانا على منهج الإمامة، وأحيانا على منهج الملكية وأحياناً تنقسم إلى دولتين: إمامية، وملكية.",
+   "en": "1. Oman: most of Oman's people today follow the Ibadi school. A state independent of the caliphate has existed there from Umayyad times until now, sometimes run as an imamate, sometimes as a monarchy, and sometimes split into two states, one an imamate and one a monarchy."
   },
   {
-   "ar": "زنجبار:كان أغلب سكان زنجبار من الإباضية، وكانت لهم هناك دولة ملكية، كان لها نشاط جيد في نشر الثقافة الإسلامية.",
-   "en": "Zanzibar: most of Zanzibar's people were Ibadis, and they had a monarchy there that did fine work in spreading Islamic learning."
+   "ar": "وقد ازدهرت فيها الحركة العلمية ونبغ فيها أئمة عظام، وألفت فيها موسوعات علمية بلغت سبعين جزءا لاتزال تنتظر الأيدي التي تنفض عنها الغبار وتنشرها للناس.",
+   "en": "Learning flourished there and great imams rose to prominence. Scholarly encyclopedias of up to seventy volumes were written there, still waiting for hands to brush off the dust and publish them."
   },
   {
-   "ar": "ليبيا:كان أغلب سكان ليبيا على المذهب الإباضي ثم انحسر فلم يبق إلا في جبل نفوسة وزواره.",
-   "en": "Libya: most of Libya's people once followed the Ibadi school; it then receded until it remained only in Jabal Nafusa and Zuwara."
+   "ar": "وازدهرت فيها الحياة الاقتصادية وبنت أساطيل ضخمة للتجارة كانت تجوب المحيط الهندي على سواحل أفريقيا الشرقية وجنوب آسيا وتطور أسطولها التجاري إلى أسطول حربي عظيم استطاع أن يصد الهجمات الغربية الشرسة لاستغلال ثروة الشرق وأن يقف في قوة وحزم أمام التغلغل البرتغالي ثم في وجه الاستعمار الإنجليزي",
+   "en": "Economic life thrived. Oman built great trading fleets that sailed the Indian Ocean along the coasts of East Africa and South Asia, and its merchant fleet grew into a mighty navy that repelled fierce Western attempts to exploit the wealth of the East, standing firm against the Portuguese incursion and then against British colonialism."
   },
   {
-   "ar": "تونس:كان أغلب سكان الجنوب التونسي على المذهب الإباضي ثم انحسر فلم يبق إلا في جزيرة جربة.",
+   "ar": "2 زنجبار كان أغلب سكان زنجبار من الإباضية، وكانت لهم هناك دولة ملكية كان لها نشاط جيد في نشر الثقافة الإسلامية، وتولى بعض سلاطينها نشر بعض الكتب في الفقه والتفسير والحديث والتاريخ، وكان لأهل زنجبار أياد طويلة في نشر الإسلام في شرق ووسط وجنوب أفريقية بسبب العلاقات الاقتصادية الطيبة التي كانت تربطهم بتلك الجهات، وكانت سلطنة زنجبار تكون مع دولة عمان قوة رادعة لحماية الثغور الواقعة على ساحل المحيط الهندي.",
+   "en": "2. Zanzibar: most of Zanzibar's people were Ibadis, and they had a monarchy there that did fine work in spreading Islamic learning; some of its sultans published books in jurisprudence, Quranic commentary, hadith and history. The people of Zanzibar did much to spread Islam in East, Central and Southern Africa through their good trade ties with those regions, and the Sultanate of Zanzibar together with Oman formed a deterrent force protecting the ports on the Indian Ocean coast."
+  },
+  {
+   "ar": "وعندما قامت الثورة الشيوعية في تانجانيقا استطاعت أن تطيح بدولة زنجبار وأن تضمها إلى تانجانيقا تحت اسم تانزانيا. وشرد المسلمون والعرب وأتلفت مصادر الثقافة الإسلامية فأحرقت الكتب وقضي على العلماء.",
+   "en": "When the communist revolution broke out in Tanganyika, it overthrew the state of Zanzibar and joined it to Tanganyika under the name Tanzania. Muslims and Arabs were driven out, the sources of Islamic learning were destroyed, books were burned and scholars were killed."
+  },
+  {
+   "ar": "ليبيا: كان أغلب سكان ليبيا من المذهب الإباضي ثم انحسر فلم يبق إلا في جبل نفوسة وزوارة. قامت للإباضية في الجناح الغربي من ليبيا دول في فترات قصيرة متقطعة ما بين سنتي (135 - 155 هـ) تولاها ثلاثة أئمة نقلت عنهم أخبار جيدة في الاستقامة والنزاهة والعدل وإن كان قصر مدة كل واحد منهم في الحكم تحول دون التقويم الصحيح لما كان يمكن أن يقوم به لو طال به أمد الحكم.",
+   "en": "Libya: most of Libya's people once followed the Ibadi school; it then receded until it remained only in Jabal Nafusa and Zuwara. In western Libya the Ibadis established states for short, broken periods between 135 and 155 AH, led by three imams of whom good reports of integrity, honesty and justice have come down, though each one's short rule makes it hard to judge fairly what he might have done had he ruled longer."
+  },
+  {
+   "ar": "كان لإباضية ليبيا نشاط علمي واضح، لاسيما في الفترة الواقعة ما بين القرنين الثالث والعاشر. وقد اشتهر لهم عدد كبير من العلماء والأئمة تركوا عددا من المؤلفات القيمة، كما اشتهرت لهم مدارس عامرة بأنظمة تربوية رائعة، زودت بأقسام داخلية لإقامة الطلبة الغرباء تحت إشراف مربين ممتازين، وقد اهتموا أيضا بتعليم المرأة، وخصصوا لها مدارس ووفروا لها إقامة داخلية للغريبات منهن تحت إشراف مربيات قديرات. فنبغ منهن عالمات جليلات سجلت لهن آراء وأقوال في مسائل الشريعة. وكان بعضهن يشتركن في مناظرات مع كبار العلماء ويسجلن على بعضهم فوزاً واضحاً، وكان لبعضهن مواقف حازمة في قضايا خطيرة من شؤون السياسة والمجتمع.",
+   "en": "The Ibadis of Libya had a clear scholarly life, especially between the third and tenth centuries. Many of their scholars and imams became well known and left valuable works, and their schools were famous for excellent educational systems, with boarding sections for students from afar under fine teachers. They also cared for the education of women, setting up schools for them with boarding for those from afar under able women teachers. Distinguished women scholars emerged from them, whose opinions on questions of Sharia were recorded. Some took part in debates with leading scholars and clearly won against some of them, and some took firm stands on serious political and social matters."
+  },
+  {
+   "ar": "وكان لهم نشاط اقتصادي ملحوظ وتجارة متبادلة مع بعض البلدان الإفريقية مثل تشاد والسودان وغيرها مما كان سببا في إدخال الإسلام إلى بعض تلك البلدان أو توسيع نشره فيها، وتثبيت معتنقيه عليه.",
+   "en": "They also had notable economic activity and trade with African lands such as Chad and Sudan, which helped bring Islam to some of those lands, spread it further in others and keep its followers firm in it."
+  },
+  {
+   "ar": "تونس: كان أغلب سكان الجنوب التونسي على المذهب الإباضي ثم انحسر فلم يبق إلا في جزيرة جربة.",
    "en": "Tunisia: most of the people of southern Tunisia once followed the Ibadi school; it then receded until it remained only on the island of Djerba."
   },
   {
-   "ar": "الجزائر:كان أغلب سكان الجزائر على المذهب الإباضي، وقامت لهم هناك دولة فيما بين(160 - 296) للهجرة تعاقب عليها ستة أئمة متتابعين، واشتهرت باسم الدولة الرستمية، وقد شمل نفوذها بالإضافة إلى أغلب الجزائر الجنوب التونسي والجناح الغربي من ليبيا.",
-   "en": "Algeria: most of Algeria's people once followed the Ibadi school. They had a state there between 160 and 296 AH, ruled by six imams in succession and known as the Rustamid state. Besides most of Algeria, its rule covered southern Tunisia and the western part of Libya."
+   "ar": "كان للإباضية في تلك المنطقة نشاط علمي مزدهر، وفيه تكونت جمعيات علمية للتأليف وكانت أول جمعية تتكون من سبعة علماء تأسست في أوائل القرن الخامس اشتركت في تأليف موسوعة فقهية في خمسة وعشرين جزءا أطلق عليها إسم ديوان الأشياخ ويعتبر هذا الديوان من أهم المراجع في الفقه الإباضي، وهو لايزال محفوظا في المكتبات الخاصة وربما وجدت منه أجزاء في دار الكتب المصرية.",
+   "en": "The Ibadis of that region had a flourishing scholarly life, in which learned societies were formed to write books. The first, made up of seven scholars and founded early in the fifth century, wrote together a twenty-five-volume encyclopedia of jurisprudence called Diwan al-Ashyakh, the Elders' Compendium, one of the most important references in Ibadi law. It is still kept in private libraries, and parts of it may be found in the Egyptian National Library."
+  },
+  {
+   "ar": "وبعده تم تأليف ديوان العزابة، اشترك في تأليفه عشرة من العلماء أما مؤلفات الأفراد فكثيرة وكان اهتمام أصحاب هذه المنطقة بتاريخ الإباضية أكثر من اهتمام، غيرهم وكان لهم أيضاً نشاط تجاري يمتد إلى جميع الاتجاهات ولاسيما إلى «مالي، مما ساعد على نشر الإسلام وتعريف أهالي تلك المناطق به.",
+   "en": "After it came Diwan al-Azzaba, written by ten scholars, and works by individual authors are many. The people of this region cared more for Ibadi history than others did. They also traded in every direction, especially toward Mali, which helped spread Islam and make it known to the people of those lands."
+  },
+  {
+   "ar": "وفي العصر الأخير ولاسيما في عهد الاستعمار الفرنسي سيطر أهل جربة على التجارة في تونس وكانوا سدا منيعا دون التغلغل اليهودي في الاقتصاد التونسي مما أحنق عليهم اليهود وأنصارهم من المستعمرين.",
+   "en": "In recent times, especially under French colonial rule, the people of Djerba led trade in Tunisia and stood as a strong barrier against Jewish penetration of the Tunisian economy, which angered the Jews and their supporters among the colonisers against them."
+  },
+  {
+   "ar": "ولكن ذلك لم يكن مبعث فشل لهم بل مبعث صمود وتحد. ولقد كان لهم في خبرتهم وابتكارهم لأساليب جديدة وصبرهم وتضحيتهم ما كفل لهم النجاح، وأبقى الاقتصاد التونسي بأيدي التونسيين حتى انزاح كابوس الاستعمار وانقشعت سحب الصهيونية ولم يبق إلا أبناء تونس الأحرار الكرام.",
+   "en": "But this did not lead them to failure; it led them to resilience and defiance. Their experience, their new methods, their patience and sacrifice secured their success and kept the Tunisian economy in Tunisian hands, until the nightmare of colonialism lifted, the clouds of Zionism cleared, and only the free and noble sons of Tunisia remained."
+  },
+  {
+   "ar": "5 - الجزائر",
+   "en": "5. Algeria"
+  },
+  {
+   "ar": "كان أغلب سكان الجزائر على المذهب الإباضي وقامت لهم هناك دولة فيما بين (160 - 296) للهجرة، تعاقب عليها ستة أئمة متتابعين واشتهرت باسم الدولة الرستمية». وقد شمل نفوذها بالإضافة إلى أغلب الجزائر الجنوب التونسي والجناح الغربي من ليبيا.",
+   "en": "Most of Algeria's people once followed the Ibadi school. They had a state there between 160 and 296 AH, ruled by six imams in succession and known as the Rustamid state. Besides most of Algeria, its rule covered southern Tunisia and the western part of Libya."
+  },
+  {
+   "ar": "ولعل أخصر عبارة نصور بها تلك الدولة هي ما قاله الأستاذ يحيى بو عزيز في كتابه الموجز في تاريخ الجزائر، ص 92 قال: (ولقد كان نظام الحكم فى الإمارة شوريا يطبق أئمتها أحكام القرآن والسنة، وسعوا جهدهم لإصلاح الأوضاع، فانتشرت الثقافة العربية بشكل ملحوظ، كما راجت الأعمال التجارية والفلاحية والعمران وغدت مدينة تيهرت التي جددوا بناءها ووسعوا عمرانها، ملتقى القوافل التجارية، ووفود طلاب العلم). انتهى ..",
+   "en": "Perhaps the most concise description of that state is what Professor Yahya Bouaziz wrote in his Concise History of Algeria, p. 92: 'The system of government in the emirate was consultative. Its imams applied the rulings of the Quran and the Sunna and did their utmost to improve conditions. Arab culture spread markedly, trade, farming and building thrived, and the city of Tahert, which they rebuilt and enlarged, became a meeting point for trade caravans and for delegations of students.' End of quote."
+  },
+  {
+   "ar": "لقد حققت الدولة الرستمية في الفترة التي حكمت فيها كثيرا من الازدهار فنشرت العدل وأمنت السبل وكفلت الحريات وعممت التعليم وعمرت المساجد ودور العلم، واتسعت الأسواق وازدهرت التجارة ازدهارا كبيرا وعقدت اتفاقات اقتصادية وسياسية مع دول الجنوب، فانتشر الرخاء بين الناس، وأصبحت حياة النعيم ملحوظة على الجميع، ولكنها وقفت بحزم لمحاربة الرذيلة وما تجره حياة الرفاهية من مساوئ في الأخلاق وانحلال في السلوك.",
+   "en": "During its rule the Rustamid state achieved great prosperity. It spread justice, made the roads safe, guaranteed freedoms, made education general, built mosques and houses of learning; markets grew, trade boomed, and economic and political agreements were made with the states to the south. Prosperity spread among the people and comfort was plain to see in everyone's life, yet the state stood firm against vice and the moral decline and loose conduct that easy living brings."
+  },
+  {
+   "ar": "أما أئمتها فقد كانوا يتمتعون بقسط وافر من العلم مع ورع وتقوى، واشتغل أكثرهم بالتدريس واشتغل بعضهم بالتأليف",
+   "en": "Its imams had an ample share of learning together with piety and fear of Allah. Most of them taught, and some wrote books."
+  },
+  {
+   "ar": "وبعد سقوط الدولة الرستمية إلتجأ الإباضية إلى الواحات، وكان لهم في بعضها حضارة مزدهرة، ثم تعاونت عليهم ظروف قاسية مؤلمة بعضها من البشر، وبعضها من الطبيعة، فانحسروا إلى وارجلان ووادي ميزاب حيث حافظوا على نمط حضاري قل أن تجد له شبيها في مثيلها من الواحات، كما حافظوا على وضع شبه مستقل باستمرار، فقد اتفقوا مع ولاة العهد العثماني أن لا يدخلوا إلى بلادهم على أن يدفعوا لهم ضريبة محددة يحملونها هم أنفسهم إلى الدولة، ولا يدخل جباة الدولة إليهم، فلما جاءت فرنسا وتغلبت على المغرب الإسلامي استطاعوا أن يصلوا معها إلى نفس الوضع فاتفقوا معها على عقد حماية لا احتلال، واتفقوا معها على أن يدفعوا إليها نفس الضريبة التي كانوا يدفعونها إلى الأتراك ويحملونها هم أنفسهم إلى أقرب مركز لحكم فرنسا، على أن لا تدخل إلى بلادهم وأن لا تتدخل في شيء من شئونهم، وقد بقيت اتفاقية الحماية بينهم قائمة إلى قيام الثورة الجزائرية العامة رغم خرق فرنسا لبعض بنودها، فلما قامت الثورة توحدت الجزائر كلها تحت راية الجهاد، وهبت جميعا لمطاردة الاستعمار بكل أشكاله، وقد كلل جهادها بالنجاح وانتظمت جميع أطراف البلاد تحت نظام حكم واحد، هو النظام الذي اختاره الشعب الجزائري بجميع فئاته ليبني به مستقبله المشرق على أسس متينة من ماضيه المجيد.",
+   "en": "After the fall of the Rustamid state the Ibadis took refuge in the oases, where in some places they built a thriving civilisation. Then harsh and painful conditions, some from people and some from nature, combined against them, and they withdrew to Ouargla and the Mzab valley. There they kept a way of life rarely matched in similar oases and preserved a semi-independent status throughout. They agreed with the Ottoman governors that the Ottomans would not enter their towns, in return for a fixed tax the Ibadis would carry to the state themselves, with no state tax collectors coming to them. When France came and conquered the Islamic West, they reached the same arrangement with it: a treaty of protection, not occupation, under which they paid France the tax they had paid the Turks and carried it themselves to the nearest French post, on condition that France would not enter their towns or interfere in their affairs. The protection treaty stood until the general Algerian revolution, though France broke some of its terms. When the revolution came, all Algeria united under the banner of struggle and rose together to drive out colonialism in every form. Its struggle was crowned with success, and the whole country came under one system of government, chosen by the Algerian people in all its groups to build a bright future on the firm foundations of its glorious past."
+  },
+  {
+   "ar": "وقد كانت المناطق التي يسكنها الإباضية في الجزائر تعج بحركة علمية دائبة، وفي بعض واحاتها تم تنسيق النظام التربوي الدراسي الذي عرف بنظام العزابة» والذي تطور فيما بعد حتى أصبح نظامًا تربويا إداريا اجتماعيًا شاملا، ولايزال معمولا ببعض بنوده، أما ما يتعلق بالجوانب السياسية والقضائية فقد تولته الدولة بعد الاستقلال ونظام العزابة، عند نشأته في القرن الخامس يعتبر وثيقة تربوية لزمانها، ويكفي أنه اهتم بتوحيد الزي وملاحظة الفروق الفردية بين الطلاب والعناية بالمعوقين وإعداد الأقسام الداخلية للطلبة المغتربين تحت إشراف تربوي دقيق والقيام برحلات طلابية للتدريب العملي والتوجيه والتقويم، وأرجو أن لا يفهم القارئ أن هذا النظام بلغ من الكمال ما بلغته أنظمة اليوم، ولكنه يكفي أنه تنبه لكثير من شؤون التربية ومشاكلها في ذلك العصر المتقدم ووضع لها حلولا لا تختلف كثيراً عن الحلول التي يضعها اليوم علماء النفس والتربية.",
+   "en": "The areas where Ibadis live in Algeria buzzed with constant scholarly activity. In some of its oases the educational system known as the Azzaba system was organised, which later grew into a comprehensive educational, administrative and social system, some of whose rules are still followed; its political and judicial functions passed to the state after independence. When it began in the fifth century, the Azzaba system was an educational landmark for its time: it is enough that it saw to a uniform dress, attention to individual differences between students, care for the disabled, boarding sections for students from afar under close supervision, and student journeys for practical training, guidance and assessment. I do not want the reader to think the system reached the perfection of today's systems, but it is enough that, in so early an age, it noticed many questions and problems of education and found solutions not very different from those of today's psychologists and educators."
+  },
+  {
+   "ar": "يشاع عن وجود أتباع للمذهب الإباضي في بعض البلاد الإفريقية وكذلك في بعض البلاد الأوربية الشرقية، ولكن شيئا من ذلك لم يتأكد بصفة قطعية.",
+   "en": "It is said that there are followers of the Ibadi school in some African countries and in some countries of Eastern Europe, but none of this has been firmly confirmed."
   }
  ]
 }

@@ -1,128 +1,28 @@
 {
  "part": "makan",
- "t": "مكان الإباضية بين المذاهب الإسلامية",
- "tEn": "The Place of the Ibadis among the Islamic Schools",
- "sum": "خطوط عريضة: مصادر التشريع، والعقائد، والقدر، ومرتكب الكبيرة، والفقه، والسلوك، وخلاصة الكتاب.",
- "sumEn": "Broad lines: the sources of law, belief, divine decree, the major sinner, jurisprudence, conduct, and the book's conclusion.",
+ "t": "كيف نشأ المذهب",
+ "tEn": "How the School Arose",
+ "sum": "نشأة المذهب في مجلس جابر بن زيد، وتلاميذه، وتهمة الخارجية.",
+ "sumEn": "How the school grew out of Jabir ibn Zayd's circle, his students, and the charge of being Kharijites.",
  "pages": "",
  "see": [],
  "n": "09",
  "body": [
   {
-   "ar": "فإذا تركنا هذا الجانب خارجا عن البحث واتجهنا إلى الجانب الفكري والسلوكي، فإننا سوف نجد المذهب الإباضي مذهبا إسلاميا نشأ كما نشأ غيره من المذاهب الإسلامية بأئمته وعلمائه طبقات يأخذ بعضها عن بعض إلى اليوم، وقد بدأ جهوده العملية في خدمة الثقافة بالاتجاه الذي اختاره قبل أن تبدأ أكثر المذاهب الأخرى ودونت له مؤلفات في الحديث والفقه وقبل أن تبدأ بعض المذاهب التي وجدت لها مكانا فسيحا في الدراسة على المنهج الذي سارت عليه. وفي النقاط الآتية أستطيع أن أضع جملة من الخطوط العريضة التي يمكن أن يحدد القارئ الكريم بعد دراستها والتحقق منها موضع الإباضية بين المذاهب الإسلامية:",
-   "en": "If we set that side aside and turn to thought and conduct, we find the Ibadi school to be an Islamic school that arose as the others did, with its imams and scholars in generations, each learning from the one before, down to today. It began its practical work in the service of learning, in the direction it chose, before most other schools began, and works in hadith and jurisprudence were written for it before some schools that later found wide room for study along their own lines had even started. In the following points I set out some broad lines from which the reader, after studying and checking them, can determine the place of the Ibadis among the Islamic schools:"
+   "ar": "نشأ المذهب الإباضي في فترة متقدمة بالنسبة إلى غيره من المذاهب الإسلامية. هذا من حيث التاريخ، أما الطريقة التي نشأ بها فهي لا تختلف عن غيرها من طرق نشأة بقية المذاهب إمام من أئمة المسلمين(وبالنسبة إلى الإباضية هو أحد كبار التابعين)يجتمع عليه عدد من طلاب العلم، يلتزمون مجلسه ويأخذون عنه ثم يتفرقون بعد التحصيل في البلاد، فيقف المتفوقون منهم موقف أستاذهم، يتخذ لنفس أسلوبه في السلوك والتدريس، وينقل عنه طلابه روايته ورأيه، ثم تنتقل العملية مع الأجيال وكل جيل ينقل عن الجيل السابق ما حفظه من آثار وأراء تكتسب مع مضي الزمن شيئا من الاحترام يبلغ درجة التقديس أحياناً وتزداد هذه الصورة وتكبر مع الأيام.",
+   "en": "The Ibadi school arose earlier than the other Islamic schools; that is its place in history. The way it arose, though, is no different from how the others did. An imam of the Muslims (for the Ibadis, one of the senior Successors) gathers students who keep to his circle and learn from him, then spread through the lands once their study is done. The most gifted of them take their teacher's place and follow his manner of conduct and teaching, and their own students pass on his narrations and opinions. The process continues down the generations, each passing on what it preserved of reports and opinions, which over time gain a respect that sometimes reaches reverence, a picture that only grows with the years."
   },
   {
-   "ar": "1. يرى الإباضية أن المصدر الأساسي للدين الإسلامي في عقائده وعباداته ومعاملاته وأخلاقه إنما هو القرآن الكريم وأن من أنكر شيئا منه:سورة أو آية أو حرفا فهو مشرك أو مرتد.",
-   "en": "1. The Ibadis hold that the fundamental source of Islam, in its beliefs, worship, dealings and morals, is the Noble Quran, and that whoever denies any of it, a chapter, a verse or a letter, is an idolater or an apostate."
+   "ar": "هذه الصورة هي الصورة التقريبية التي نشأت عنها جميع المذاهب، وأن اختلفت أزمنة الأئمة فمنهم من كان من الرعيل الأول من التابعين، ومنهم من كان من تابعي التابعين، ومنهم من كان في الدرجة الثالثة، ومنهم من كان أبعد من ذلك بكثير كابن تيميه وكمحمد بن عبد الوهاب.",
+   "en": "This is roughly how every school arose, though their imams lived at different times: some among the first generation of Successors, some among the Successors' successors, some in the third generation, and some much later still, such as Ibn Taymiyya and Muhammad ibn Abd al-Wahhab."
   },
   {
-   "ar": "2. ويرى أن المصدر الثاني للدين الإسلامي إنما هو السنة الصحيحة وهي على درجات المتواتر منها قطعي الدلالة يفيد العلم ويوجب العمل ومنكره كالمنكر للقرآن والمشهور من السنة أو المستفيض هو أضعف من المتواتر وأقوى من الأحادي وهو يوجب العمل واختلفوا هل حجته قطعية أم ظنية على قولين. والأحادي من السنة ظني الدلالة يوجب العمل والمرسل وإن كان أضعف من الأحادي إلا أنه يوجب العمل إذا كان لصحابي أو تابعي.",
-   "en": "2. The second source of Islam is the authentic Sunna, which comes in degrees. Mass-transmitted (mutawatir) Sunna is definitive, yields knowledge and requires action, and denying it is like denying the Quran. Well-known (mashhur or mustafid) Sunna is weaker than mass-transmitted and stronger than solitary; it requires action, and they hold two views on whether its proof is definitive or probable. Solitary (ahad) Sunna is probable and requires action. A hadith with a missing link (mursal), though weaker than a solitary one, still requires action if it comes from a Companion or a Successor."
+   "ar": "وبالنسبة إلى الإباضية فقد كان يحضر مجلس جابر بن زيد عدد من الطلاب الأذكياء، منهم من يأخذ عنه وعن غيره، كقتاده، وأيوب، وابن دينار، وحيان الأعرج، وأبي المنذر تميم بن حويص، ومنهم من يأخذ عنه أكثر مما يأخذ عن غيره أو يكاد يختص بمجلسه، كأبي عبيدة مسلم، وضمام، وأبي نوح الدهان، والربيع بن حبيب، وعبد الله بن إباض ومن هؤلاء الطلاب من كان يشتغل أثناء التحصيل وبعد التحصيل بالشؤون العامة ومنهم من اشتغل بالمسائل السياسية ومطارحاتها مع حكام الدولة الأموية في ميدان الكلمة دون استعمال السيف كعبد الله ابن إباض ومنهم من جلس للتدريس وأخذ مكان الإمامة كأبي عبيدة وأبي نوح صالح الدهان، وقام بنفس الدور وتخصص فيه ولما كانت هذه الحركة في عنفوان بناء الدولة الأموية وكانت سيوفها مسلطة على جميع الأئمة والعلماء خوفا منهم أن يجهروا بالإنكار عليها، أو يدعوا الناس إلى الخروج عنها وكان جابر في مجالسه كزملائه الحسن وسعيد وغيرهم من كبار التابعين غير راضين عن الوضع وكثيرا ما يتناولونه بالنقد. فكانت السلطات بدورها تراقبهم هم وتلاميذهم في يقظة وحذر وشدة، وتضيق عليهم الخناق، وتحاول بكل وسيلة أن لا تسمح لنقدهم أن يتسرب إلى الناس وقد احتاطت لذلك من بداية الأمر فنسبتهم إلى التطرف واعتبرتهم ضمن الخوارج. وكانت تهمة الخارجية-تشبه ما يسمى اليوم بالعمالة أو بالخيانة-عملية ليس لها ضوابط توجه بسهولة إلى كل من يراد التخلص منه أو الانتقام منه أو إيقاف نشاطه وتستغل عند اللزوم.",
+   "en": "As for the Ibadis, a number of bright students attended the circle of Jabir ibn Zayd. Some learned from him and from others, such as Qatada, Ayyub, Ibn Dinar, Hayyan al-A'raj and Abu al-Mundhir Tamim ibn Huways. Others learned from him more than from anyone else, or kept almost entirely to his circle, such as Abu Ubayda Muslim, Dumam, Abu Nuh al-Dahhan, al-Rabi' ibn Habib and Abdullah ibn Ibad. Some of these students busied themselves, during and after their studies, with public affairs: some with political questions and debates with the Umayyad rulers, using words and not the sword, like Abdullah ibn Ibad; others sat to teach and took the place of imam, like Abu Ubayda and Abu Nuh Salih al-Dahhan. This was when the Umayyad state was at the height of its building, its swords drawn over every imam and scholar for fear they would speak out against it or call people to rise. Jabir, like his colleagues al-Hasan, Sa'id and other senior Successors, was not content with the situation and often criticised it. So the authorities watched them and their students closely and harshly, tightened the noose around them, and did all they could to stop their criticism reaching the people. From the start they guarded against it by branding them extremists and counting them among the Kharijites. The charge of being a Kharijite, much like what is called today being an agent or a traitor, had no limits: it was easily aimed at anyone they wanted to be rid of, take revenge on or silence, and used whenever needed."
   },
   {
-   "ar": "3. ويرون أن المصدر الثالث هو الإجماع إذا استوفى الشروط المعروفة عند الأصوليين والخروج منه فسق وحجيته قطعية ويرون أنه وقع إجماع بقسميه القولي والسكوتي وأنه من الممكن أن يقع في كل عصر وينقل إلى الناس بالشروط المعتبرة.",
-   "en": "3. The third source is consensus, when it meets the conditions known to legal theorists. Departing from it is sinful and its authority is definitive. They hold that consensus has occurred in both its forms, explicit and tacit, and that it can occur in any age and be conveyed to people under the recognised conditions."
-  },
-  {
-   "ar": "4. ويرون أن المصدر الرابع هو القياس على الأسس المعروفة في كتب الأصول.",
-   "en": "4. The fourth source is analogy, on the bases known from the books of legal theory."
-  },
-  {
-   "ar": "5. ويرون أن المصدر الخامس هو الاستدلال بأنواعه المختلفة ويهتمون بالمصالح المرسلة اهتماما خاصا وربما يكون الإباضية-بالنسبة إلى اعتبار المصالح المرسلة-في الدرجة الثانية بعد المالكية.",
-   "en": "5. The fifth source is inference in its various forms. They give special attention to unrestricted public interest, and in weighing it the Ibadis may come second only to the Malikis."
-  },
-  {
-   "ar": "العقائد",
-   "en": "Belief"
-  },
-  {
-   "ar": "يرى الإباضية أن الإنسان لا يكون مسلما إلا إذا أقرَّ بالجمل الثلاث فشهد أن لا إله إلا الله وحده لا شريك له وأن محمداً عبده ورسوله وأن ما جاء به حق من عند الله وما تدل عليه هذه الجمل الثلاث من التفصيلات.",
-   "en": "The Ibadis hold that a person is not a Muslim until he affirms the three statements, bearing witness that there is no god but Allah alone without partner, that Muhammad is His servant and Messenger, and that what he brought is the truth from Allah, together with all the details these three statements imply."
-  },
-  {
-   "ar": "وأساس عقيدتهم في الخالق تبارك وتعالى هو التنزيه المطلق فلا يشبهه ولا يشبه شيئا من الخلق وما جاء في القرآن الكريم أو في السنة النبوية المطهرة مما يوهم التشبيه فإنه يؤول بما يفيد المعنى ولا يؤدي إلى التشبيه ويبتعدون كل البعد عن وصفه تعالى بما يوهم التشبيه ويثبتون له الأسماء الحسنى والصفات العليا كما أثبتها لنفسه.",
-   "en": "The foundation of their belief about the Creator is absolute transcendence: nothing in creation resembles Him and He resembles nothing in it. Whatever in the Quran or the pure Sunna might suggest likeness is interpreted in a way that conveys the meaning without leading to likeness. They keep far from describing Allah in any way that suggests likeness, and they affirm for Him the most beautiful names and the highest attributes, as He affirmed them for Himself."
-  },
-  {
-   "ar": "القدر",
-   "en": "Divine decree"
-  },
-  {
-   "ar": "يقولون أن الإيمان لا يتم حتى يؤمن المسلم بالقدر خيره وشره أنه من الله تبارك وتعالى وأن أفعال الإنسان خلق من الله واكتساب من الإنسان ويبتعدون عن رأي المجبِّرة كما يبتعدون عن رأي من يقول بأن الإنسان يخلق أفعاله.",
-   "en": "They say faith is not complete until a Muslim believes that the decree, its good and its bad, is from Allah, and that a person's acts are created by Allah and acquired by the person. They keep away from the view of the determinists, just as they keep away from the view that a person creates his own acts."
-  },
-  {
-   "ar": "مرتكب الكبيرة",
-   "en": "The one who commits a major sin"
-  },
-  {
-   "ar": "يرون في مرتكب الكبيرة رأي الحسن البصري وجابر بن زيد وغيرهما لا يحكمون عليه بالشرك كما يقال عن الخوارج وإنما يقولون هو منافق ولا يمكن لمرتكب الكبيرة في حال معصيته وإصراره عليها أن يدخل الجنة إذا لم يتب ولعل أعنف الخصومات إنما قامت بين الإباضية والخوارج في هذا الموضوع منذ أثارها نافع بن الأزرق حسبما تقوله مصادر التاريخ.",
-   "en": "On the one who commits a major sin, they hold the view of al-Hasan al-Basri, Jabir ibn Zayd and others. They do not judge him an idolater, as is said of the Kharijites; they say he is a hypocrite, and that he cannot enter Paradise while persisting in his sin without repenting. Perhaps the fiercest disputes between the Ibadis and the Kharijites were over this very question, ever since Nafi' ibn al-Azraq raised it, as the historical sources say."
-  },
-  {
-   "ar": "الفقه",
-   "en": "Jurisprudence"
-  },
-  {
-   "ar": "مكان الإباضية في هذا الباب ربما كان في الشريحة التي تقع بين أهل الظاهر والحنابلة من جهة والحنفية من جهة أخرى ورغم أن المذهب الإباضي نشأ في العراق إلا أنه لم يذهب مع الرأي إلى المذهب الذي بلغه الحنفية والمعتزلة ويكفي لإيضاح هذه النقطة أن يعرف القارئ الكريم أن الفقه الإباضي يعتمد من حيث الأدلة بعد القرآن الكريم في مجال السنة على المتواتر والمشهور أو المستفيض وعلى الآحادي وعلى مرسل الصحابة والتابعين وإذا تعارض الحديث والقياس رجح جانب الحديث ولو كان أحاديا أو مرسلا للطبقة السابقة، ولا يرد الحديث الآحادي إذا صادمه دليل قطعي. ويقولون بالقياس والاستصحاب والمصلحة المرسلة على التفاصيل والمناقشات الطويلة المعروفة في كتب أصول الفقه.",
-   "en": "In this field the Ibadis' place is perhaps in the band between the Zahiris and Hanbalis on one side and the Hanafis on the other. Although the Ibadi school arose in Iraq, it did not go as far with opinion as the Hanafis and Mu'tazilis did. To make this clear, the reader need only know that, after the Quran, Ibadi jurisprudence relies in the Sunna on mass-transmitted, well-known and solitary hadiths and on the mursal reports of Companions and Successors. When a hadith conflicts with analogy, the hadith is preferred, even if it is solitary or mursal from the earlier generation, and a solitary hadith is not rejected unless definitive proof contradicts it. They accept analogy, the presumption of continuity and public interest, with the details and long discussions known from the books of legal theory."
-  },
-  {
-   "ar": "السلوك",
-   "en": "Conduct"
-  },
-  {
-   "ar": "يتمسك الإباضية بجميع أنواع السلوك والأخلاق التي أمر بها الإسلام ومن مظاهر ذلك:",
-   "en": "The Ibadis hold to every kind of conduct and morals Islam commands. Some signs of this:"
-  },
-  {
-   "ar": "1. يرون أن الأمر بالمعروف والنهي عن المنكر واجب في الحدود التي بينها الحديث الشريف.",
-   "en": "1. They hold that enjoining good and forbidding evil is obligatory within the limits the noble hadith has set out."
-  },
-  {
-   "ar": "2. يرون أن محبة المسلمين في الله من أجلِّ طاعتهم وبغض العصاة والكافرين من أجل معصيتهم واجب على كل مسلم وأن هذه المحبة يجب أن تتوجه إلى جميع أولياء الله في جميع الأزمنة والأماكن على الإجمال وأن يقصد إلى من ثبتت ولايتهم لله بالاسم أو بالصفة ممن مضى وأن يتعامل مع الحاضرين ممن يعرفهم على هذا الأساس كما يجب أن يبرأ من الكافرين والعصاة في جميع الأزمنة والأمكنة هكذا على الإجمال، وأن يقصد ببراءته من عُرف بالاسم أو بالصفة وأن يتعامل مع الحاضرين ممن يعرفهم على هذا الأساس أما من عرفهم في زمانه ولم يعرف أحوالهم من الطاعة والمعصية فيجب عليه أن يقف فيهم لا يتولاهم ولا يبرأ منهم حتى يعرفهم بيقين لأن الولاية والبراءة لا تلزم إلا باليقين كالمعرفة الشخصية أو شهادة العدلين ولا تبطل إلا بيقين.",
-   "en": "2. They hold that loving Muslims for Allah's sake because of their obedience, and disliking the sinful and the unbelievers because of their disobedience, is a duty of every Muslim. This love must extend in general to all of Allah's friends in every time and place, and in particular to those of the past whose friendship with Allah is established by name or description, and one deals with the people one knows today on the same basis. Likewise one must dissociate in general from unbelievers and sinners in every time and place, in particular from those known by name or description, and deal with the people one knows today on that basis. As for people of one's own time whose obedience or disobedience one does not know, one must suspend judgement about them, neither befriending nor dissociating, until one knows them with certainty, because loyalty and dissociation are binding only with certainty, such as personal knowledge or the testimony of two upright witnesses, and are cancelled only with certainty."
-  },
-  {
-   "ar": "3. يرون أن جميع المسلمين يتساوون في الحقوق والواجبات ما عدا شيئا واحداً وهو الدعاء بخير الجنة وما يتعلق به فإنه حق خاص للمتولي أي المسلم الموفِّي بدينه الذي يستحق الولاية بسبب طاعته أما الدعاء بخير الدنيا وكذلك بما يحول الإنسان من خير الدنيا إلى خير الآخرة كقول الإنسان تعرف أنه منحرف عن الإستقامة رزقك الله توبة نصوحا، أو هداك الله أو رزقت الصحة والعافية أو رقاك في مراتب الوظيفة فإن هذا كله حق جائز لكل أحد من المسلمين تقاة وعصاة.",
-   "en": "3. They hold that all Muslims are equal in rights and duties except in one thing: praying for the good of Paradise and what relates to it, which belongs to the one in walaya, the Muslim who fulfils his religion and deserves loyalty for his obedience. Praying for worldly good, or for what turns a person from worldly good toward the good of the Hereafter, such as saying to someone you know has strayed, 'May Allah grant you sincere repentance', 'May Allah guide you', 'May you be given health and well-being' or 'May He raise you in your career', is permitted for every Muslim, pious or sinful."
-  },
-  {
-   "ar": "4. عندما تكون الأجهزة الحاكمة جائرة غير متمسكة بأحكام الشريعة يجوز للمسلمين البقاء تحت حكمها والخروج عنها وإذا بقوا تحت حكمها فإنه تجب عليهم الطاعة في غير معصية الله وإذا كانت تنفذ أحكامها على مقتضى مذهب مخالف لهم فإن أحكامها نافذة عليهم بما يترتب عليها من حقوق وواجبات، مادامت تلك الأحكام مطابقة لمذهب إسلامي. وأقرب مثال لذلك أن الإباضية يغلبون جانب الأب في الحضانة على جانب الأم فيرون أن الجدة للأب أولى بالحضانة من الجدة للأم وأكثر المذاهب الأخرى ترى العكس فإن كانت تحكم وفق مذهب يرجح جانب الأم فإن على أتباع المذهب الإباضي الخاضعين لتلك الدولة أن ينفذوا هذا الحكم بما يترتب عليه ولا حرج عليهم وكذلك يرى الإباضية أن الجد يمنع الأخوة من الميراث وبعض المذاهب الأخرى ترى أن يقتسموا معه، فإذا كانت الدولة تحكم على مذهب الرأي الأخير فإن على الإباضية أن يقبلوا بهذا الحكم وأن ينفذوه ولا حرج عليهم.",
-   "en": "4. When the ruling authorities are unjust and do not hold to the Sharia, Muslims may stay under their rule or leave it. If they stay, they must obey in everything except disobedience to Allah. If the state applies its rulings according to a school different from theirs, its rulings bind them, with the rights and duties that follow, as long as those rulings agree with an Islamic school. The nearest example: the Ibadis give the father's side priority in custody, so they see the paternal grandmother as more entitled to custody than the maternal grandmother, while most other schools hold the opposite. If the state rules by a school that favours the mother's side, the Ibadis under it must carry out that ruling, and there is no blame on them. Likewise, the Ibadis hold that a grandfather excludes brothers from inheritance, while some other schools hold that they share with him; if the state rules by the latter view, the Ibadis must accept and carry it out, and there is no blame on them."
-  },
-  {
-   "ar": "أحسب أن هذه الخطوط العريضة كافية لمعرفة مكان الإباضية بين المذاهب الإسلامية، فهو على كل حال لم يتطرف في موضوع الأدلة الشرعية فيعتبر كل أثر مهما ضعف حجة ولم يتطرف إلى الجانب الآخر فيرد السنة بالقياس.",
-   "en": "I think these broad lines are enough to know the place of the Ibadis among the Islamic schools. In any case, the school did not go to an extreme on legal evidence, treating every report as proof however weak, nor to the opposite extreme of rejecting the Sunna in favour of analogy."
-  },
-  {
-   "ar": "وهو لم يتطرف في موضوع الإجماع فيعتبر الاتفاق الضيق في حدود المذهب أو حدود المكان-كوطن معين أو الحرمين أو المدينة-حجة ولم يتطرف إلى الجانب الثاني فينفي حجية الإجماع أو إمكانه، أو إثباته أو وقوعه وسلم بوقوعه بكلا قسميه القولي والسكوتي في عهد الصحابة مع احتمال وقوعه في كل عصر إلى قيام الساعة. ورأى أن الإجماع المحدود في نطاق مذهب معين أو بلد هو حجة ظنية على المجمعين وليس له قوة الإجماع وينبغي أن يجهل اسم اتفاق لا اسم الإجماع.",
-   "en": "Nor did it go to an extreme on consensus, treating a narrow agreement within one school or one place, a particular country, the two Holy Sanctuaries or Medina, as proof; nor to the other extreme of denying that consensus is authoritative, possible, provable or has ever occurred. It accepts that consensus occurred in both forms, explicit and tacit, in the time of the Companions, and that it may occur in any age until the Hour. It holds that agreement limited to one school or one country is probable proof only for those who agreed, without the force of consensus, and should be called agreement, not consensus."
-  },
-  {
-   "ar": "وهو لم يتطرف في موضوع القياس فيمنع اعتباره دليلا شرعيا إذا استوفى شروطه ولم يتطرف إلى الجانب الآخر فيرد به النص.",
-   "en": "Nor did it go to an extreme on analogy, refusing to accept it as legal proof when it meets its conditions, nor to the other extreme of using it to reject a text."
-  },
-  {
-   "ar": "وقَبِل الاستدلال بالاستصحاب والمصالح المرسلة ولم يتطرف في موضوع العقيدة إلى جانب فيقع في التشبيه ولا إلى الجانب الثاني فيقع في نفي ما أثبت الله تبارك وتعالى لنفسه أو أثبته له رسوله صلى الله عليه وسلم.",
-   "en": "It accepted inference through the presumption of continuity and public interest. In belief it did not go to one extreme and fall into likening Allah to creation, nor to the other and fall into denying what Allah affirmed for Himself or His Messenger affirmed for Him."
-  },
-  {
-   "ar": "ولم يتطرف في موضوع القدر فيميل إلى جانب السلبية حتى يقول أن الإنسان مجبر على أعماله وهو كالميت بين يدي الغاسل أو يميل إلى جانب الإيجاب حتى يزعم أن الإنسان يخلق أفعاله ولم يتطرف في موضوع مرتكب الكبيرة فيوافق من يحكم عليه بالشرك ولم يقف موقف المرجئة الذين يفتحون أبواب الجنة للعصاة كأنها فندق يملكون هم مفاتحه على مبدأ(لا تضر مع الإيمان معصية).",
-   "en": "On divine decree it did not lean toward passivity, saying a person is compelled in his deeds like a corpse in the hands of the one who washes it, nor toward the opposite, claiming a person creates his own acts. On the major sinner it did not side with those who judge him an idolater, nor take the stand of the Murji'a, who open the gates of Paradise to sinners as if it were a hotel whose keys they hold, on the principle that 'no sin harms where there is faith'."
-  },
-  {
-   "ar": "والآن وقد عرف القارئ الكريم الأسس التي بنى عليها المذهب الإباضي أو الاتجاهات التي يتجهها والسلوك الذي يسير به يستطيع أن يقرر له حيزا واسعا أو ضيقا بين المذاهب الإسلامية. وأن يبعد عن نفسه تلك الصورة القاتمة البشعة التي تعاون على وضعها ظروف مختلفة من السياسة والتعصب وسوء الفهم.",
-   "en": "Now that the reader knows the foundations on which the Ibadi school is built, the directions it takes and the conduct it follows, he can give it a wide or a narrow place among the Islamic schools, and put out of his mind the dark and ugly picture that politics, fanaticism and misunderstanding have together painted."
-  },
-  {
-   "ar": "علي يحيى معمر",
-   "en": "Ali Yahya Muammar"
-  },
-  {
-   "ar": "12/8/1979م",
-   "en": "12 August 1979"
+   "ar": "ولذلك فلم يسلم منها الإمام جابر بن زيد كما لم يسلم منها الإمام مالك بن أنس، وكان الغرض من إشاعة هذه التهمة هو إشعارهم بأنهم تحت المراقبة وأن تبرير أي موقف يتخذ معهم من السلطات هو موجود في أذهان الناس ولا يحتاج إلا إلى تأكيد عملي من أجهزة الحكم.",
+   "en": "That is why even Imam Jabir ibn Zayd did not escape it, just as Imam Malik ibn Anas did not. The aim of spreading this charge was to let them know they were being watched, and that any action the authorities took against them was already justified in people's minds, needing only to be carried out by the machinery of government."
   }
  ]
 }
