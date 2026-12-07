@@ -226,6 +226,7 @@ ${ldTag(ld)}</head>
 </header>
 <nav class="secs scroll" aria-label="${ui.sections}">${nav}</nav>
 <main id="main">
+${L.code !== 'ar' ? `<p class="trnote">${esc(trU(L).banner)}</p>` : ''}
 ${body}
 </main>
 <footer class="foot">
@@ -447,7 +448,7 @@ function videosIndex(L) {
 }
 
 // ---------- الكتب والدروس ----------
-const T = (L, o, k) => L.code === 'ar' ? o[k] : o[k + L.sfx];
+const T = (L, o, k) => L.code === 'ar' ? o[k] : (o[k + L.sfx] || o[k + 'En'] || o[k]);
 const bT = (L, b) => T(L, b, 'title');
 const lT = (L, l) => T(L, l, 't');
 const lS = (L, l) => T(L, l, 'sum');
@@ -457,8 +458,18 @@ const lessonLangs = l => ALL.filter(c => hasLang(LANGS[c], l));
 const lNum = (L, l) => `${L.ui.lesson} ${L.num(+l.n)}`;
 const bUrl = b => `kitab/${b.slug}/`;
 const lUrl = (b, l) => `kitab/${b.slug}/${l.n}/`;
-const bookCard = (L, pre, b) => `<a class="artcard" href="${link(pre, L.base + bUrl(b))}">
-  <small>${L.mini ? L.ui.book : L.code === 'ar' ? 'كتاب' : 'Book'}</small><b${bidi(bT(L, b), L)}>${esc(bT(L, b))}</b><span>${esc(T(L, b, 'author'))}</span><em>${L.mini ? L.ui.read : L.ui.read.replace(/المقالة|article/, L.code === 'ar' ? 'الكتاب' : 'book')} ${L.dir === 'rtl' ? '←' : '→'}</em></a>`;
+const TRN = {
+  en: { banner: 'Translated from Arabic. The Arabic original is the authoritative text.', tr: 'Translated', not: 'Not yet translated into this language', to: 'Available in' },
+  ur: { banner: 'یہ عربی سے ترجمہ ہے۔ معتبر متن عربی اصل ہے۔', tr: 'ترجمہ شدہ', not: 'ابھی اس زبان میں ترجمہ نہیں ہوا', to: 'دستیاب زبانیں' },
+  fr: { banner: "Traduit de l'arabe. Le texte arabe original fait foi.", tr: 'Traduit', not: "Pas encore traduit dans cette langue", to: 'Disponible en' },
+  sw: { banner: 'Imetafsiriwa kutoka Kiarabu. Maandishi asilia ya Kiarabu ndiyo yenye mamlaka.', tr: 'Imetafsiriwa', not: 'Bado haijatafsiriwa kwa lugha hii', to: 'Inapatikana kwa' },
+  ar: { tr: 'مترجم', not: 'غير مترجم بعد', to: 'مترجم إلى' } };
+const trU = L => TRN[L.code] || TRN.en;
+const bookBadge = (L, b) => { const ls = bookLangs(b).filter(c => c !== 'ar'); const has = bookLangs(b).includes(L.code);
+  if (L.mini && !has) return `<span class="trbadge off">${esc(trU(L).not)}</span>`;
+  return ls.length ? `<span class="trbadge">${esc(trU(L).to)}: ${ls.map(c => esc(LANGS[c].name)).join(' · ')}</span>` : `<span class="trbadge off">${esc(trU(LANGS.ar).not)}</span>`; };
+const bookCard = (L, pre, b) => `<a class="artcard" href="${link(pre, (L.mini && !bookLangs(b).includes(L.code) ? 'en/' : L.base) + bUrl(b))}">
+  <small>${L.mini ? L.ui.book : L.code === 'ar' ? 'كتاب' : 'Book'}</small><b${bidi(bT(L, b), L)}>${esc(bT(L, b))}</b><span>${esc(T(L, b, 'author'))}</span>${bookBadge(L, b)}<em>${L.mini ? L.ui.read : L.ui.read.replace(/المقالة|article/, L.code === 'ar' ? 'الكتاب' : 'book')} ${L.dir === 'rtl' ? '←' : '→'}</em></a>`;
 const lRow = (L, pre, b, l) => `<li><a class="qrow" href="${link(pre, L.base + lUrl(b, l))}"><span class="num">${L.num(+l.n)}</span><span class="qt"><b>${esc(lT(L, l))}</b><small>${esc(lS(L, l))}</small></span></a></li>`;
 function booksIndex(L) {
   const pre = L.base ? '../../' : '../';
@@ -481,7 +492,7 @@ function bookPage(L, b) {
   }).join('\n');
   const body = `<article class="maqala kitab">
   <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · <a href="${link(pre, L.base + 'kutub/')}">${L.ui.books}</a></p>
-  <header class="arthead"><small>${L.ui.author}: ${esc(T(L, b, 'author'))}</small><h1>${esc(bT(L, b))}</h1>${L.code !== 'ar' ? `<p class="ar" lang="ar" dir="rtl">${esc(b.title)}</p>` : `<p class="en" lang="en" dir="ltr">${esc(b.titleEn)}</p>`}</header>
+  <header class="arthead"><small>${L.ui.author}: ${esc(T(L, b, 'author'))}</small><h1>${esc(bT(L, b))}</h1>${bookBadge(L, b)}${L.code !== 'ar' ? `<p class="ar" lang="ar" dir="rtl">${esc(b.title)}</p>` : `<p class="en" lang="en" dir="ltr">${esc(b.titleEn)}</p>`}</header>
   <div class="artbody"><p>${esc(T(L, b, 'about'))}</p><p class="artnote">${esc(T(L, b, 'note'))}</p>
   <p><a class="btn" href="${link(pre, L.base + lUrl(b, b.lessons.find(l => hasLang(L, l))))}">${L.ui.startBook} ${L.dir === 'rtl' ? '←' : '→'}</a></p></div>
   ${parts}

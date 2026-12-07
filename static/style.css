@@ -268,3 +268,9 @@ dialog.sharebox::backdrop{background:#0b1a17bb}
 .homeh{margin:26px 0 10px;font-size:26px;color:var(--green)}
 
 .vsum{background:#fbf6ea;border-inline-start:4px solid var(--gold);padding:14px 16px;border-radius:10px;font-weight:500}
+
+.trbadge{display:inline-block;margin-top:8px;padding:3px 10px;border-radius:999px;background:#e8f0ec;color:var(--green);font-size:13px;font-weight:600}
+.trbadge.off{background:#f3ece0;color:#8a6a2a}
+.trnote{margin:12px auto 0;max-width:760px;padding:8px 14px;border-radius:10px;background:#fbf6ea;border:1px solid #e6d6ad;color:#6b5320;font-size:14px;text-align:center}
+.artcard .trbadge{display:block;width:max-content;max-width:100%;background:rgba(227,196,126,.14);color:#e3c47e;border:1px solid rgba(227,196,126,.55);font-size:13px}
+.artcard .trbadge.off{color:#f3dfb4;border-style:dashed}
