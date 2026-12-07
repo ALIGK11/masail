@@ -424,7 +424,7 @@ const vCard = (L, pre, v) => `<a class="artcard" href="${link(pre, L.base + 'maq
   <small>${vU(L).video}</small><b${bidi(aT(L, v), L)}>${esc(aT(L, v))}</b><span${bidi(aS(L, v), L)}>${esc(aS(L, v))}</span><em>${vU(L).readV} ${L.dir === 'rtl' ? '←' : '→'}</em></a>`;
 function videoPage(L, v) {
   const pre = L.base ? '../../../' : '../../', U = vU(L);
-  const body = v.blocks.map(b => b.h ? `<h2>${esc(bTx(L, b, 'h'))}</h2>` : b.p ? `<p${bidi(bTx(L, b, 'p'), L)}>${esc(bTx(L, b, 'p'))}</p>` : b.quote ? citeBlock(L, pre, b) : '').join('\n');
+  const body = v.blocks.map(b => b.h ? `<h2>${esc(bTx(L, b, 'h'))}</h2>` : b.p ? `<p${b.box ? ' class="vsum"' : ''}${bidi(bTx(L, b, 'p'), L)}>${esc(bTx(L, b, 'p'))}</p>` : b.quote ? citeBlock(L, pre, b) : '').join('\n');
   const url = L.base + 'maqta/' + v.slug + '/';
   const html = `
 <article class="maqala">

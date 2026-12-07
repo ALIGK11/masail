@@ -266,3 +266,5 @@ dialog.sharebox::backdrop{background:#0b1a17bb}
 .cite.quran{border-inline-start-color:var(--gold);background:#fbf6ea}
 .cite.quran blockquote{font-size:23px;line-height:1.9}
 .homeh{margin:26px 0 10px;font-size:26px;color:var(--green)}
+
+.vsum{background:#fbf6ea;border-inline-start:4px solid var(--gold);padding:14px 16px;border-radius:10px;font-weight:500}
