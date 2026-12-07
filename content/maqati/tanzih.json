@@ -1,0 +1,72 @@
+{
+ "slug": "tanzih",
+ "order": 6,
+ "title": "ليس كمثله شيء: القاعدة الأولى",
+ "titleEn": "There is nothing like Him: the first rule",
+ "summary": "مصادر مقطع التنزيه: آيات نفي المثل، وحديث صفة الرحمن، وأقوال نعيم بن حماد والطحاوي.",
+ "summaryEn": "Sources for the video on transcendence: the verses denying any likeness, the hadith on 'the description of the Most Merciful', and the words of Nu'aym ibn Hammad and al-Tahawi.",
+ "blocks": [
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة الشورى",
+    "p": "الآية ١١",
+    "x": "لَیۡسَ كَمِثۡلِهِۦ شَیۡءࣱۖ وَهُوَ ٱلسَّمِیعُ ٱلۡبَصِیرُ",
+    "e": "There is nothing like Him, and He is the All-Hearing, the All-Seeing.",
+    "kind": "quran"
+   }
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة الإخلاص",
+    "p": "الآية ٤",
+    "x": "وَلَمۡ یَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+    "e": "And there is none equal to Him.",
+    "kind": "quran"
+   }
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة النحل",
+    "p": "الآية ٧٤",
+    "x": "فَلَا تَضۡرِبُوا۟ لِلَّهِ ٱلۡأَمۡثَالَۚ",
+    "e": "So do not strike likenesses for Allah.",
+    "kind": "quran"
+   }
+  },
+  {
+   "p": "ومن السنة حديث الرجل الذي كان يختم قراءته بسورة الإخلاص:",
+   "pEn": "From the Sunna, the hadith of the man who ended his recitation with Surat al-Ikhlas:"
+  },
+  {
+   "quote": {
+    "b": "صحيح البخاري، ت البغا",
+    "a": "البخاري (ت ٢٥٦هـ)، عن عائشة رضي الله عنها",
+    "p": "ج ٦ ص ٢٦٨٦",
+    "x": "فَسَأَلُوهُ فَقَالَ: لِأَنَّهَا صِفَةُ الرَّحْمَنِ، وَأَنَا أُحِبُّ أَنْ أَقْرَأَ بِهَا، فَقَالَ النَّبِيُّ ﷺ: (أَخْبِرُوهُ أَنَّ اللَّهَ يُحِبُّهُ)",
+    "e": "They asked him and he said: because it is the description of the Most Merciful, and I love to recite it. The Prophet, peace and blessings be upon him, said: tell him that Allah loves him."
+   }
+  },
+  {
+   "quote": {
+    "b": "معارج القبول بشرح سلم الوصول",
+    "a": "حافظ بن أحمد حكمي (ت ١٣٧٧هـ)",
+    "p": "ج ١ ص ٣٦٥",
+    "x": "وَقَالَ نُعَيْمُ بْنُ حَمَّادٍ الْخُزَاعِيُّ شَيْخُ الْبُخَارِيِّ رَحِمَهُمَا اللَّهُ تَعَالَى: مَنْ شَبَّهَ اللَّهَ بِخَلْقِهِ فَقَدْ كَفَرَ",
+    "e": "Nu'aym ibn Hammad al-Khuza'i, the teacher of al-Bukhari, said: whoever likens Allah to His creation has disbelieved."
+   }
+  },
+  {
+   "quote": {
+    "b": "متن العقيدة الطحاوية",
+    "a": "أبو جعفر الطحاوي (ت ٣٢١هـ)",
+    "p": "ص ٤٥",
+    "x": "عَنِ الْحُدُودِ وَالْغَايَاتِ وَالْأَرْكَانِ وَالْأَعْضَاءِ وَالْأَدَوَاتِ لا تحويه الجهات الست كسائر المبتدعات",
+    "e": "[He is exalted] above limits and ends, above parts, limbs and instruments. The six directions do not contain Him as they contain created things."
+   }
+  }
+ ],
+ "ig": ""
+}

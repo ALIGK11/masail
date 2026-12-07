@@ -1,0 +1,76 @@
+{
+ "slug": "qaida",
+ "order": 4,
+ "title": "قاعدة: نثبت ما أثبته الله لنفسه",
+ "titleEn": "The rule: we affirm what Allah affirmed for Himself",
+ "summary": "مصادر مقطع اختبار القاعدة: آية المعية، وآية الوجه، وكيف فسّرهما ابن عثيمين والبخاري.",
+ "summaryEn": "Sources for the video that tests the rule: the verse of 'with you', the verse of 'His face', and how Ibn Uthaymin and al-Bukhari explained them.",
+ "blocks": [
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة الحديد",
+    "p": "الآية ٤",
+    "x": "وَهُوَ مَعَكُمۡ أَیۡنَ مَا كُنتُمۡۚ",
+    "e": "And He is with you wherever you are.",
+    "kind": "quran"
+   }
+  },
+  {
+   "p": "ذكر ابن عثيمين الاعتراض بنفسه، ثم أجاب عنه:",
+   "pEn": "Ibn Uthaymin states the objection himself, then answers it:"
+  },
+  {
+   "quote": {
+    "b": "أسماء الله وصفاته وموقف أهل السنة منها",
+    "a": "محمد بن صالح العثيمين (ت ١٤٢١هـ)",
+    "p": "ص ٤١",
+    "x": "أنتم يا أهل السنة أولتم قوله تعالى: ﴿وَهُوَ مَعَكُمْ أَيْنَ مَا كُنْتُمْ﴾ [الحديد: ٤] . فقلتم: وهو معكم بعلمه",
+    "e": "You, Ahl al-Sunna, interpreted His words \"And He is with you wherever you are\", saying: He is with you by His knowledge."
+   }
+  },
+  {
+   "quote": {
+    "b": "أسماء الله وصفاته وموقف أهل السنة منها",
+    "a": "محمد بن صالح العثيمين (ت ١٤٢١هـ)",
+    "p": "ص ٤١",
+    "x": "قلنا: نحن لم نؤول الآية، بل إنما فسرناها بلازمها وهو: العلم",
+    "e": "We said: we did not interpret the verse; we only explained it by what it entails, which is knowledge."
+   }
+  },
+  {
+   "p": "والآية الثانية في المقطع:",
+   "pEn": "The second verse in the video:"
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة القصص",
+    "p": "الآية ٨٨",
+    "x": "كُلُّ شَیۡءٍ هَالِكٌ إِلَّا وَجۡهَهُۥۚ",
+    "e": "Everything will perish except His face.",
+    "kind": "quran"
+   }
+  },
+  {
+   "quote": {
+    "b": "صحيح البخاري، ت البغا",
+    "a": "البخاري (ت ٢٥٦هـ)، كتاب التفسير، باب تفسير سورة القصص",
+    "p": "ج ٤ ص ١٧٨٨",
+    "x": "﴿كُلُّ شَيْءٍ هَالِكٌ إِلَّا وَجْهَهُ﴾ /٨٨/: إِلَّا مُلْكَهُ، وَيُقَالُ: إِلَّا مَا أُرِيدَ بِهِ وَجْهُ اللَّهِ",
+    "e": "\"Everything will perish except His face\": except His dominion. It is also said: except what was done for the sake of Allah."
+   }
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة الشورى",
+    "p": "الآية ١١",
+    "x": "لَیۡسَ كَمِثۡلِهِۦ شَیۡءࣱۖ",
+    "e": "There is nothing like Him.",
+    "kind": "quran"
+   }
+  }
+ ],
+ "ig": ""
+}

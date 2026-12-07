@@ -1,0 +1,106 @@
+{
+ "slug": "saq",
+ "order": 3,
+ "title": "الساق والقدم",
+ "titleEn": "The shin and the foot",
+ "summary": "مصادر مقطع آية الساق وحديث القدم: تفسير ابن عباس، وما قاله ابن تيمية، وكيف فهم علماء الإباضية الحديث.",
+ "summaryEn": "Sources for the video on the shin verse and the foot hadith: Ibn Abbas's explanation, what Ibn Taymiyya said, and how Ibadi scholars understood the hadith.",
+ "blocks": [
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة القلم",
+    "p": "الآية ٤٢",
+    "x": "یَوۡمَ یُكۡشَفُ عَن سَاقࣲ",
+    "e": "The Day when a shin will be uncovered.",
+    "kind": "quran"
+   }
+  },
+  {
+   "p": "فسّر ابن عباس الساق هنا بالأمر العظيم، واستشهد ببيت من الشعر العربي.",
+   "pEn": "Ibn Abbas explained the shin here as a great and terrible matter, citing a line of Arabic poetry."
+  },
+  {
+   "quote": {
+    "b": "تفسير الطبري (جامع البيان)، ط دار التربية والتراث",
+    "a": "ابن جرير الطبري (ت ٣١٠هـ)",
+    "p": "ج ٢٣ ص ٥٥٤",
+    "x": "عن ابن عباس (يَوْمَ يُكْشَفُ عَنْ سَاقٍ) قال: عن أمر عظيم كقول الشاعر: وقامَتِ الحَرْبُ بنا على ساقٍ",
+    "e": "From Ibn Abbas: \"The Day when a shin will be uncovered\" — he said: a great matter, as the poet said: and the war stood up with us on its shin."
+   }
+  },
+  {
+   "p": "ونقل محقق تفسير الطبري في الحاشية كلام ابن تيمية في الآية:",
+   "pEn": "The editor of al-Tabari's tafsir quotes Ibn Taymiyya on the verse in a footnote:"
+  },
+  {
+   "quote": {
+    "b": "تفسير الطبري، ت التركي (حاشية المحقق)",
+    "a": "ابن تيمية، بنقل المحقق",
+    "p": "ج ٢٣ ص ١٨٦",
+    "x": "ولا ريب أن ظاهر القرآن لا يدل على أن هذه من الصفات، فإنه قال: ﴿يَوْمَ يُكْشَفُ عَنْ سَاقٍ﴾ نكرة فى الإثبات، لم يضفها إلى الله تعالى، ولم يقل: عن ساقه",
+    "e": "There is no doubt that the apparent sense of the Quran does not show this is one of the attributes, for He said \"a shin\", indefinite, without attributing it to Allah. He did not say: His shin."
+   }
+  },
+  {
+   "p": "أما حديث القدم فلفظه في صحيح البخاري:",
+   "pEn": "As for the foot hadith, its wording in Sahih al-Bukhari is:"
+  },
+  {
+   "quote": {
+    "b": "صحيح البخاري، ت البغا",
+    "a": "البخاري (ت ٢٥٦هـ)",
+    "p": "ج ٤ ص ١٨٣٦",
+    "x": "فَأَمَّا النَّارُ: فَلَا تَمْتَلِئُ حَتَّى يَضَعَ رِجْلَهُ فَتَقُولُ: قَطْ قَطْ قط، فَهُنَالِكَ تَمْتَلِئُ وَيُزْوَى بَعْضُهَا إِلَى بَعْضٍ",
+    "e": "As for the Fire, it will not be filled until He places His foot, and it says: enough, enough. Then it is filled and its parts close in on one another."
+   }
+  },
+  {
+   "p": "وعقد ابن خزيمة في كتاب التوحيد بابًا بهذا العنوان:",
+   "pEn": "Ibn Khuzayma gave a chapter of his Kitab al-Tawhid this title:"
+  },
+  {
+   "quote": {
+    "b": "كتاب التوحيد",
+    "a": "ابن خزيمة (ت ٣١١هـ)",
+    "p": "ج ١ ص ٢٠٢",
+    "x": "بَابُ ذِكْرِ إِثْبَاتِ الرِّجْلِ لِلَّهِ ﷿ وَإِنْ رَغَمَتْ أُنُوفُ الْمُعَطِّلَةِ الْجَهْمِيَّةِ، الَّذِينَ يَكْفُرُونَ بِصِفَاتِ خَالِقِنَا ﷿",
+    "e": "Chapter on affirming the foot for Allah, Mighty and Majestic, even if it humbles the noses of the Jahmi deniers, who disbelieve in the attributes of our Creator."
+   }
+  },
+  {
+   "p": "وفهم علماء الإباضية القدم بمعنى من قدّمهم الله للنار، واستدلوا بالقرآن نفسه:",
+   "pEn": "Ibadi scholars read the foot as those whom Allah sent ahead to the Fire, citing the Quran itself:"
+  },
+  {
+   "quote": {
+    "b": "آراء الخوارج الكلامية: الموجز لأبي عمار عبد الكافي الإباضي",
+    "a": "أبو عمار عبد الكافي الوارجلاني (ق ٦هـ)",
+    "p": "ص ٣٩٨",
+    "x": "يضع الجبار فيها قدمه. يريد ما قدم لها من أهل الشقاوة الذين في علمه أنهم صائرون إلى جهنم",
+    "e": "\"The Compeller places His foot in it\" means those of the wretched whom He sent ahead to it, those He knows will end up in Hell."
+   }
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة يونس",
+    "p": "الآية ٢",
+    "x": "وَبَشِّرِ ٱلَّذِینَ ءَامَنُوۤا۟ أَنَّ لَهُمۡ قَدَمَ صِدۡقٍ عِندَ رَبِّهِمۡۗ",
+    "e": "And give good news to those who believe that they have a 'foot of truth' with their Lord, meaning what they have sent ahead.",
+    "kind": "quran"
+   }
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة الشورى",
+    "p": "الآية ١١",
+    "x": "لَیۡسَ كَمِثۡلِهِۦ شَیۡءࣱۖ وَهُوَ ٱلسَّمِیعُ ٱلۡبَصِیرُ",
+    "e": "There is nothing like Him, and He is the All-Hearing, the All-Seeing.",
+    "kind": "quran"
+   }
+  }
+ ],
+ "ig": ""
+}

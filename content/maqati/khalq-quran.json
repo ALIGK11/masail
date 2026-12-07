@@ -1,0 +1,44 @@
+{
+ "slug": "khalq-quran",
+ "order": 5,
+ "title": "هل القرآن مخلوق؟",
+ "titleEn": "Is the Quran created?",
+ "summary": "مصادر مقطع خلق القرآن: آية الجعل، وشرح الإمام السالمي لها، وآية الذكر المحدث.",
+ "summaryEn": "Sources for the video on whether the Quran is created: the verse of 'We made it', Imam al-Salimi's explanation of it, and the verse of the 'new reminder'.",
+ "blocks": [
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة الزخرف",
+    "p": "الآية ٣",
+    "x": "إِنَّا جَعَلۡنَٰهُ قُرۡءَٰنًا عَرَبِیࣰّا لَّعَلَّكُمۡ تَعۡقِلُونَ",
+    "e": "We have made it an Arabic Quran so that you may understand.",
+    "kind": "quran"
+   }
+  },
+  {
+   "p": "وشرح الإمام نور الدين السالمي معنى الجعل في هذه الآية:",
+   "pEn": "Imam Nur al-Din al-Salimi explained what 'made' means in this verse:"
+  },
+  {
+   "quote": {
+    "b": "روض البيان على فيض المنان في الرد على من ادعى قدم القرآن",
+    "a": "نور الدين السالمي (ت ١٣٣٢هـ)",
+    "p": "ص ١٠٥",
+    "x": "فان الجعل هاهنا بمعنى الخلق، فمعنى قوله إنا جعلناه إنا خلقناه، فكل مجعول مخلوق.",
+    "e": "'Making' here means creating. So 'We have made it' means 'We have created it', and everything made is created."
+   }
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة الأنبياء",
+    "p": "الآية ٢",
+    "x": "مَا یَأۡتِیهِم مِّن ذِكۡرࣲ مِّن رَّبِّهِم مُّحۡدَثٍ إِلَّا ٱسۡتَمَعُوهُ وَهُمۡ یَلۡعَبُونَ",
+    "e": "No new reminder comes to them from their Lord except that they listen to it while they play.",
+    "kind": "quran"
+   }
+  }
+ ],
+ "ig": ""
+}
