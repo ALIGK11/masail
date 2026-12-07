@@ -1,0 +1,68 @@
+{
+ "slug": "suqutra",
+ "order": 2,
+ "title": "أسطول الصلت بن مالك إلى سقطرى",
+ "titleEn": "Imam al-Salt ibn Malik's fleet to Socotra",
+ "summary": "مصادر مقطع قصيدة الزهراء وأسطول الإمام الصلت بن مالك، وعهده إلى قادة الأسطول في أخلاق الحرب.",
+ "summaryEn": "Sources for the video on al-Zahra's poem, Imam al-Salt ibn Malik's fleet, and his covenant to its commanders on the ethics of war.",
+ "ig": "",
+ "blocks": [
+  {
+   "p": "ينقل الإمام نور الدين السالمي في تحفة الأعيان قصيدة الزهراء التي أرسلتها من سقطرى إلى الإمام الصلت بن مالك، ثم خبر الأسطول، ثم نص العهد الذي كتبه الإمام لقادته.",
+   "pEn": "Imam Nur al-Din al-Salimi records in Tuhfat al-A'yan the poem al-Zahra sent from Socotra to Imam al-Salt ibn Malik, then the story of the fleet, then the full text of the covenant the imam wrote for its commanders."
+  },
+  {
+   "quote": {
+    "b": "تحفة الأعيان بسيرة أهل عُمان",
+    "a": "نور الدين السالمي (ت ١٣٣٢هـ)",
+    "p": "ج ١ ص ١٣٩",
+    "x": "يا لا الرجال أغيثوا كل مسلمة = ولو حبوتم على الأذقان (2) والركب",
+    "e": "O men, rescue every Muslim woman, even if you must crawl on your chins and knees."
+   }
+  },
+  {
+   "quote": {
+    "b": "تحفة الأعيان بسيرة أهل عُمان",
+    "a": "نور الدين السالمي (ت ١٣٣٢هـ)",
+    "p": "ج ١ ص ١٣٩",
+    "x": "ويقال إن جملة المراكب التي اجتمعت في هذه الغزوة مائة مركب ومركب , فساروا إليهم ونصرهم الله عليهم فأخذوا البلاد , وهزموا الأعداء , ورجعوا ظافرين مستبشرين",
+    "e": "It is said that the ships gathered for this campaign numbered one hundred and one. They sailed to them, Allah gave them victory, they took the land, defeated the enemy and returned victorious and glad."
+   }
+  },
+  {
+   "p": "ومن بنود العهد:",
+   "pEn": "From the covenant:"
+  },
+  {
+   "quote": {
+    "b": "تحفة الأعيان بسيرة أهل عُمان",
+    "a": "نور الدين السالمي (ت ١٣٣٢هـ)",
+    "p": "ج ١ ص ١٤٩",
+    "x": "وإذا التحمت الحرب بينكم وبينهم فلا تقتلوا صبيا صغيرا ولا شيخا كبيرا ولا امرأة؛ إلا شيخا أو امرأة أعانوا على القتال.",
+    "e": "When battle is joined between you and them, do not kill a young child, an old man or a woman, unless an old man or a woman helped in the fighting."
+   }
+  },
+  {
+   "quote": {
+    "b": "تحفة الأعيان بسيرة أهل عُمان",
+    "a": "نور الدين السالمي (ت ١٣٣٢هـ)",
+    "p": "ج ١ ص ١٤٩",
+    "x": "ومن قتلتموه عند المحاربة فلا تمثلوا به فإن رسول الله صلى الله عليه وسلم نهى عن المثلة",
+    "e": "Whoever you kill in battle, do not mutilate him, for the Messenger of Allah, peace and blessings be upon him, forbade mutilation."
+   }
+  },
+  {
+   "p": "ومن كتب فيه من المعاصرين يذكر من كتب العهد، وما قيل فيه:",
+   "pEn": "A contemporary historian names who wrote the covenant and what has been said of it:"
+  },
+  {
+   "quote": {
+    "b": "الحراك العُماني في الشرقين الأفريقي والآسيوي",
+    "a": "أحمد بن سعود السيابي",
+    "p": "ص ١٠٧",
+    "x": "«وتعتبر وصية الإمام الصلت بن مالك وثيقة من أرقى الوثائق في الشؤون الدولية، وخاصة في كيفية محاربة الأعداء والإنذار إليهم». على أن العهد هو من إملاء ووضع العلامة المحكم محمد بن محبوب في ذلك الأوان",
+    "e": "\"The testament of Imam al-Salt ibn Malik is considered one of the finest documents in international affairs, especially in how to fight enemies and warn them.\" The covenant itself was dictated and composed by the learned scholar Muhammad ibn Mahbub at that time."
+   }
+  }
+ ]
+}

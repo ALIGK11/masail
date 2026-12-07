@@ -180,7 +180,7 @@ const ldSite = L => [
 
 function layout(L, { pre, rel, title, desc, og, body, active, type = 'website', alts = ['ar', 'en'], ld = null }) {
   const ui = L.ui, O = LANGS[L.other];
-  const nav = L.mini ? `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a><a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a><a href="${link(pre, 'en/')}" lang="en">${ui.fullSite}</a>` : `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a>` + (books.length ? `<a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a>` : '') + site.sections.map(s =>
+  const nav = L.mini ? `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a><a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a><a href="${link(pre, 'en/')}" lang="en">${ui.fullSite}</a>` : `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a>` + (videos.length ? `<a href="${link(pre, L.base + 'maqati/')}"${active === 'maqati' ? ' aria-current="page"' : ''}>${vU(L).videos}</a>` : '') + (books.length ? `<a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a>` : '') + site.sections.map(s =>
     `<a href="${link(pre, L.base + sUrl(s))}"${active === s.id ? ' aria-current="page"' : ''}>${esc(L.secName(s))}</a>`).join('');
   const url = L.base + rel, otherUrl = O.base + rel;
   return `<!DOCTYPE html>
@@ -412,6 +412,40 @@ function articlesIndex(L) {
   write(`${L.base}maqalat/index.html`, layout(L, { pre, rel: 'maqalat/', title: `${L.ui.articles} · ${L.title}`, desc: L.ui.articlesSub, og: 'og/default.png', body, active: 'maqalat', alts: ALL.filter(c => articles.some(a => hasArt(LANGS[c], a))) }));
 }
 
+// ---------- مصادر المقاطع ----------
+const vdir = path.join(ROOT, 'content/maqati');
+const videos = (fs.existsSync(vdir) ? fs.readdirSync(vdir) : []).filter(f => f.endsWith('.json') && !f.startsWith('_'))
+  .map(f => JSON.parse(fs.readFileSync(path.join(vdir, f), 'utf8'))).sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+const VUI = {
+  ar: { videos: 'مصادر المقاطع', videosSub: 'النصوص التي وردت في مقاطعنا، منقولة بحروفها من كتبها مع الجزء والصفحة', video: 'مقطع', readV: 'اعرض المصادر', watch: 'شاهد المقطع على إنستغرام', vNote: 'النصوص في البطاقات منقولة من مصادرها حرفًا بحرف؛ والكلام بينها تمهيد لها.' },
+  en: { videos: 'Video sources', videosSub: 'The texts quoted in our videos, copied word for word from their books, with volume and page', video: 'Video', readV: 'See the sources', watch: 'Watch the video on Instagram', vNote: 'The texts in the cards are copied letter for letter from their sources; the lines between them only introduce them.' } };
+const vU = L => VUI[L.code] || VUI.en;
+const vCard = (L, pre, v) => `<a class="artcard" href="${link(pre, L.base + 'maqta/' + v.slug + '/')}">
+  <small>${vU(L).video}</small><b${bidi(aT(L, v), L)}>${esc(aT(L, v))}</b><span${bidi(aS(L, v), L)}>${esc(aS(L, v))}</span><em>${vU(L).readV} ${L.dir === 'rtl' ? '←' : '→'}</em></a>`;
+function videoPage(L, v) {
+  const pre = L.base ? '../../../' : '../../', U = vU(L);
+  const body = v.blocks.map(b => b.h ? `<h2>${esc(bTx(L, b, 'h'))}</h2>` : b.p ? `<p${bidi(bTx(L, b, 'p'), L)}>${esc(bTx(L, b, 'p'))}</p>` : b.quote ? citeBlock(L, pre, b) : '').join('\n');
+  const url = L.base + 'maqta/' + v.slug + '/';
+  const html = `
+<article class="maqala">
+  <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · <a href="${link(pre, L.base + 'maqati/')}">${U.videos}</a></p>
+  <header class="arthead"><small>${U.video}</small><h1${bidi(aT(L, v), L)}>${esc(aT(L, v))}</h1><p${bidi(aS(L, v), L)}>${esc(aS(L, v))}</p>
+  <p><a class="btn" href="${esc(v.ig || site.instagram)}" target="_blank" rel="noopener">${IG_SVG} ${U.watch}</a></p></header>
+  <div class="artbody">${body}</div>
+  <p class="artnote">${U.vNote}</p>
+  <div class="actions"><button type="button" class="btn" data-copy-link="${esc(abs(url))}">${L.ui.copy}</button>
+  <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(L.ui.dmGeneral + aT(L, v) + ': ')}">${IG_SVG} ${L.ui.suggest}</a></div>
+</article>`;
+  write(`${url}index.html`, layout(L, { pre, rel: `maqta/${v.slug}/`, title: `${aT(L, v)} · ${U.videos}`, desc: aS(L, v), og: 'og/default.png', body: html, active: 'maqati', type: 'article',
+    ld: [ldArticle(L, url, aT(L, v), aS(L, v), { about: { '@type': 'Thing', name: 'Ibadi Islam' } }), crumbs(L, [[L.ui.home, L.base], [U.videos, L.base + 'maqati/'], [aT(L, v), url]])] }));
+}
+function videosIndex(L) {
+  const pre = L.base ? '../../' : '../', U = vU(L);
+  const body = `<section class="pagehead"><p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a></p><h1>${U.videos}</h1><p class="tag">${U.videosSub}</p></section>
+<div class="artgrid">${videos.map(v => vCard(L, pre, v)).join('')}</div>${suggestBand(L, L.ui.dmGeneral)}`;
+  write(`${L.base}maqati/index.html`, layout(L, { pre, rel: 'maqati/', title: `${U.videos} · ${L.title}`, desc: U.videosSub, og: 'og/default.png', body, active: 'maqati' }));
+}
+
 // ---------- الكتب والدروس ----------
 const T = (L, o, k) => L.code === 'ar' ? o[k] : o[k + L.sfx];
 const bT = (L, b) => T(L, b, 'title');
@@ -502,12 +536,13 @@ function searchIndex(L) {
   write(`${L.base}search.json`, JSON.stringify(index));
 }
 function extras() {
-  const urls = ['', 'maqalat/', ...articles.map(a => `maqala/${a.slug}/`), ...(books.length ? ['kutub/'] : []), ...books.flatMap(b => [bUrl(b), ...b.lessons.map(l => lUrl(b, l))]), ...site.sections.map(sUrl), ...items.map(i => mUrl(i.n))];
+  const urls = ['', 'maqalat/', ...articles.map(a => `maqala/${a.slug}/`), ...(videos.length ? ['maqati/'] : []), ...videos.map(v => `maqta/${v.slug}/`), ...(books.length ? ['kutub/'] : []), ...books.flatMap(b => [bUrl(b), ...b.lessons.map(l => lUrl(b, l))]), ...site.sections.map(sUrl), ...items.map(i => mUrl(i.n))];
   const alt = u => [LANGS.ar, LANGS.en].map(L => `<xhtml:link rel="alternate" hreflang="${L.code}" href="${esc(abs(L.base + u))}"/>`).join('');
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${
     [LANGS.ar, LANGS.en].flatMap(L => urls.map(u => `<url><loc>${esc(abs(L.base + u))}</loc>${alt(u)}</url>`)).join('\n')}\n</urlset>\n`);
   write('sitemap-kutub.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
     Object.keys(XL).flatMap(c => [...(artsOf(LANGS[c]).length ? ['maqalat/'] : []), ...artsOf(LANGS[c]).map(a => `maqala/${a.slug}/`)].map(u => `<url><loc>${esc(abs(c + '/' + u))}</loc></url>`)).concat(Object.keys(XL).flatMap(c => books.flatMap(b => [bUrl(b), ...b.lessons.filter(l => hasLang(LANGS[c], l)).map(l => lUrl(b, l))].filter((u, k) => k === 0 ? bookLangs(b).includes(c) : true).map(u => `<url><loc>${esc(abs(c + '/' + u))}</loc></url>`)))).join('\n')}\n</urlset>\n`);
+  write('_redirects', '/v/:slug /maqta/:slug/ 301\n/en/v/:slug /en/maqta/:slug/ 301\n');
   write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\nSitemap: ${abs('sitemap-kutub.xml')}\n`);
   const L = LANGS.ar;
   write('404.html', layout(L, { pre: '/', rel: '', title: `${L.ui.notFound} · ${L.title}`, desc: L.fullTitle, og: 'og/default.png',
@@ -523,6 +558,7 @@ for (const L of [LANGS.ar, LANGS.en]) {
   items.forEach((it, i) => masala(L, it, i));
   articles.forEach(a => article(L, a));
   articlesIndex(L);
+  videos.forEach(v => videoPage(L, v)); if (videos.length) videosIndex(L);
   if (books.length) { booksIndex(L); books.forEach(b => { bookPage(L, b); b.lessons.forEach((l, i) => lessonPage(L, b, l, i)); }); }
   searchIndex(L);
 }

@@ -51,6 +51,19 @@ for (const f of (fs.existsSync(adir) ? fs.readdirSync(adir) : []).filter(f => f.
     }
   }
 }
+// مصادر المقاطع: كل نص مقتبس يظهر بحروفه في الصفحتين
+{
+  const vdir = path.join(ROOT, 'content/maqati');
+  for (const f of (fs.existsSync(vdir) ? fs.readdirSync(vdir) : []).filter(f => f.endsWith('.json') && !f.startsWith('_'))) {
+    const v = JSON.parse(fs.readFileSync(path.join(vdir, f), 'utf8'));
+    for (const lang of ['', 'en/']) {
+      const fp = path.join(ROOT, 'dist', lang, 'maqta', v.slug, 'index.html');
+      if (!fs.existsSync(fp)) { bad++; console.error(`✗ مقطع ${lang}${v.slug} غير موجود`); continue; }
+      const text = unesc(fs.readFileSync(fp, 'utf8').replace(/<[^>]+>/g, ''));
+      for (const b of v.blocks.filter(b => b.quote)) { checked++; if (!text.includes(b.quote.x)) { bad++; console.error(`✗ مقطع ${lang}${v.slug} · نص مقتبس`); } }
+    }
+  }
+}
 // العبارات بين «» في الأجوبة المعلَّمة kq وفي فقرات المقالات يجب أن تكون منقولة بحروفها من نصوص المصادر
 {
   const strip = t => String(t || '').replace(/\[\[|\]\]/g, '');

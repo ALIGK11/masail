@@ -1,0 +1,51 @@
+{
+ "slug": "qantara",
+ "order": 1,
+ "title": "القنطرة الرابعة",
+ "titleEn": "The fourth bridge",
+ "summary": "مصادر مقطع رواية القنطرة الرابعة: أين وردت، ومن قالها، والآية التي تُردّ إليها.",
+ "summaryEn": "Sources for the video on the fourth-bridge report: where it appears, who said it, and the verse it must be read against.",
+ "ig": "",
+ "blocks": [
+  {
+   "p": "هذه الرواية ليست حديثًا عن النبي ﷺ. هي كلام أيفع بن عبد الكلاعي وهو يعظ الناس، رواها عبد الله بن الإمام أحمد في كتاب السنة، ثم زاد أبو اليمان الهوزني الجملة الثانية.",
+   "pEn": "This report is not a hadith of the Prophet (peace and blessings be upon him). It is the words of Ayfa' ibn 'Abd al-Kala'i while preaching, narrated by 'Abd Allah, son of Imam Ahmad, in the book al-Sunna. Abu al-Yaman al-Hawzani then added the second sentence."
+  },
+  {
+   "quote": {
+    "b": "السنة",
+    "a": "عبد الله بن أحمد بن حنبل (ت ٢٩٠هـ)",
+    "p": "ج ٢ ص ٥٢٦، رقم ١٢٠٨",
+    "x": "وَهُوَ يَعِظُ النَّاسَ يَقُولُ إِنَّ لِجَهَنَّمَ سَبْعُ قَنَاطِرَ وَالصِّرَاطُ عَلَيْهِنَّ وَاللَّهُ ﷿ فِي الرَّابِعَةِ مِنْهُنَّ \" قَالَ صَفْوَانُ: وَسَمِعْتُ أَبَا الْيَمَانِ الْهَوْزَنِيَّ يَصِلُ فِي هَذَا الْحَدِيثِ \" فَيَمُرُّ الْخَلَائِقُ عَلَى اللَّهِ ﷿ وَهُوَ فِي الْقَنْطَرَةِ الرَّابِعَةِ",
+    "e": "Ayfa', preaching to the people, said: Hell has seven bridges, the Sirat is over them, and Allah, Mighty and Majestic, is on the fourth of them. Safwan said: I heard Abu al-Yaman al-Hawzani add to this report: So the creatures pass by Allah, Mighty and Majestic, while He is on the fourth bridge."
+   }
+  },
+  {
+   "p": "وجاءت الرواية بلفظ آخر عن أبي أمامة في كتاب لابن الجوزي:",
+   "pEn": "A different wording, from Abu Umama, appears in a book by Ibn al-Jawzi:"
+  },
+  {
+   "quote": {
+    "b": "المقلق",
+    "a": "ابن الجوزي (ت ٥٩٧هـ)",
+    "p": "ص ٩٨، رقم ١٠٢",
+    "x": "سمع أبا أمامة يقول: ((يضع الله ﷿ عرشه على القنطرة الرابعة, ثم يقول: وعزتي لا يجوزني اليوم ظلم))",
+    "e": "He heard Abu Umama say: Allah, Mighty and Majestic, places His Throne on the fourth bridge, then says: By My might, no injustice will pass Me today."
+   }
+  },
+  {
+   "p": "وهذه الآية هي الأصل الذي تُقرأ في ضوئه كل رواية تصف الله بمكان:",
+   "pEn": "This verse is the principle in whose light every report that places Allah somewhere is read:"
+  },
+  {
+   "quote": {
+    "b": "القرآن الكريم",
+    "a": "سورة الشورى",
+    "p": "الآية ١١",
+    "x": "لَیۡسَ كَمِثۡلِهِۦ شَیۡءࣱۖ وَهُوَ ٱلسَّمِیعُ ٱلۡبَصِیرُ",
+    "e": "There is nothing like Him, and He is the All-Hearing, the All-Seeing.",
+    "kind": "quran"
+   }
+  }
+ ]
+}
