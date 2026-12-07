@@ -1,0 +1,184 @@
+{
+ "part": "usul",
+ "t": "من أصولهم في التشريع",
+ "tEn": "Their Principles in Law",
+ "sum": "مصادر التشريع عند الإباضية، وآراؤهم في مسائل من أصول الفقه، وقواعد فقهية.",
+ "sumEn": "The sources of law for the Ibadis, their views on questions of legal theory, and a set of legal maxims.",
+ "pages": "",
+ "see": [],
+ "n": "06",
+ "body": [
+  {
+   "ar": "مصادر التشريع عند الإباضية هي:القرآن والسنة والإجماع والقياس والاستدلال. ويدخل تحت الاستدلال الاستصحاب والاستحسان والمصالح المرسلة، وقد يطلقون على الإجماع والقياس والاستدلال كلمة(الرأي)فيقولون عندما يتحدثون عن مصادر التشريع هي الكتاب، والسنة والرأي. لذلك أخطأ بعض من كتب عنهم فظن أنهم ينكرون الإجماع. وإليك رأي الإباضية في بعض مسائل الأصول:",
+   "en": "The sources of law for the Ibadis are the Quran, the Sunna, consensus, analogy and inference. Under inference come the presumption of continuity, juristic preference and unrestricted public interest. They sometimes call consensus, analogy and inference together 'opinion' (ra'y), saying the sources of law are the Book, the Sunna and opinion; this is why some who wrote about them wrongly thought they reject consensus. Here are the Ibadi views on some questions of legal theory:"
+  },
+  {
+   "ar": "1. شرع من كان قبلنا شرع لنا إذا لم ينسخ ونصه الله تبارك وتعالى أو رسوله عليه الصلاة والسلام علينا على جهة التشريع.",
+   "en": "1. The law of those before us is law for us if it has not been abrogated and Allah or His Messenger has stated it to us as legislation."
+  },
+  {
+   "ar": "2. الإجماع القولي حجة قطعية والإجماع السكوتي حجة ظنية.",
+   "en": "2. Explicit consensus is definitive proof; tacit consensus is probable proof."
+  },
+  {
+   "ar": "3. الحديث الآحادي يفيد العمل ولا يفيد العلم فلا يحتج به في العقائد.",
+   "en": "3. A solitary (ahad) hadith requires action but does not yield certain knowledge, so it is not used as proof in matters of creed."
+  },
+  {
+   "ar": "4. عمل أهل المدينة أو إجماعهم ليس حجة على غيرهم.",
+   "en": "4. The practice or consensus of the people of Medina is not binding on others."
+  },
+  {
+   "ar": "5. مذهب الصحابي ليس حجة على غيره.",
+   "en": "5. The opinion of a Companion is not binding on others."
+  },
+  {
+   "ar": "6. إذا تعارض قول الرسول صلى الله عليه وسلموعمله ولم يمكن الجمع بينهما فالقول أقوى لأنه أساسا موجه إلينا، والعمل يحتمل الخصوصية.",
+   "en": "6. If the Messenger's words and deeds conflict and cannot be reconciled, his words carry more weight, because they are addressed to us, while a deed may have been particular to him."
+  },
+  {
+   "ar": "7. ما لا يتم الواجب إلا به فهو واجب.",
+   "en": "7. Whatever an obligation cannot be fulfilled without is itself obligatory."
+  },
+  {
+   "ar": "8. لا خيار للناس في حكم ثبت بنص القرآن ويدخل في هذا قضية التحكيم.",
+   "en": "8. People have no choice in a ruling established by the text of the Quran; the question of the arbitration falls under this."
+  },
+  {
+   "ar": "9. لهم في عدالة الصحابة ثلاثة أقوال:",
+   "en": "9. They hold three views on the uprightness of the Companions:"
+  },
+  {
+   "ar": "القول الأول: الصحابة كلهم عدول إلا من فسقه القرآن كالوليد بن عقبة وثعلبة بن حاطب.",
+   "en": "The first view: all the Companions are upright, except those the Quran declared sinful, such as al-Walid ibn Uqba and Tha'laba ibn Hatib."
+  },
+  {
+   "ar": "القول الثاني: الصحابة كلهم عدول وروايتهم كلهم مقبولة إلا في الأحاديث المتعلقة بالفتن ممن خاض في ألفتن.",
+   "en": "The second view: all the Companions are upright and their narrations accepted, except for hadiths about the civil strife narrated by those who took part in it."
+  },
+  {
+   "ar": "القول الثالث: الصحابة كغيرهم من الناس من أشتهر بالعدالة فكذلك ومن لم يعرف حاله بحث عنه. قال السالمي في طلعة الشمس:",
+   "en": "The third view: the Companions are like other people; whoever is known for uprightness is so, and whoever's state is unknown is looked into. Al-Salimi says in Tal'at al-Shams:"
+  },
+  {
+   "ar": "أما الصحابي فقيل عدلُ ××× وقيل مثل غيره والفصل",
+   "en": "As for the Companion, some say he is upright; others say he is like anyone else; the decisive view:"
+  },
+  {
+   "ar": "بأنه عدلٌ إلى حين الفتن ××× وبعدها كغيره فليُمتحن",
+   "en": "He is upright until the time of the strife, and after it he is like others, and must be examined."
+  },
+  {
+   "ar": "10. الأعمال التي صدرت عن رسول الله صلى الله عليه وسلم في بعض العبادات لسبب عارض، أو فعلها ولم يعد إليها، أو لم يثبت أنه داوم عليها. لا يعتبرونها سنة، وإنما يرونها واقعة حال يمكن الإتيان بها في ظروف مشابهة فقط، إقتداء بالرسول صلى الله عليه وسلم ولذلك فهم لا يقولون بسنية المسائل الآتية:",
+   "en": "10. Acts of worship the Messenger did for a passing reason, or did once and did not return to, or which are not proven to have been his regular practice, they do not count as Sunna. They see them as particular occasions, to be followed only in similar circumstances, in imitation of the Messenger. That is why they do not hold the following to be Sunna:"
+  },
+  {
+   "ar": "(القنوت في الصلاة، رفع الأيدي عند التكبير، تحريك السبابة عند التشهد، الجهر بكلمة آمين بعد قراءة الفاتحة في الصلاة، زيادة\"الصلاة خير من النوم\"في آذان الفجر).",
+   "en": "(Qunut in prayer, raising the hands at the takbir, moving the index finger in the tashahhud, saying 'Amin' aloud after al-Fatiha in prayer, and adding 'Prayer is better than sleep' to the dawn call to prayer.)"
+  },
+  {
+   "ar": "11. إذا اختلف المجتهدان في القطعيات فأحدهما مصيب، والآخر مخطئ آثم. وإذا اختلفا في الظنيات أي في الفروع، فإباضية المغرب وابن بركة من أئمة المشرق يرون أن أحدهما مصيب له أجران، وأن الآخر مخطئ وله أجر واحد جزاء اجتهاده. أما إباضية المشرق وأبو يعقوب الوارجلاني من أئمة المغرب فيرون أن كلا المجتهدين مصيب. وفي التفريعات الفقهية تراعى القواعد العامة، أمثال:",
+   "en": "11. If two qualified jurists differ on definitive matters, one is right and the other wrong and sinful. If they differ on probable matters, that is, on details of law, the Ibadis of the West, with Ibn Baraka among the imams of the East, hold that one is right and has two rewards, and the other is mistaken and has one reward for his effort. The Ibadis of the East, with Abu Ya'qub al-Warjlani among the imams of the West, hold that both are right. In working out detailed rulings, general maxims are observed, such as:"
+  },
+  {
+   "ar": "- كل مكان دخل إليه بإذن تجوز فيه الصلاة ولو بلا إذن.",
+   "en": "Any place one may enter with permission may be prayed in, even without permission."
+  },
+  {
+   "ar": "- لا يصح لغاصب أن يوطن بيتا غصبه.",
+   "en": "A usurper may not take as his home a house he has seized."
+  },
+  {
+   "ar": "- المسافر يقصر ما دام على نية السفر.",
+   "en": "A traveller shortens his prayers as long as he intends to keep travelling."
+  },
+  {
+   "ar": "- كل عمل لا ينقض الصلاة سهوا يفسدها عمدا إن لم يكن لإصلاحها.",
+   "en": "Any act that does not break the prayer when done by mistake spoils it when done on purpose, unless it is done to correct the prayer."
+  },
+  {
+   "ar": "- الأصل في المقبرة أن تكون للجميع إن لم تعرف لخاصته.",
+   "en": "A cemetery is presumed to be for everyone unless it is known to belong to particular people."
+  },
+  {
+   "ar": "- كل ما لا يصلىَ به لا يصلىَ عليه.",
+   "en": "Whatever one may not pray in, one may not pray on."
+  },
+  {
+   "ar": "- شهادة العدلين توجب عملا لا علما.",
+   "en": "The testimony of two upright witnesses requires action, not certain knowledge."
+  },
+  {
+   "ar": "- الاستثناء في اليمين ينفع في المستقبل لا في الماضي.",
+   "en": "Adding 'if Allah wills' to an oath has effect for the future, not the past."
+  },
+  {
+   "ar": "- الخلوة توجب العدة والصداق الكامل.",
+   "en": "Private seclusion after marriage makes the waiting period and the full dower due."
+  },
+  {
+   "ar": "- الولد تابع لمن أسلم من أبويه.",
+   "en": "A child follows whichever of his parents becomes Muslim."
+  },
+  {
+   "ar": "- كل مجمع على تحريمه حرام بيعه وأكل ثمنه.",
+   "en": "Whatever is unanimously forbidden may not be sold, nor its price used."
+  },
+  {
+   "ar": "- الأمور بمقاصدها.",
+   "en": "Matters are judged by their purposes."
+  },
+  {
+   "ar": "- اليقين لا يزول بالشك.",
+   "en": "Certainty is not removed by doubt."
+  },
+  {
+   "ar": "- الأصل براءة الذمة.",
+   "en": "The default is that a person owes nothing."
+  },
+  {
+   "ar": "- البينة على من ادعى واليمين على من أنكر.",
+   "en": "Proof is on the claimant, and the oath on the one who denies."
+  },
+  {
+   "ar": "- البينة حجة متعدية والإقرار حجة قاصرة.",
+   "en": "Evidence binds others; a confession binds only the one who makes it."
+  },
+  {
+   "ar": "- الخراج بالضمان، والخراج والضمان لا يجتمعان.",
+   "en": "Profit goes with liability, and profit and liability do not fall on different parties."
+  },
+  {
+   "ar": "- لا ضرر ولا ضرار والضرر يزال.",
+   "en": "There is to be no harm and no returning harm, and harm must be removed."
+  },
+  {
+   "ar": "- الضرورات تبيح المحظورات، والحاجة تنزل منزلة الضرورة.",
+   "en": "Necessity permits what is otherwise forbidden, and need is treated like necessity."
+  },
+  {
+   "ar": "- درء المفاسد مقدم على جلب المصالح.",
+   "en": "Preventing harm comes before securing benefit."
+  },
+  {
+   "ar": "- المشقة تجلب التيسير.",
+   "en": "Hardship brings ease."
+  },
+  {
+   "ar": "- الثابت بالبرهان كالثابت بالعيان.",
+   "en": "What is proven by evidence is like what is seen with the eyes."
+  },
+  {
+   "ar": "- الجواز الشرعي ينافي الضمان. وكل وصية لم تتبين رجعت للأقرب.",
+   "en": "What the Sharia permits carries no liability. And any bequest whose beneficiary is unclear goes to the nearest of kin."
+  },
+  {
+   "ar": "- كل مال يورث فحرام غنيمته، وكل مال يغنم فحرام ميراثه.",
+   "en": "Any wealth that is inherited may not be taken as spoils, and any wealth that is taken as spoils may not be inherited."
+  },
+  {
+   "ar": "وأمثالها كثيرة مذكورة في كتب الأصول وكتب ألفقه.",
+   "en": "There are many more like these in the books of legal theory and jurisprudence."
+  }
+ ]
+}

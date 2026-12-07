@@ -1,0 +1,28 @@
+{
+ "slug": "muammar",
+ "title": "الإباضية مذهب إسلامي معتدل",
+ "titleEn": "Ibadism: A Moderate School of Islam",
+ "author": "الشيخ علي يحيى معمر (ت ١٤٠٠هـ)",
+ "authorEn": "Shaykh Ali Yahya Muammar (d. 1400 AH / 1980 CE)",
+ "about": "رسالة مركّزة كتبها المؤرخ الليبي الشيخ علي يحيى معمر، يعرّف فيها بالمذهب الإباضي: تاريخه، وأماكن وجوده، وبراءته من الخوارج، وأصوله في السياسة والعقيدة والتشريع والعلاقات الاجتماعية، ومكانه بين المذاهب الإسلامية. طبعتها وزارة الأوقاف والشؤون الدينية بسلطنة عُمان، وتُرجمت إلى الإنجليزية.",
+ "aboutEn": "A concise treatise by the Libyan historian Shaykh Ali Yahya Muammar introducing the Ibadi school: its history, where its followers live, why it is not to be confused with the Kharijites, and its principles in politics, belief, law and social relations, closing with its place among the Islamic schools. It was published by Oman's Ministry of Endowments and Religious Affairs and has been translated into English.",
+ "note": "النص العربي منقول من الموسوعة الإباضية بحروفه، مقسّمًا على دروس بحسب عناوين الكتاب، وحُذفت فقط علامات الترقيم المكررة الناتجة عن التنضيد. والترجمة الإنجليزية ترجمتنا لبيان المعنى، والنص العربي هو الأصل. والكتاب يعبّر عن رأي مؤلفه كما كتبه.",
+ "noteEn": "The Arabic text is reproduced letter for letter from the Ibadi Encyclopedia and divided into lessons following the book's own headings; only duplicated list numbers left by typesetting were removed. The English is our own translation of the meaning; the Arabic remains the original. The book expresses its author's views as he wrote them. An earlier English translation by Ahmed Hamoud Al-Maamiry was issued by the Ministry.",
+ "parts": [
+  {
+   "id": "tarikh",
+   "h": "التاريخ والانتشار",
+   "hEn": "History and Spread"
+  },
+  {
+   "id": "usul",
+   "h": "أصول المذهب",
+   "hEn": "The Principles of the School"
+  },
+  {
+   "id": "makan",
+   "h": "مكان الإباضية بين المذاهب",
+   "hEn": "The Ibadis among the Islamic Schools"
+  }
+ ]
+}

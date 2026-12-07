@@ -1,0 +1,36 @@
+{
+ "part": "tarikh",
+ "t": "أين يوجد الإباضية",
+ "tEn": "Where the Ibadis Are Found",
+ "sum": "البلاد التي يوجد فيها الإباضية أو كانوا فيها.",
+ "sumEn": "The lands where Ibadis live today or once lived.",
+ "pages": "",
+ "see": [],
+ "n": "02",
+ "body": [
+  {
+   "ar": "ويوجد الإباضية في:",
+   "en": "The Ibadis are found in:"
+  },
+  {
+   "ar": "عُمَان: وأغلب سكان عمان إلى الآن على المذهب الإباضي وقد تكونت لهم هناك دولة مستقلة عن دار الخلافة منذ العهد الأموي حتى الآن، تسير أحيانا على منهج الإمامة، وأحيانا على منهج الملكية ، وأحيانا تنقسم إلى دولتين:إمامية، وملكية.",
+   "en": "Oman: most of Oman's people still follow the Ibadi school. A state independent of the caliphate has existed there from Umayyad times until now, sometimes run as an imamate, sometimes as a monarchy, and sometimes split into two states, one an imamate and one a monarchy."
+  },
+  {
+   "ar": "زنجبار:كان أغلب سكان زنجبار من الإباضية، وكانت لهم هناك دولة ملكية، كان لها نشاط جيد في نشر الثقافة الإسلامية.",
+   "en": "Zanzibar: most of Zanzibar's people were Ibadis, and they had a monarchy there that did fine work in spreading Islamic learning."
+  },
+  {
+   "ar": "ليبيا:كان أغلب سكان ليبيا على المذهب الإباضي ثم انحسر فلم يبق إلا في جبل نفوسة وزواره.",
+   "en": "Libya: most of Libya's people once followed the Ibadi school; it then receded until it remained only in Jabal Nafusa and Zuwara."
+  },
+  {
+   "ar": "تونس:كان أغلب سكان الجنوب التونسي على المذهب الإباضي ثم انحسر فلم يبق إلا في جزيرة جربة.",
+   "en": "Tunisia: most of the people of southern Tunisia once followed the Ibadi school; it then receded until it remained only on the island of Djerba."
+  },
+  {
+   "ar": "الجزائر:كان أغلب سكان الجزائر على المذهب الإباضي، وقامت لهم هناك دولة فيما بين(160 - 296) للهجرة تعاقب عليها ستة أئمة متتابعين، واشتهرت باسم الدولة الرستمية، وقد شمل نفوذها بالإضافة إلى أغلب الجزائر الجنوب التونسي والجناح الغربي من ليبيا.",
+   "en": "Algeria: most of Algeria's people once followed the Ibadi school. They had a state there between 160 and 296 AH, ruled by six imams in succession and known as the Rustamid state. Besides most of Algeria, its rule covered southern Tunisia and the western part of Libya."
+  }
+ ]
+}
