@@ -282,6 +282,7 @@ table.cmp thead th{background:var(--green);color:#fff}
 table.cmp tbody th{background:#1b3b360d;color:var(--green)}
 table.cmp tbody tr:nth-child(2n) td{background:#1b3b3606}
 
+main.wide{max-width:1200px}
 .dtoc{display:none}
 .dtocm{max-width:760px;margin:0 auto 12px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:8px 14px}
 .dtocm summary{cursor:pointer;font-weight:700;color:var(--green)}
@@ -290,8 +291,10 @@ table.cmp tbody tr:nth-child(2n) td{background:#1b3b3606}
 .dtoc li a:hover,.dtocm li a:hover{background:#1b3b360d}
 .dtoc li a[aria-current],.dtocm li a[aria-current]{background:var(--green);color:#fff}
 .dtoc .tn,.dtocm .tn{min-width:1.6em;opacity:.7;font-weight:700}
-@media (min-width:1380px){
-.dtoc{display:block;position:fixed;top:140px;inset-inline-start:max(12px,calc(50% - 700px));width:240px;max-height:calc(100vh - 160px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px}
-.dtoch{display:block;font-weight:700;color:var(--green);text-decoration:none;padding:2px 8px 6px;border-bottom:1px solid var(--line)}
+.dtoch{display:block;font-weight:700;color:var(--green);text-decoration:none;padding:2px 8px 8px;border-bottom:1px solid var(--line);line-height:1.5}
+.darsmain{min-width:0}
+@media (min-width:1000px){
+.darsgrid{display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;align-items:start}
+.dtoc{display:block;position:sticky;top:72px;max-height:calc(100vh - 86px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px}
 .dtocm{display:none}
 }

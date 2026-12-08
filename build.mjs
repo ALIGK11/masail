@@ -178,7 +178,7 @@ const ldSite = L => [
   { '@type': 'Organization', '@id': ORG['@id'], name: site.brand, alternateName: [site.brandAr, 'Ahl al-Istiqama', 'ibadi_en'], url: SITE + '/', logo: abs('logo-192.png'), sameAs: [site.instagram, site.x, site.youtube], description: site.taglineEn },
   { '@type': 'WebSite', '@id': SITE + '/#site', name: site.fullTitle, alternateName: [site.fullTitleEn, 'Ibadi Islam Q&A', 'المذهب الإباضي'], url: SITE + '/', inLanguage: ALL, publisher: ORG, about: { '@type': 'Thing', name: 'Ibadi Islam', sameAs: 'https://en.wikipedia.org/wiki/Ibadi_Islam' } }];
 
-function layout(L, { pre, rel, title, desc, og, body, active, type = 'website', alts = ['ar', 'en'], ld = null }) {
+function layout(L, { pre, rel, title, desc, og, body, active, type = 'website', alts = ['ar', 'en'], ld = null, wide = false }) {
   const ui = L.ui, O = LANGS[L.other];
   const nav = L.mini ? `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a><a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a><a href="${link(pre, 'en/')}" lang="en">${ui.fullSite}</a>` : `<a href="${link(pre, L.base + 'maqalat/')}"${active === 'maqalat' ? ' aria-current="page"' : ''}>${ui.articles}</a>` + (videos.length ? `<a href="${link(pre, L.base + 'maqati/')}"${active === 'maqati' ? ' aria-current="page"' : ''}>${vU(L).videos}</a>` : '') + (books.length ? `<a href="${link(pre, L.base + 'kutub/')}"${active === 'kutub' ? ' aria-current="page"' : ''}>${ui.books}</a>` : '') + site.sections.map(s =>
     `<a href="${link(pre, L.base + sUrl(s))}"${active === s.id ? ' aria-current="page"' : ''}>${esc(L.secName(s))}</a>`).join('');
@@ -225,7 +225,7 @@ ${ldTag(ld)}</head>
   </nav>
 </header>
 <nav class="secs scroll" aria-label="${ui.sections}">${nav}</nav>
-<main id="main">
+<main id="main"${wide ? ' class="wide"' : ''}>
 ${L.code !== 'ar' ? `<p class="trnote">${esc(trU(L).banner)}</p>` : ''}
 ${body}
 </main>
@@ -517,8 +517,8 @@ function lessonPage(L, b, l, i) {
   const pt = b.parts.find(p => p.id === l.part);
   const tocT = { ar: 'دروس الكتاب', en: 'Lessons', ur: 'اسباق', fr: 'Leçons', sw: 'Masomo' }[L.code] || 'Lessons';
   const tocList = `<ol>${avail.map(x => `<li><a href="${link(pre, L.base + lUrl(b, x))}"${x === l ? ' aria-current="page"' : ''}><span class="tn">${L.num(+x.n)}</span>${esc(lT(L, x))}</a></li>`).join('')}</ol>`;
-  const toc = `<aside class="dtoc" aria-label="${tocT}"><a class="dtoch" href="${link(pre, L.base + bUrl(b))}">${esc(bT(L, b))}</a>${tocList}</aside><details class="dtocm"><summary>${tocT} (${L.num(j + 1)}/${L.num(avail.length)})</summary>${tocList}</details>`;
-  const body = `${toc}<article class="maqala dars">
+  const toc = `<aside class="dtoc" aria-label="${tocT}"><a class="dtoch" href="${link(pre, L.base + bUrl(b))}">${esc(bT(L, b))}</a>${tocList}</aside>`, tocM = `<details class="dtocm"><summary>${tocT} (${L.num(j + 1)}/${L.num(avail.length)})</summary>${tocList}</details>`;
+  const body = `<div class="darsgrid">${toc}<div class="darsmain">${tocM}<article class="maqala dars">
   <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · <a href="${link(pre, L.base + 'kutub/')}">${L.ui.books}</a> · <a href="${link(pre, L.base + bUrl(b))}">${esc(bT(L, b))}</a></p>
   <header class="arthead"><small>${lNum(L, l)} · ${esc(T(L, pt, 'h'))}</small><h1>${esc(lT(L, l))}</h1>${L.code !== 'ar' ? `<p class="ar" lang="ar" dir="rtl">${esc(l.t)}</p>` : `<p class="en" lang="en" dir="ltr">${esc(l.tEn)}</p>`}</header>
   <div class="artbody">${blocks}</div>
@@ -527,8 +527,8 @@ function lessonPage(L, b, l, i) {
   <div class="actions"><button type="button" class="btn" data-copy-link="${esc(abs(L.base + lUrl(b, l)))}">${L.ui.copy}</button>
   <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(L.ui.dmGeneral + bT(L, b) + ' · ' + lNum(L, l) + ': ')}">${IG_SVG} ${L.ui.suggest}</a></div>
   <nav class="pager">${prev ? `<a href="${link(pre, L.base + lUrl(b, prev))}">${L.dir === 'rtl' ? '→' : '←'} ${L.ui.prevL}<small>${esc(lT(L, prev))}</small></a>` : '<span></span>'}${next ? `<a class="next" href="${link(pre, L.base + lUrl(b, next))}">${L.ui.nextL} ${L.dir === 'rtl' ? '←' : '→'}<small>${esc(lT(L, next))}</small></a>` : '<span></span>'}</nav>
-</article>`;
-  write(`${L.base}${lUrl(b, l)}index.html`, layout(L, { pre, rel: lUrl(b, l), title: `${lT(L, l)} · ${bT(L, b)}`, desc: `${lNum(L, l)}: ${lS(L, l)}`, og: 'og/default.png', body, active: 'kutub', type: 'article', alts: lessonLangs(l),
+</article></div></div>`;
+  write(`${L.base}${lUrl(b, l)}index.html`, layout(L, { pre, wide: true, rel: lUrl(b, l), title: `${lT(L, l)} · ${bT(L, b)}`, desc: `${lNum(L, l)}: ${lS(L, l)}`, og: 'og/default.png', body, active: 'kutub', type: 'article', alts: lessonLangs(l),
     ld: [ldArticle(L, L.base + lUrl(b, l), lT(L, l), lS(L, l), { isPartOf: { '@type': 'Book', name: b.title, alternateName: b.titleEn, author: { '@type': 'Person', name: b.author || T(L, b, 'author') }, url: abs(L.base + bUrl(b)) } }),
       crumbs(L, [[L.ui.home, L.base], [L.ui.books, L.base + 'kutub/'], [bT(L, b), L.base + bUrl(b)], [lT(L, l), L.base + lUrl(b, l)]])] }));
 }
