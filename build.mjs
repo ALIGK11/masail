@@ -515,7 +515,10 @@ function lessonPage(L, b, l, i) {
   const see = (l.see || []).map(n => byN[n]);
   const QL = L.mini ? LANGS.en : L;
   const pt = b.parts.find(p => p.id === l.part);
-  const body = `<article class="maqala dars">
+  const tocT = { ar: 'دروس الكتاب', en: 'Lessons', ur: 'اسباق', fr: 'Leçons', sw: 'Masomo' }[L.code] || 'Lessons';
+  const tocList = `<ol>${avail.map(x => `<li><a href="${link(pre, L.base + lUrl(b, x))}"${x === l ? ' aria-current="page"' : ''}><span class="tn">${L.num(+x.n)}</span>${esc(lT(L, x))}</a></li>`).join('')}</ol>`;
+  const toc = `<aside class="dtoc" aria-label="${tocT}"><a class="dtoch" href="${link(pre, L.base + bUrl(b))}">${esc(bT(L, b))}</a>${tocList}</aside><details class="dtocm"><summary>${tocT} (${L.num(j + 1)}/${L.num(avail.length)})</summary>${tocList}</details>`;
+  const body = `${toc}<article class="maqala dars">
   <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · <a href="${link(pre, L.base + 'kutub/')}">${L.ui.books}</a> · <a href="${link(pre, L.base + bUrl(b))}">${esc(bT(L, b))}</a></p>
   <header class="arthead"><small>${lNum(L, l)} · ${esc(T(L, pt, 'h'))}</small><h1>${esc(lT(L, l))}</h1>${L.code !== 'ar' ? `<p class="ar" lang="ar" dir="rtl">${esc(l.t)}</p>` : `<p class="en" lang="en" dir="ltr">${esc(l.tEn)}</p>`}</header>
   <div class="artbody">${blocks}</div>

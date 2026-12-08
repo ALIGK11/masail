@@ -281,3 +281,17 @@ table.cmp th,table.cmp td{border:1px solid var(--line);padding:8px 10px;text-ali
 table.cmp thead th{background:var(--green);color:#fff}
 table.cmp tbody th{background:#1b3b360d;color:var(--green)}
 table.cmp tbody tr:nth-child(2n) td{background:#1b3b3606}
+
+.dtoc{display:none}
+.dtocm{max-width:760px;margin:0 auto 12px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:8px 14px}
+.dtocm summary{cursor:pointer;font-weight:700;color:var(--green)}
+.dtoc ol,.dtocm ol{list-style:none;margin:8px 0 0;padding:0}
+.dtoc li a,.dtocm li a{display:flex;gap:8px;padding:6px 8px;border-radius:9px;text-decoration:none;color:inherit;line-height:1.5;font-size:15px}
+.dtoc li a:hover,.dtocm li a:hover{background:#1b3b360d}
+.dtoc li a[aria-current],.dtocm li a[aria-current]{background:var(--green);color:#fff}
+.dtoc .tn,.dtocm .tn{min-width:1.6em;opacity:.7;font-weight:700}
+@media (min-width:1380px){
+.dtoc{display:block;position:fixed;top:140px;inset-inline-start:max(12px,calc(50% - 700px));width:240px;max-height:calc(100vh - 160px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px}
+.dtoch{display:block;font-weight:700;color:var(--green);text-decoration:none;padding:2px 8px 6px;border-bottom:1px solid var(--line)}
+.dtocm{display:none}
+}
