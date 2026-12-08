@@ -369,7 +369,7 @@ const aT = (L, a) => L.code === 'ar' ? a.title : (a['title' + L.sfx] || a.titleE
 const aS = (L, a) => L.code === 'ar' ? a.summary : (a['summary' + L.sfx] || a.summaryEn || a.summary);
 const bTx = (L, b, k) => L.code === 'ar' ? b[k] : (b[k + L.sfx] || b[k + 'En'] || b[k]);
 const cE = (L, b) => { if (L.code === 'ar' || L.code === 'en') return null; return b.quote ? b.quote['e' + L.sfx] : b['e' + L.sfx]; };
-const hasArt = (L, a) => !L.mini || (!!a['title' + L.sfx] && !!a['summary' + L.sfx] && a.blocks.every(b => b.h ? b['h' + L.sfx] : b.p ? b['p' + L.sfx] : (b.cite || b.quote) ? cE(L, b) : true));
+const hasArt = (L, a) => !L.mini || (!!a['title' + L.sfx] && !!a['summary' + L.sfx] && a.blocks.every(b => b.ext ? true : b.h ? b['h' + L.sfx] : b.p ? b['p' + L.sfx] : (b.cite || b.quote) ? cE(L, b) : true));
 const artLangs = a => ALL.filter(c => hasArt(LANGS[c], a));
 const artsOf = L => articles.filter(a => hasArt(L, a));
 const artCard = (L, pre, a) => `<a class="artcard" href="${link(pre, L.base + 'maqala/' + a.slug + '/')}">
@@ -386,7 +386,7 @@ function citeBlock(L, pre, b) {
 }
 function article(L, a) {
   const pre = L.base ? '../../../' : '../../';
-  const body = a.blocks.map(b => {
+  const body = a.blocks.filter(b => !(L.mini && b.ext)).map(b => {
     if (b.h) { const t = bTx(L, b, 'h'); return `<h2${bidi(t, L)}>${esc(t)}</h2>`; }
     if (b.p) { const t = bTx(L, b, 'p'); return `<p${bidi(t, L)}>${esc(t)}</p>`; }
     if (b.cite || b.quote) return citeBlock(L, pre, b);
@@ -394,10 +394,11 @@ function article(L, a) {
     return '';
   }).join('\n');
   const see = (a.see || []).map(n => byN[n]);
+  const extNote = L.mini && a.blocks.some(b => b.ext) ? `<p class="trnote"><a href="${link(pre, 'en/maqala/' + a.slug + '/')}" lang="en">${({ur:'اس مضمون کا مفصل نسخہ دلائل کے ساتھ انگریزی میں دستیاب ہے',fr:'La version complète de cet article, avec toutes les preuves, est disponible en anglais',sw:'Toleo kamili la makala hii, pamoja na dalili zote, linapatikana kwa Kiingereza'})[L.code] || 'Full version in English'}</a></p>` : '';
   const html = `
 <article class="maqala">
   <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · <a href="${link(pre, L.base + 'maqalat/')}">${L.ui.articles}</a></p>
-  <header class="arthead"><small>${L.ui.article}</small><h1${bidi(aT(L, a), L)}>${esc(aT(L, a))}</h1><p${bidi(aS(L, a), L)}>${esc(aS(L, a))}</p></header>
+  <header class="arthead"><small>${L.ui.article}</small><h1${bidi(aT(L, a), L)}>${esc(aT(L, a))}</h1><p${bidi(aS(L, a), L)}>${esc(aS(L, a))}</p></header>${extNote}
   <div class="artbody">${body}</div>
   <p class="artnote">${L.ui.artNote}</p>
   ${see.length ? `<section class="card"><h2 class="relh">${L.ui.related}</h2><ol class="qlist"${L.mini ? ' lang="en" dir="ltr"' : ''}>${see.map(it => qRow(L.mini ? LANGS.en : L, pre, it)).join('')}</ol></section>` : ''}
@@ -554,7 +555,7 @@ function extras() {
     [LANGS.ar, LANGS.en].flatMap(L => urls.map(u => `<url><loc>${esc(abs(L.base + u))}</loc>${alt(u)}</url>`)).join('\n')}\n</urlset>\n`);
   write('sitemap-kutub.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
     Object.keys(XL).flatMap(c => [...(artsOf(LANGS[c]).length ? ['maqalat/'] : []), ...artsOf(LANGS[c]).map(a => `maqala/${a.slug}/`)].map(u => `<url><loc>${esc(abs(c + '/' + u))}</loc></url>`)).concat(Object.keys(XL).flatMap(c => books.flatMap(b => [bUrl(b), ...b.lessons.filter(l => hasLang(LANGS[c], l)).map(l => lUrl(b, l))].filter((u, k) => k === 0 ? bookLangs(b).includes(c) : true).map(u => `<url><loc>${esc(abs(c + '/' + u))}</loc></url>`)))).join('\n')}\n</urlset>\n`);
-  write('_redirects', '/v/:slug /maqta/:slug/ 301\n/en/v/:slug /en/maqta/:slug/ 301\n');
+  write('_redirects', '/v/:slug /maqta/:slug/ 301\n/en/v/:slug /en/maqta/:slug/ 301\n/maqala/salat-adilla/ /maqala/salat/ 301\n/en/maqala/salat-adilla/ /en/maqala/salat/ 301\n');
   write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\nSitemap: ${abs('sitemap-kutub.xml')}\n`);
   const L = LANGS.ar;
   write('404.html', layout(L, { pre: '/', rel: '', title: `${L.ui.notFound} · ${L.title}`, desc: L.fullTitle, og: 'og/default.png',

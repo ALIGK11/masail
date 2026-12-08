@@ -1,10 +1,10 @@
 {
  "slug": "salat",
  "order": 3,
- "title": "كيف يصلّي الإباضي؟",
- "titleEn": "How does an Ibadi pray?",
- "summary": "صفة صلاة الإباضية من التوجيه إلى التسليم، وأصل كل هيئة منها عند أئمة من غير الإباضية.",
- "summaryEn": "How the Ibadis pray, from the opening supplication to the closing tasleem, and the basis of each practice among imams outside the school.",
+ "title": "كيف يصلّي الإباضي؟ صفة الصلاة بأدلتها",
+ "titleEn": "How do Ibadis pray? The prayer and its evidence",
+ "summary": "صفة صلاة الإباضية من التوجيه إلى التسليم، ومع كل هيئة أدلتها من كتب الإباضية وكتب المذاهب الأخرى: السدل وترك الرفع والقنوت والتأمين والتسليمة الواحدة، مع أدلة القول الآخر وجوابها، وجدول مقارنة بين المذاهب.",
+ "summaryEn": "The Ibadi prayer from the opening supplication to the taslim, with the evidence for each feature from Ibadi books and those of the other schools: hands at the sides, no raising, no qunut, no amin and one taslim, with the other view's evidence and its answer, and a comparison table of the schools.",
  "blocks": [
   {
    "p": "هذه هيئات صلاة الإباضية بترتيب الصلاة، ومع كل هيئة نصٌّ من كتبهم أو من كتب أئمة المذاهب الأخرى.",
@@ -12,6 +12,32 @@
    "pUr": "یہ نماز کی ترتیب سے اباضیوں کے اعمال ہیں، ہر ایک کے ساتھ ان کی کتابوں سے یا دوسرے مذاہب کے ائمہ سے ایک عبارت۔",
    "pFr": "Voici les pratiques ibadites dans l'ordre de la prière, chacune avec un texte de leurs livres ou d'imams des autres écoles.",
    "pSw": "Haya ni matendo ya Ibadhi kwa mpangilio wa swala, kila moja likiwa na maandishi kutoka vitabu vyao au kwa maimamu wa madhehebu mengine."
+  },
+  {
+   "p": "صلاة الإباضية تقوم على قاعدة واحدة: السكون في الصلاة، والاقتصار على ما ثبت أن النبي ﷺ داوم عليه. ومن هذه القاعدة جاءت المسائل التي يلاحظها الناس: إرسال اليدين، وترك رفعهما بعد تكبيرة الإحرام، والتسليمة الواحدة، وترك القنوت والتأمين.",
+   "pEn": "Ibadi prayer rests on one rule: stillness in prayer, and keeping to what is established that the Prophet ﷺ did regularly. The points people notice come from this rule: hands at the sides, not raising the hands after the opening takbir, a single taslim, and leaving out the qunut and the amin.",
+   "ext": 1
+  },
+  {
+   "p": "نعرض كل مسألة بثلاثة أنواع من الأدلة: من كتب الإباضية، ومن كتب المذاهب الأخرى ليرى القارئ أن لها أصلًا عند غيرنا من الصحابة والتابعين والأئمة، ثم أدلة القول الآخر وجوابها، لأن البحث المنصف لا يخفي ما يحتج به المخالف. وما نُقل من حكم على حديث فهو منسوب إلى قائله، لا حكم منا.",
+   "pEn": "Each point is presented with three kinds of evidence: from Ibadi books; from the books of other schools, so the reader can see it has roots among the Companions, the Successors and the imams outside our school; and then the evidence of the other view with its answer, because a fair study does not hide what the other side relies on. Any grading of a hadith is attributed to the scholar who made it, not to us.",
+   "ext": 1
+  },
+  {
+   "p": "وقبل البدء، هذا ما كتبه الشيخ إبراهيم بن سعيد العبري في حق من يصلي على غير صفتنا، وبه نلتزم في هذا البحث:",
+   "pEn": "Before we start, here is what Shaykh Ibrahim ibn Sa'id al-Abri wrote about those who pray differently from us. We hold to it throughout:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "قواعد الإسلام",
+    "a": "الجيطالي، حاشية المصحح",
+    "p": "ج ١ ص ٤٠١",
+    "x": "إِنَّ مَا يَفْعَلُهُ غَيْرُنَا فِي الصَّلاةِ لَمْ يَفْعُلُوهُ مِنْ تِلْقَاءِ أَنْفُسِهِمْ جَهْلاً أَوْ لِمُجَرَّدِ هَوًى أَوْ عَمَلَا لِلْبِدْعَةِ، وَلَكِنَّهُمْ فَعَلُوهُ عَمَلاً بالسُّنَّةِ الَّتِي بَلَغَتْهُمْ، وَصَحتْ عِنْدَهُمْ",
+    "e": "What others do in prayer they did not do on their own out of ignorance, mere whim or a wish to innovate. They did it following the Sunna that reached them and was sound in their view.",
+    "kind": "ou"
+   },
+   "ext": 1
   },
   {
    "h": "قبل التكبير: التوجيه",
@@ -42,6 +68,22 @@
    "hSw": "Kusimama: mikono kando"
   },
   {
+   "p": "يرسل الإباضية أيديهم في القيام ولا يقبضونها. وليسوا وحدهم في ذلك: هو قول الإمام مالك في الفريضة، ومروي عن صحابي وكبار التابعين. ومن كتب الإباضية قول أبي سعيد الكدمي، من علماء عُمان في القرن الرابع:",
+   "pEn": "Ibadis let their hands hang at their sides when standing. They are not alone in this: it is Imam Malik's view for obligatory prayers, and it is reported from a Companion and leading Successors. From the Ibadi books, Abu Sa'id al-Kudami, an Omani scholar of the fourth century, says:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "زيادات على كتاب الإشراف",
+    "a": "أبو سعيد الكدمي",
+    "p": "ج ١ ص ٤٣٤",
+    "x": "يخرج في معاني قول أصحابنا ثبوت الإرسال في الصلاة لجميع الأعضاء، وترك الحركات فيها والعمل إلا بمعاني القيام بها",
+    "e": "What follows from the views of our scholars is that all the limbs are at rest in prayer, with no movement or action in it except what performing the prayer requires.",
+    "kind": "ou"
+   },
+   "ext": 1
+  },
+  {
    "p": "قال الإمام مالك في «المدونة» في وضع اليمنى على اليسرى:",
    "pEn": "Imam Malik in al-Mudawwana, on placing the right hand over the left:",
    "pUr": "امام مالک «المدونہ» میں، دائیں ہاتھ کو بائیں پر رکھنے کے بارے میں:",
@@ -54,6 +96,145 @@
    "eUr": "امام مالک، دایاں ہاتھ بائیں پر رکھنے کے بارے میں: «میں فرض نماز میں اسے نہیں جانتا»، اور وہ اسے ناپسند کرتے تھے۔",
    "eFr": "L'imam Mâlik, sur le fait de poser la main droite sur la gauche : « Je ne le connais pas dans la prière obligatoire », et il le désapprouvait.",
    "eSw": "Imamu Malik, kuhusu kuweka mkono wa kulia juu ya wa kushoto: «Silijui hilo katika swala ya faradhi», na alikuwa akilichukia."
+  },
+  {
+   "p": "فمالك لا يجعل القبض سنة في الفريضة، ويجيزه في النافلة عونًا على طول القيام فقط. وابن المنذر يذكر من كان يرسل يديه من السلف:",
+   "pEn": "So Malik does not count folding the hands as Sunna in obligatory prayer, and allows it in voluntary prayer only as help in long standing. Ibn al-Mundhir names those of the early generations who let their hands hang:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "الأوسط في السنن والإجماع والاختلاف",
+    "a": "ابن المنذر",
+    "p": "ج ٣ ص ٩٢",
+    "x": "فَمِمَّنْ رُوِّينَا عَنْهُ أَنَّهُ كَانَ يُرْسِلُ يَدَيْهِ عَبْدُ اللهِ بْنُ الزُّبَيْرِ، وَالْحَسَنُ الْبَصْرِيُّ، وَإِبْرَاهِيمُ النَّخَعِيُّ، وَابْنُ سِيرِينَ، وَرُوِيَ أَنَّ سَعِيدَ بْنَ جُبَيْرٍ رَأَى رَجُلًا يُصَلِّي وَاضِعًا إِحْدَى يَدَيْهِ عَلَى الْأُخْرَى فَذَهَبَ فَفَرَّقَ بَيْنَهُمَا",
+    "e": "Among those reported to have let their hands hang are Abdullah ibn al-Zubayr, al-Hasan al-Basri, Ibrahim al-Nakha'i and Ibn Sirin. It is also reported that Sa'id ibn Jubayr saw a man praying with one hand on the other, and went and separated them.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "فهذا صحابي هو عبد الله بن الزبير، ومعه أربعة من أعلام التابعين. وابن رشد المالكي يذكر سبب الخلاف:",
+   "pEn": "That is a Companion, Abdullah ibn al-Zubayr, with four leading Successors. Ibn Rushd the Maliki explains the cause of the disagreement:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "بداية المجتهد ونهاية المقتصد",
+    "a": "ابن رشد الحفيد",
+    "p": "ج ١ ص ١٤٦",
+    "x": "وَالسَّبَبُ فِي اخْتِلَافِهِمْ أَنَّهُ قَدْ جَاءَتْ آثَارٌ ثَابِتَةٌ نُقِلَتْ فِيهَا صِفَةُ صَلَاتِهِ ﵊، وَلَمْ يُنْقَلْ فِيهَا أَنَّهُ كَانَ يَضَعُ يَدَهُ الْيُمْنَى عَلَى الْيُسْرَى",
+    "e": "The cause of their disagreement is that sound reports describe how the Prophet prayed, and they do not mention that he placed his right hand on his left.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "أي أن الأحاديث التي وصفت صلاة النبي ﷺ وصفًا تامًّا لم تذكر القبض، ولو كان من صفة صلاته الدائمة لذكره من وصفها.",
+   "pEn": "In other words, the hadiths that describe the Prophet's prayer in full do not mention folding the hands. Had it been part of his regular prayer, those describing it would have mentioned it.",
+   "ext": 1
+  },
+  {
+   "p": "وفي مصنف ابن أبي شيبة باب كامل عنوانه: من كان يرسل يديه في الصلاة، وفيه:",
+   "pEn": "Ibn Abi Shayba's Musannaf has a whole chapter titled \"Those who let their hands hang in prayer\". It includes:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "المصنف",
+    "a": "ابن أبي شيبة، ت الحوت، رقم ٣٩٥٠",
+    "p": "ج ١ ص ٣٤٤",
+    "x": "كَانَ ابْنُ الزُّبَيْرِ، إِذَا صَلَّى يُرْسِلُ يَدَيْهِ",
+    "e": "When Ibn al-Zubayr prayed, he let his hands hang.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "المصنف",
+    "a": "ابن أبي شيبة، رقم ٣٩٤٩، عن الحسن البصري وإبراهيم النخعي",
+    "p": "ج ١ ص ٣٤٤",
+    "x": "أَنَّهُمَا كَانَا يُرْسِلَانِ أَيْدِيَهُمَا فِي الصَّلَاةِ",
+    "e": "Both of them used to let their hands hang in prayer.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "المصنف",
+    "a": "ابن أبي شيبة، رقم ٣٩٥٢",
+    "p": "ج ١ ص ٣٤٤",
+    "x": "مَا رَأَيْتُ ابْنَ الْمُسَيِّبِ، قَابِضًا يَمِينَهُ فِي الصَّلَاةِ، كَانَ يُرْسِلُهَا",
+    "e": "I never saw Ibn al-Musayyib holding his right hand in prayer; he used to let it hang.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "المصنف",
+    "a": "ابن أبي شيبة، رقم ٣٩٥٣",
+    "p": "ج ١ ص ٣٤٤",
+    "x": "كُنْتُ أَطُوفُ مَعَ سَعِيدِ بْنِ جُبَيْرٍ، فَرَأَى رَجُلًا يُصَلِّي وَاضِعًا إِحْدَى يَدَيْهِ عَلَى الْأُخْرَى، هَذِهِ عَلَى هَذِهِ، وَهَذِهِ عَلَى هَذِهِ، فَذَهَبَ فَفَرَّقَ بَيْنَهُمَا، ثُمَّ جَاءَ",
+    "e": "I was circling the Ka'ba with Sa'id ibn Jubayr when he saw a man praying with one hand on the other. He went over, separated them, then came back.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "وسعيد بن المسيب من كبار فقهاء المدينة. وسُئل محمد بن سيرين عن سبب القبض، فذكر أنه كان لعلة لا لأنه سنة:",
+   "pEn": "Sa'id ibn al-Musayyib was one of the great jurists of Medina. Muhammad ibn Sirin was asked why people held their hands, and he said it was for a practical reason, not because it was Sunna:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "المصنف",
+    "a": "ابن أبي شيبة، رقم ٣٩٥١",
+    "p": "ج ١ ص ٣٤٤",
+    "x": "أَنَّهُ سُئِلَ عنِ الرَّجُلِ يُمْسِكَ يَمِينَهُ بِشِمَالِهِ قَالَ: إِنَّمَا فُعِلَ ذَلِكَ مِنْ أَجْلِ الدَّمِ",
+    "e": "He was asked about a man holding his right hand with his left. He said: That was only done because of the blood.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "أي ليجري الدم في اليدين إذا طال القيام، وهو قريب من قول مالك في النافلة: يعين به نفسه. ويشهد لأن الإرسال كان عمل أهل المدينة ما رواه أبو زرعة الدمشقي عن بكر بن عمرو:",
+   "pEn": "That is, to keep the blood moving in the hands during long standing, which is close to Malik's words on voluntary prayer, \"to help oneself\". That letting the hands hang was the practice of Medina is supported by what Abu Zur'a of Damascus reports from Bakr ibn Amr:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "تاريخ أبي زرعة الدمشقي",
+    "a": "أبو زرعة الدمشقي",
+    "p": "ص ٦٢٢–٦٢٣",
+    "x": "أَنَّهُ لَمْ يَرَ أَبَا أُمَامَةَ - يَعْنِي ابْنَ سَهْلٍ - وَاضِعًا إِحْدَى يَدَيْهِ عَلَى الْأُخْرَى قَطٌّ، وَلَا أَحَدًا مِنْ أَهْلِ الْمَدِينَةِ، حَتَّى قَدِمَ الشَّامَ، فَرَأَى الْأَوْزَاعِيَّ، وَنَاسًا يَضَعُونَهُ",
+    "e": "He never saw Abu Umama, meaning Ibn Sahl, placing one hand on the other, nor anyone of the people of Medina, until he came to Syria and saw al-Awza'i and others doing it.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "دليل القائلين بالقبض وجوابه: أقوى ما يستدلون به حديث سهل بن سعد في صحيح البخاري وموطأ مالك، وهذا لفظه كما نقله ابن تيمية:",
+   "pEn": "The other view and its answer: their strongest evidence is the hadith of Sahl ibn Sa'd in Sahih al-Bukhari and Malik's Muwatta'. Here it is as Ibn Taymiyya quotes it:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "شرح عمدة الفقه",
+    "a": "ابن تيمية",
+    "p": "ج ٢ ص ٦٦١",
+    "x": "وعن أبي حازم عن سهل بن سعد قال: كان الناس يؤمرون أن يضع الرجلُ اليد اليمنى على ذراعه اليسرى في الصلاة. قال أبو حازم: ولا أعلمه إلا ينمي ذلك إلى رسول الله ﷺ",
+    "e": "From Abu Hazim, from Sahl ibn Sa'd: People were instructed to place the right hand on the left forearm in prayer. Abu Hazim said: I only know that he attributes it to the Messenger of God ﷺ.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "والجواب من ثلاثة وجوه: أولًا، مالك نفسه روى هذا الحديث في الموطأ، ثم قال في المدونة: «لَا أَعْرِفُ ذَلِكَ فِي الْفَرِيضَةِ»، فراوي الحديث وإمام أهل المدينة لم يفهم منه أنه سنة الفريضة الدائمة. ثانيًا، لفظ «كان الناس يؤمرون» لا يسمّي الآمر، ولذلك قال راويه أبو حازم بعده ما تقدم، فرفعه إلى النبي ﷺ ظنٌّ من الراوي لا تصريح. ثالثًا، ترك القبض أوفق لأصل السكون في الصلاة الذي جاء فيه الأمر الصريح «اسكنوا في الصلاة»، كما في المسألة الثانية.",
+   "pEn": "The answer has three parts. First, Malik himself narrated this hadith in the Muwatta', then said in the Mudawwana: \"I do not know that in the obligatory prayer.\" The narrator of the hadith, the imam of Medina, did not take it as the permanent Sunna of obligatory prayer. Second, \"people were instructed\" does not name who gave the instruction, which is why its narrator Abu Hazim added the remark quoted above. Linking it to the Prophet ﷺ is the narrator's belief, not an explicit statement. Third, leaving the hands free fits better with the principle of stillness, for which there is an explicit command, \"Be still in prayer\", as the second point shows.",
+   "ext": 1
   },
   {
    "h": "عند الركوع والرفع: بلا رفع لليدين",
@@ -84,6 +265,101 @@
    "eSw": "Imamu Malik: «Sijui kuinua mikono katika takbiri yoyote ya swala, wakati wa kushuka wala kuinuka, isipokuwa mwanzoni.»"
   },
   {
+   "p": "يرفع الإباضية أيديهم في تكبيرة الإحرام فقط، ولا يرفعونها عند الركوع والرفع منه والقيام من التشهد. ودليلهم حديث رواه الإباضية وغيرهم:",
+   "pEn": "Ibadis raise their hands only for the opening takbir, not when bowing, rising from it, or standing up after the tashahhud. Their evidence is a hadith narrated by Ibadis and others alike:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "الجامع الصحيح: مسند الإمام الربيع بن حبيب",
+    "a": "رقم ٢١٣",
+    "p": "ص ٥٨",
+    "x": "أَبُو عُبَيْدَةَ عَنْ جَابِرِ بْنِ زَيْدٍ عَنِ ابْنِ عَبَّاسٍ عَنِ النَّبِيءِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «كَأَنِّي بِقَوْمٍ يَأْتُونَ مِنْ بَعْدِي يَرْفَعُونَ أَيْدِيَهُمْ فِي الصَّلاَةِ كَأَنَّهَا أَذْنَابُ خَيْلٍ شُمُسٍ».",
+    "e": "Abu Ubayda, from Jabir ibn Zayd, from Ibn Abbas, from the Prophet ﷺ, who said: \"It is as if I see people coming after me raising their hands in prayer as though they were the tails of restless horses.\"",
+    "kind": "ou"
+   },
+   "ext": 1
+  },
+  {
+   "p": "والخيل الشُّمُس: النافرة التي لا تستقر، تحرّك أذنابها. والحديث نفسه رواه جابر بن سمرة، وهذا لفظه عند البيهقي:",
+   "pEn": "Restless horses are skittish horses that will not settle and keep flicking their tails. The same hadith is narrated by Jabir ibn Samura; this is al-Bayhaqi's wording:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "السنن الكبرى",
+    "a": "البيهقي، ط العلمية",
+    "p": "ج ٢ ص ٣٩٨",
+    "x": "مَا لِيَ أَرَاكُمْ رَافِعِي أَيْدِيكُمْ كَأَنَّهَا أَذْنَابُ خَيْلٍ شُمْسٍ اسْكُنُوا فِي الصَّلَاةِ",
+    "e": "Why do I see you raising your hands as though they were the tails of restless horses? Be still in prayer.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "ورواه أيضًا أبو داود في سننه (ت محيي الدين ١/ ٢٦٢) وأحمد في مسنده (ط الرسالة ٣٤/ ٤٨٨)، وقال البيهقي بعد أن ساقه: «رواه مسلم في الصحيح».",
+   "pEn": "Abu Dawud also narrates it in his Sunan (ed. Muhyi al-Din 1/262), and Ahmad in his Musnad (al-Risala ed. 34/488). After citing it, al-Bayhaqi says: \"Muslim narrated it in the Sahih.\"",
+   "ext": 1
+  },
+  {
+   "p": "وروى ابن أبي شيبة عن مجاهد، وهو من أخص تلاميذ ابن عمر:",
+   "pEn": "Ibn Abi Shayba reports from Mujahid, one of Ibn Umar's closest students:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "المصنف",
+    "a": "ابن أبي شيبة، ت الحوت، رقم ٢٤٥٢",
+    "p": "ج ١ ص ٢١٤",
+    "x": "مَا رَأَيْتُ ابْنَ عُمَرَ، يَرْفَعُ يَدَيْهِ إِلَّا فِي أَوَّلِ مَا يَفْتَتِحُ",
+    "e": "I never saw Ibn Umar raise his hands except at the very start of the prayer.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "وإنصافًا: الإمام أحمد خطّأ مجاهدًا في هذه الرواية، وقال إن نافعًا وسالمًا أعلم بحديث ابن عمر، وهما يرويان عنه الرفع. فهي رواية مختلف فيها، ونذكرها لأن الخلاف في المسألة قديم حتى في النقل عن الصحابي الواحد.",
+   "pEn": "To be fair: Imam Ahmad judged Mujahid mistaken in this report and said that Nafi' and Salim, who report raising from Ibn Umar, knew his hadith better. So this report is disputed. We mention it because the disagreement is old, even in what is reported from a single Companion.",
+   "ext": 1
+  },
+  {
+   "p": "الخلاف في التأويل لا في الصحة: الفريق الآخر يحمل الحديث على الإشارة باليد عند السلام، لأنه جاء في رواية أخرى لجابر بن سمرة ذكرُ الإشارة عند التسليم. وبهذا التأويل قال البخاري:",
+   "pEn": "The disagreement is about interpretation, not authenticity. The other side reads the hadith as referring to gesturing with the hands at the salam, because another narration from Jabir ibn Samura mentions gesturing at the taslim. Al-Bukhari takes this view:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "قرة العينين برفع اليدين في الصلاة",
+    "a": "البخاري",
+    "p": "ص ٣١",
+    "x": "فَإِنَّمَا كَانَ هَذَا فِي التَّشَهُّدِ لَا فِي الْقِيَامِ",
+    "e": "This was only in the tashahhud, not in the standing.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "وأجاب الإمام ابن بركة العُماني بأن المخالف يسلّم بصحة الحديث، وإنما يخالف في معناه:",
+   "pEn": "The Omani imam Ibn Baraka answered that the other side accepts the hadith as sound and only differs on its meaning:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "كتاب الجامع",
+    "a": "ابن بركة",
+    "p": "ج ١ ص ٤٩٣",
+    "x": "فلم يختلف معنا من خالفنا في رفع اليدين في صحة هذه الرواية، وإنَّما خالفونا في تأويل الخبر",
+    "e": "Those who differ with us on raising the hands do not dispute the soundness of this narration; they only differ with us on how to interpret the report.",
+    "kind": "ou"
+   },
+   "ext": 1
+  },
+  {
+   "p": "ويؤيد ذلك ثلاثة أمور: لفظ «اسكنوا في الصلاة» عام يشمل كل حركة ليست من الصلاة؛ ورواية المسند بلفظ «يَرْفَعُونَ أَيْدِيَهُمْ فِي الصَّلاَةِ» وصف للرفع لا للإشارة عند السلام؛ وتشبيه الأيدي بأذناب الخيل يناسب رفعها وخفضها مرة بعد مرة، وهذه صفة الرفع في الركوع والرفع منه. ويوافق الإباضية في ترك الرفع بعد تكبيرة الإحرام مذهبُ الحنفية، وهو المشهور عند المالكية.",
+   "pEn": "Three things support this. \"Be still in prayer\" is general and covers every movement that is not part of the prayer. The Musnad's wording, \"raising their hands in prayer\", describes raising, not gesturing at the salam. And likening hands to horses' tails fits hands going up and down again and again, which is what raising at bowing and rising looks like. The Hanafi school agrees with the Ibadis in not raising after the opening takbir, and it is also the well-known Maliki position.",
+   "ext": 1
+  },
+  {
    "h": "في الفجر: بلا قنوت",
    "hEn": "At Fajr: no qunut",
    "hUr": "فجر میں: قنوت نہیں",
@@ -110,6 +386,27 @@
    "eUr": "ایک صحابی سے پوچھا گیا کہ کیا نبی ﷺ اور چاروں خلفاء قنوت پڑھتے تھے: «بیٹا، یہ بدعت ہے۔»",
    "eFr": "Un Compagnon, interrogé sur le qunût du Prophète ﷺ et des quatre califes : « Mon fils, c'est une innovation. »",
    "eSw": "Sahaba mmoja, alipoulizwa kama Mtume ﷺ na makhalifa wanne walisoma kunuti: «Mwanangu, ni bid'a.»"
+  },
+  {
+   "p": "ورواه الترمذي أيضًا، وقال عقبه:",
+   "pEn": "Al-Tirmidhi also narrates it, and comments:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "سنن الترمذي",
+    "a": "الترمذي، ت شاكر",
+    "p": "ج ٢ ص ٢٥٣",
+    "x": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَالعَمَلُ عَلَيْهِ عِنْدَ أَكْثَرِ أَهْلِ العِلْمِ",
+    "e": "This hadith is hasan sahih, and most scholars act on it.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "فهذا صحابي صلى خلف النبي ﷺ والخلفاء الأربعة، وسمّى القنوت محدثًا. وبترك القنوت في الفجر قال الحنفية والحنابلة أيضًا، فالإباضية فيه مع جمهور الأمة لا خارجها.",
+   "pEn": "Here is a Companion who prayed behind the Prophet ﷺ and the four caliphs, calling the qunut a later addition. The Hanafis and Hanbalis also leave out the qunut at dawn, so the Ibadis are with most of the Muslim community on this, not outside it.",
+   "ext": 1
   },
   {
    "h": "في التشهد",
@@ -152,6 +449,155 @@
    "eUr": "ابو سعید الکدمی: ہمارے اصحاب کے نزدیک سلام ایک ہی ہے، جس کے ساتھ دائیں اور بائیں رخ پھیرا جاتا ہے۔",
    "eFr": "Abû Sa'îd al-Kudamî : selon nos savants, le salut est unique, et l'on se tourne avec lui à droite et à gauche.",
    "eSw": "Abu Sa'id al-Kudami: kwa wenzetu salamu ni moja, ukigeuka nayo kulia na kushoto."
+  },
+  {
+   "p": "يختم الإباضية صلاتهم بتسليمة واحدة. وهذه أقوى مسائل الباب حجةً، لأن جواز الاقتصار عليها محل إجماع نقله إمام من أئمة الخلاف. ففي صفة تسليم أبي عبيدة مسلم بن أبي كريمة، إمام المذهب بعد جابر بن زيد:",
+   "pEn": "Ibadis end their prayer with one taslim. This is the strongest point of all, because the validity of a single taslim is a matter of consensus reported by one of the great scholars of comparative law. Here is how Abu Ubayda Muslim ibn Abi Karima, the imam of the school after Jabir ibn Zayd, made the taslim:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "موسوعة آثار الإمام أبي عبيدة",
+    "a": "أبو عبيدة مسلم بن أبي كريمة",
+    "p": "ص ٣٤٣",
+    "x": "السلام عليكم ورحمة الله وبركاته تسليمة واحدة، ثم ينصرف بوجهه عن يساره",
+    "e": "\"Peace be upon you and the mercy of God and His blessings\", one taslim, then he turns his face to his left.",
+    "kind": "ou"
+   },
+   "ext": 1
+  },
+  {
+   "p": "وفي مدونة أبي غانم الخراساني، عن أبي رجاء العطاردي:",
+   "pEn": "In the Mudawwana of Abu Ghanim al-Khurasani, from Abu Raja' al-Utaridi:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "المدونة الكبرى",
+    "a": "أبو غانم الخراساني",
+    "p": "ص ٢٩٧",
+    "x": "صليت خلف أبي بكر وعمر وعثمان فسلموا تسليمة واحدة",
+    "e": "I prayed behind Abu Bakr, Umar and Uthman, and they made one taslim.",
+    "kind": "ou"
+   },
+   "ext": 1
+  },
+  {
+   "p": "وذكر أبو غانم في الموضع نفسه التسليمة الواحدة عن أنس بن مالك ومحمد بن سيرين. وعن عائشة رضي الله عنها مرفوعًا:",
+   "pEn": "In the same place Abu Ghanim reports the single taslim from Anas ibn Malik and Muhammad ibn Sirin. From Aisha, may God be pleased with her, attributed to the Prophet:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "صحيح ابن خزيمة",
+    "a": "ابن خزيمة",
+    "p": "ج ١ ص ٣٨٢",
+    "x": "كَانَ يُسَلِّمُ فِي الصَّلَاةِ تَسْلِيمَةً وَاحِدَةً تِلْقَاءَ وَجْهِهِ يَمِيلُ إِلَى الشِّقِّ الْأَيْمَنِ شَيْئًا",
+    "e": "He used to make one taslim in prayer, facing forward, turning slightly to the right.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "ونبّه البيهقي عقبه إلى أن زهير بن محمد تفرّد به. وروى ابن ماجه نحوه عن سهل بن سعد، وتكلّم فيه شرّاحه من جهة راويه عبد المهيمن بن عباس، ونقلوا تضعيف البخاري الشديد له (تحفة الأحوذي ٢/ ١٦٢). فالأحاديث المرفوعة في التسليمة الواحدة متكلَّم فيها عند المحدّثين، ولذلك فالعمدة في المسألة على عمل الصحابة والإجماع على الإجزاء. وقد جمع ابن المنذر الآثار في هذا، فروى عن أنس:",
+   "pEn": "Al-Bayhaqi commented: \"Zuhayr ibn Muhammad is alone in narrating it.\" Ibn Majah narrates something similar from Sahl ibn Sa'd, and its commentators criticised it because of its narrator Abd al-Muhaymin ibn Abbas, quoting al-Bukhari's verdict on him: \"his hadiths are rejected\" (Tuhfat al-Ahwadhi 2/162). The hadith scholars have reservations about the reports attributed to the Prophet on a single taslim, so the main support for this point is the practice of the Companions and the consensus that it is valid. Ibn al-Mundhir gathered the reports on this. From Anas:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "الأوسط",
+    "a": "ابن المنذر",
+    "p": "ج ٣ ص ٢٢٢",
+    "x": "صَلَّيْتُ مَعَ أَنَسٍ فَكَانَ يُسَلِّمُ تَسْلِيمَةً وَاحِدَةً: السَّلَامُ عَلَيْكُمْ",
+    "e": "I prayed with Anas, and he made one taslim: \"Peace be upon you.\"",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "الأوسط",
+    "a": "ابن المنذر، عن عائشة",
+    "p": "ج ٣ ص ٢٢٢",
+    "x": "أَنَّهَا كَانَتْ تُسَلِّمُ تَسْلِيمَةً وَاحِدَةً قُبَالَةَ وَجْهِهَا: السَّلَامُ عَلَيْكُمْ",
+    "e": "She used to make one taslim facing forward: \"Peace be upon you.\"",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "الأوسط",
+    "a": "ابن المنذر، عن أهل المدينة",
+    "p": "ج ٣ ص ٢٢٣",
+    "x": "كَانَ مَسْجِدُ الْمُهَاجِرِينَ يُسَلِّمُونَ تَسْلِيمَةً وَاحِدَةً",
+    "e": "The mosque of the Muhajirun used to make one taslim.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "وذكر أن التسليمة الواحدة مروية عن ابن عمر وأنس وعائشة وسلمة بن الأكوع والحسن البصري وابن سيرين وعمر بن عبد العزيز، وبها قال مالك والأوزاعي. ثم قال كلمته الفاصلة:",
+   "pEn": "He states that the single taslim is reported from Ibn Umar, Anas, Aisha, Salama ibn al-Akwa', al-Hasan al-Basri, Ibn Sirin and Umar ibn Abd al-Aziz, and that Malik and al-Awza'i held it. Then he gives the decisive line:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "الأوسط",
+    "a": "ابن المنذر",
+    "p": "ج ٣ ص ٢٢٣",
+    "x": "قَالَ أَبُو بَكْرٍ: وَكُلُّ مَنْ أَحْفَظُ عَنْهُ مِنْ أَهْلِ الْعِلْمِ يُجِيزُ صَلَاةَ مَنِ اقْتَصَرَ عَلَى تَسْلِيمَةٍ",
+    "e": "Abu Bakr [Ibn al-Mundhir] said: Every scholar whose view I know accepts the prayer of one who makes only one taslim.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "دليل القائلين بالتسليمتين: رُوي التسليم مرتين عن أبي بكر وعلي وعمار وابن مسعود (الأوسط ٣/ ٢٢٠–٢٢١)، وفيه أحاديث معروفة، ولا ننكر ذلك. لكن الفرق بين القولين أن من سلّم واحدة صحت صلاته بإجماع من حفظ عنهم ابن المنذر، ومن سلّم ثنتين فقد زاد ما اختُلف فيه. والإباضية أخذوا بالقدر المتفق على إجزائه، وهو عمل الخلفاء في رواية أبي رجاء، وعمل مسجد المهاجرين.",
+   "pEn": "The view of two taslims: two taslims are reported from Abu Bakr, Ali, Ammar and Ibn Mas'ud (al-Awsat 3/220–221), and there are well-known hadiths on it. We do not deny this. The difference is that whoever makes one taslim has a valid prayer by the consensus Ibn al-Mundhir reports, while whoever makes two has added something disputed. The Ibadis took the amount that everyone agrees is enough, which was the practice of the caliphs in Abu Raja''s report and of the mosque of the Muhajirun.",
+   "ext": 1
+  },
+  {
+   "h": "بعد الفاتحة: بلا تأمين",
+   "hEn": "After al-Fatiha: no amin",
+   "ext": 1
+  },
+  {
+   "p": "لا يقول الإباضية آمين في الصلاة. والأصل عندهم أن الصلاة لا يدخلها إلا ما ثبت أنه منها، لحديث معاوية بن الحكم في صحيح مسلم:",
+   "pEn": "Ibadis do not say amin in prayer. Their principle is that nothing enters the prayer unless it is established as part of it, based on the hadith of Mu'awiya ibn al-Hakam in Sahih Muslim:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "التحقيق في أحاديث الخلاف",
+    "a": "ابن الجوزي، وقال: انفرد بإخراجه مسلم",
+    "p": "ج ١ ص ٣٣٠",
+    "x": "إِنَّ هَذِهِ الصَّلَاةَ لَا يَصْلُحُ فِيهَا شَيْءٌ مِنْ كَلَامِ النَّاسِ إِنَّمَا هِيَ التَّسْبِيحُ وَالتَّكْبِيرُ وَقِرَاءَةُ الْقُرْآنِ",
+    "e": "Nothing of people's speech is fit for this prayer; it is only glorification, takbir and recitation of the Qur'an.",
+    "kind": "th"
+   },
+   "ext": 1
+  },
+  {
+   "p": "وآمين ليست من القرآن باتفاق، ولذلك عدّها بعض علماء الإباضية من كلام الناس. قال مصحح «قواعد الإسلام» للجيطالي:",
+   "pEn": "Everyone agrees amin is not part of the Qur'an, which is why some Ibadi scholars counted it as people's speech. The editor of al-Jitali's Qawa'id al-Islam wrote:",
+   "ext": 1
+  },
+  {
+   "quote": {
+    "b": "قواعد الإسلام",
+    "a": "الجيطالي، حاشية المصحح",
+    "p": "ج ١ ص ٤٠١",
+    "x": "أَمَّا زِيَادَةُ \"آمِينَ\" بَعْدَ قِرَاءَةِ الْفَاتِحَةِ فَلَمْ تَثَبُتْ عِنْدَ أَصْحَابِنَا، وَإِنْ تَبَتَتْ عِنْدَ غَيْرِنَا مِنْ عُلَمَاءِ الإِسْلَامِ",
+    "e": "As for adding \"amin\" after reciting al-Fatiha, it is not established in the view of our scholars, even though it is established in the view of other scholars of Islam.",
+    "kind": "ou"
+   },
+   "ext": 1
+  },
+  {
+   "p": "ونبّه البسيوي في جامعه إلى أن التأمين لو كان ثابتًا من سنن الصلاة الدائمة لاشتهر نقله كما اشتهر قول: سمع الله لمن حمده. وإنصافًا للقول الآخر: القائلون بالتأمين يستدلون بأحاديث في الصحيحين، وهي عندهم ثابتة، وقد اعترف بذلك النص الإباضي نفسه: «وَإِنْ تَبَتَتْ عِنْدَ غَيْرِنَا». فالخلاف هنا في ثبوت الرواية عند كل فريق، لا في تعظيم السنة. وفي المذهب نفسه من يصحح صلاة من صلى خلف من يؤمّن، كالشيخ خميس الشقصي صاحب منهج الطالبين، كما نقل المصحح في الموضع نفسه.",
+   "pEn": "Al-Bisyawi pointed out in his Jami' that if amin were an established, regular part of the prayer, it would be reported as widely as \"sami'a Allahu liman hamidah\". To be fair to the other view: those who say amin rely on hadiths in al-Bukhari and Muslim, which are established in their view, and the Ibadi text itself acknowledges this: \"even though it is established in the view of others\". The disagreement here is over whether the report is established for each side, not over respect for the Sunna. Within the school itself some, like Shaykh Khamis al-Shaqsi, author of Manhaj al-Talibin, accept the prayer of one who prays behind someone who says amin, as the same editor notes.",
+   "ext": 1
   },
   {
    "h": "في السفر والمطر",
@@ -201,6 +647,159 @@
    "eUr": "السالمی: «زیادہ صحیح یہ ہے کہ جائز ہے، جب تک وہ کوئی ایسا کام نہ کرے جو اسے باطل کر دے۔»",
    "eFr": "Al-Sâlimî : « L'avis le plus juste est que c'est permis, tant qu'il ne fait rien qui l'annule. »",
    "eSw": "Al-Salimi: «Kauli sahihi zaidi ni kwamba inajuzu, madamu hafanyi kinachoibatilisha.»"
+  },
+  {
+   "h": "جدول المقارنة بين المذاهب",
+   "hEn": "Comparison table of the schools",
+   "ext": 1
+  },
+  {
+   "p": "خلاصة بعبارتنا للمشهور في كل مذهب، وفي كل مذهب روايات وأقوال أخرى.",
+   "pEn": "Our own summary of the well-known position in each school; each school has other narrations and views too.",
+   "ext": 1
+  },
+  {
+   "table": [
+    [
+     "المسألة",
+     "الإباضية",
+     "المالكية",
+     "الحنفية",
+     "الشافعية",
+     "الحنابلة"
+    ],
+    [
+     "اليدان في القيام",
+     "إرسال",
+     "إرسال في الفريضة",
+     "قبض تحت السرة",
+     "قبض تحت الصدر",
+     "قبض تحت السرة"
+    ],
+    [
+     "رفع اليدين بعد الإحرام",
+     "لا يرفع",
+     "لا يرفع في المشهور",
+     "لا يرفع",
+     "يرفع",
+     "يرفع"
+    ],
+    [
+     "التسليم",
+     "واحدة",
+     "واحدة للإمام والمنفرد",
+     "ثنتان",
+     "ثنتان",
+     "ثنتان"
+    ],
+    [
+     "القنوت في الفجر",
+     "لا",
+     "يقنت سرًّا",
+     "لا",
+     "يقنت",
+     "لا"
+    ],
+    [
+     "التأمين",
+     "لا يؤمّن",
+     "المأموم يؤمّن",
+     "سرًّا",
+     "جهرًا",
+     "جهرًا"
+    ]
+   ],
+   "tableEn": [
+    [
+     "Point",
+     "Ibadi",
+     "Maliki",
+     "Hanafi",
+     "Shafi'i",
+     "Hanbali"
+    ],
+    [
+     "Hands when standing",
+     "At the sides",
+     "At the sides in obligatory prayer",
+     "Folded below the navel",
+     "Folded below the chest",
+     "Folded below the navel"
+    ],
+    [
+     "Raising hands after the opening",
+     "No",
+     "No (well-known view)",
+     "No",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Taslim",
+     "One",
+     "One for imam and lone worshipper",
+     "Two",
+     "Two",
+     "Two"
+    ],
+    [
+     "Qunut at dawn",
+     "No",
+     "Yes, silently",
+     "No",
+     "Yes",
+     "No"
+    ],
+    [
+     "Amin",
+     "Not said",
+     "Said by the follower",
+     "Silently",
+     "Aloud",
+     "Aloud"
+    ]
+   ],
+   "ext": 1
+  },
+  {
+   "p": "يظهر من الجدول أن الإباضية ليسوا منفردين في أي مسألة: فهم مع المالكية في الإرسال والتسليمة الواحدة، ومع المالكية والحنفية في ترك الرفع، ومع الحنفية والحنابلة في ترك القنوت في الفجر.",
+   "pEn": "The table shows that the Ibadis stand alone on none of these points: they are with the Malikis on hands at the sides and the single taslim, with the Malikis and Hanafis on not raising the hands, and with the Hanafis and Hanbalis on leaving out the qunut at dawn.",
+   "ext": 1
+  },
+  {
+   "h": "الخاتمة: لماذا نرى صلاتنا الأقرب",
+   "hEn": "Conclusion: why we see our prayer as the closest",
+   "ext": 1
+  },
+  {
+   "p": "الحجة في هذا البحث لا تقوم على أن غيرنا مخطئ، بل على ثلاثة أمور يستطيع كل قارئ أن يتحقق منها بنفسه في المصادر المذكورة:",
+   "pEn": "The argument here does not rest on others being wrong. It rests on three things any reader can check in the sources cited:",
+   "ext": 1
+  },
+  {
+   "p": "أولًا: لكل مسألة سلف من الصحابة أو كبار التابعين. الإرسال عن عبد الله بن الزبير والحسن البصري والنخعي وابن سيرين، والتسليمة الواحدة عن أنس وعائشة وابن عمر ومسجد المهاجرين، وترك القنوت عن صحابي صلى خلف النبي ﷺ والخلفاء الأربعة.",
+   "pEn": "First, every point has precedent among the Companions or leading Successors: hands at the sides from Abdullah ibn al-Zubayr, al-Hasan al-Basri, al-Nakha'i and Ibn Sirin; the single taslim from Anas, Aisha, Ibn Umar and the mosque of the Muhajirun; and leaving the qunut from a Companion who prayed behind the Prophet ﷺ and the four caliphs.",
+   "ext": 1
+  },
+  {
+   "p": "ثانيًا: صلاتنا صحيحة باتفاق المذاهب كلها. من أرسل يديه لم يقل أحد ببطلان صلاته، ومن ترك الرفع بعد الإحرام كذلك، ومن سلّم واحدة صحت صلاته بإجماع من حفظ عنهم ابن المنذر، ومن ترك القنوت في الفجر فهو على قول الحنفية والحنابلة. فالصلاة على صفتنا تجمع ما اتفق الناس على صحته، وما زاد عليها فهو موضع خلاف، والأخذ بالمتفق عليه أحوط في العبادة.",
+   "pEn": "Second, our prayer is valid by the agreement of every school. No one says the prayer of someone with hands at the sides is invalid, nor of someone who does not raise the hands after the opening. A single taslim is valid by the consensus Ibn al-Mundhir reports, and leaving the qunut at dawn is the Hanafi and Hanbali view. So prayer as we perform it contains what everyone agrees is valid, and anything beyond it is disputed. Keeping to what is agreed is the safer course in worship.",
+   "ext": 1
+  },
+  {
+   "p": "ثالثًا: صلاتنا أوفق لأصل السكون. النبي ﷺ قال: «اسكنوا في الصلاة»، والإرسال وترك الرفع وترك الزيادات أقرب إلى هذا الأمر من الحركات التي اختُلف في ثبوتها. ويُضاف إلى ذلك أن صفتنا قريبة جدًّا من مذهب الإمام مالك، وهو مذهب أهل المدينة التي عاش فيها النبي ﷺ ومات.",
+   "pEn": "Third, our prayer fits the principle of stillness. The Prophet ﷺ said, \"Be still in prayer\", and keeping the hands at rest, not raising them and leaving out additions is closer to that command than movements whose basis is disputed. Our way is also very close to the school of Imam Malik, the school of Medina, where the Prophet ﷺ lived and died.",
+   "ext": 1
+  },
+  {
+   "p": "ومع هذا كله نقول ما قاله علماؤنا: إن من يصلي على غير صفتنا يتبع سنة بلغته وصحت عنده، والصلاة خلفه جائزة على الأصح عند سلفنا كما نقل مصحح «قواعد الإسلام». فالخلاف في هذه المسائل خلاف في الفروع، لا يفرّق بين المسلمين.",
+   "pEn": "With all this, we say what our scholars said: whoever prays differently from us is following a Sunna that reached him and was sound in his view, and praying behind him is permitted according to the sounder view of our predecessors, as the editor of Qawa'id al-Islam reports. These are differences in the branches of law, and they do not divide Muslims.",
+   "ext": 1
+  },
+  {
+   "p": "وقد عرض الشيخ خالد بن محمد العبدلي كثيرًا من شواهد الإرسال وترك الرفع في محاضرته عن الرفع والضم في الصلاة، ومنها أُخذت آثار مصنف ابن أبي شيبة ورواية أبي زرعة وقول مالك في الرفع، بعد مراجعتها في مصادرها.",
+   "pEn": "Shaykh Khalid ibn Muhammad al-Abdali presented much of the evidence on keeping the hands at the sides and not raising them in his lecture on raising and folding the hands in prayer. The reports from Ibn Abi Shayba's Musannaf, Abu Zur'a's report and Malik's view on raising were taken from it, after checking them in their sources.",
+   "ext": 1
   }
  ],
  "see": [
