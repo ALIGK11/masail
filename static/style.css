@@ -274,3 +274,10 @@ dialog.sharebox::backdrop{background:#0b1a17bb}
 .trnote{margin:12px auto 0;max-width:760px;padding:8px 14px;border-radius:10px;background:#fbf6ea;border:1px solid #e6d6ad;color:#6b5320;font-size:14px;text-align:center}
 .artcard .trbadge{display:block;width:max-content;max-width:100%;background:rgba(227,196,126,.14);color:#e3c47e;border:1px solid rgba(227,196,126,.55);font-size:13px}
 .artcard .trbadge.off{color:#f3dfb4;border-style:dashed}
+
+.tblwrap{overflow-x:auto;margin:14px 0}
+table.cmp{width:100%;border-collapse:collapse;font-size:16px;line-height:1.6;min-width:620px}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+table.cmp thead th{background:var(--green);color:#fff}
+table.cmp tbody th{background:#1b3b360d;color:var(--green)}
+table.cmp tbody tr:nth-child(2n) td{background:#1b3b3606}

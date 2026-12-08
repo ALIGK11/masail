@@ -390,6 +390,7 @@ function article(L, a) {
     if (b.h) { const t = bTx(L, b, 'h'); return `<h2${bidi(t, L)}>${esc(t)}</h2>`; }
     if (b.p) { const t = bTx(L, b, 'p'); return `<p${bidi(t, L)}>${esc(t)}</p>`; }
     if (b.cite || b.quote) return citeBlock(L, pre, b);
+    if (b.table) { const t = L.code === 'ar' ? b.table : (b['table' + L.sfx] || b.tableEn || b.table), d = L.code === 'ar' ? 'rtl' : 'ltr'; return `<div class="tblwrap"><table class="cmp" dir="${d}"><thead><tr>${t[0].map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.slice(1).map(r => `<tr>${r.map((c, k) => k ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`; }
     return '';
   }).join('\n');
   const see = (a.see || []).map(n => byN[n]);
