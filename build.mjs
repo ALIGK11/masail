@@ -299,6 +299,7 @@ function section(L, s) {
   <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · ${esc(L.secLabel(s))}</p>
   <h1>${esc(L.secName(s))}</h1>
 </section>
+${articles.filter(a => a.sec === s.id && hasArt(L, a)).length ? `<div class="artgrid">${articles.filter(a => a.sec === s.id && hasArt(L, a)).map(a => artCard(L, pre, a)).join('')}</div>` : ''}
 <section class="card"><ol class="qlist">${bySec[s.id].map(it => qRow(L, pre, it)).join('')}</ol></section>
 ${suggestBand(L, L.ui.dmGeneral)}`;
   write(`${L.base}${sUrl(s)}index.html`, layout(L, { pre, rel: sUrl(s), title: `${L.secName(s)} · ${L.title}`, desc: `${L.secLabel(s)}: ${L.secName(s)} — ${L.fullTitle}`, og: 'og/default.png', body, active: s.id }));
