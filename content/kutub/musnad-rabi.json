@@ -1,0 +1,32 @@
+{
+ "slug": "musnad-rabi",
+ "title": "الجامع الصحيح: مسند الإمام الربيع بن حبيب",
+ "titleEn": "Al-Jami' al-Sahih: The Musnad of Imam al-Rabi' ibn Habib",
+ "author": "الإمام الربيع بن حبيب الفراهيدي (القرن الثاني الهجري) · ترتيب أبي يعقوب الوارجلاني (ت ٥٧٠هـ)",
+ "authorEn": "Imam al-Rabi' ibn Habib al-Farahidi (2nd century AH) · arranged by Abu Ya'qub al-Warjlani (d. 570 AH)",
+ "about": "أقدم كتب الحديث عند الإباضية وأعلاها سندًا: يروي الربيع بن حبيب أكثر أحاديثه عن أبي عبيدة مسلم بن أبي كريمة عن جابر بن زيد عن الصحابة عن النبي ﷺ. رتّبه أبو يعقوب يوسف بن إبراهيم الوارجلاني على الأبواب في أربعة أجزاء، وصحّحه الإمام نور الدين السالمي.",
+ "aboutEn": "The oldest hadith collection of the Ibadi school, with very short chains: al-Rabi' ibn Habib narrates most of it from Abu Ubayda Muslim ibn Abi Karima, from Jabir ibn Zayd, from the Companions, from the Prophet ﷺ. Abu Ya'qub Yusuf ibn Ibrahim al-Warjlani arranged it by topic in four parts, and Imam Nur al-Din al-Salimi edited it.",
+ "note": "النص العربي منقول من الموسوعة الإباضية بحروفه، من طبعة دار الفتح ومكتبة الاستقامة بتصحيح السالمي، ومقسّم على أبواب الكتاب نفسها. حُذفت فقط علامات الحواشي، والنقاط بعد أرقام الأحاديث، وحواشي المحقق في فروق النسخ. والترجمة الإنجليزية من عمل الموقع، تُضاف بابًا بعد باب. ويُضاف الكتاب إلى الموقع على دفعات.",
+ "noteEn": "The Arabic text is reproduced letter for letter from the Ibadi Encyclopedia, from the Dar al-Fath and Maktabat al-Istiqama edition corrected by al-Salimi, and divided by the book's own chapters. Only footnote markers, the dots after hadith numbers and the editor's notes on manuscript variants have been removed. The English translation is the site's own and is being added chapter by chapter, as the book itself is being added in stages.",
+ "parts": [
+  {
+   "id": "iman",
+   "h": "الجزء الأول · كتاب الإيمان",
+   "hEn": "Part One · The Book of Faith"
+  }
+ ],
+ "unit": {
+  "ar": [
+   "الباب",
+   "الباب السابق",
+   "الباب التالي",
+   "ابدأ الباب الأول"
+  ],
+  "en": [
+   "Chapter",
+   "Previous chapter",
+   "Next chapter",
+   "Start the first chapter"
+  ]
+ }
+}

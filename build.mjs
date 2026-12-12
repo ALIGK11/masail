@@ -126,6 +126,7 @@ const books = (fs.existsSync(kdir) ? fs.readdirSync(kdir) : []).filter(f => f.en
   const b = JSON.parse(fs.readFileSync(path.join(kdir, f), 'utf8'));
   const ld = path.join(kdir, b.slug);
   b.lessons = fs.readdirSync(ld).filter(x => x.endsWith('.json')).sort().map(x => JSON.parse(fs.readFileSync(path.join(ld, x), 'utf8')));
+  if (b.unit) b.lessons.forEach(l => { l.unit = b.unit; });
   for (const l of b.lessons) for (const r of l.see || []) if (!items.some(x => x.n === r)) errors.push(`${b.slug}/${l.n}: «see» يشير إلى مسألة غير موجودة ${r}`);
   return b;
 });
@@ -522,7 +523,8 @@ const lS = (L, l) => T(L, l, 'sum');
 const hasLang = (L, l) => L.code === 'ar' || !!l['t' + L.sfx] && l.body.every(x => x.h ? x['h' + L.sfx] : x[L.code]);
 const bookLangs = b => ALL.filter(c => b.lessons.some(l => hasLang(LANGS[c], l)));
 const lessonLangs = l => ALL.filter(c => hasLang(LANGS[c], l));
-const lNum = (L, l) => `${L.ui.lesson} ${L.num(+l.n)}`;
+const uW = (L, l, i, d) => (l && l.unit && (l.unit[L.code] || l.unit.en) || [])[i] || d;
+const lNum = (L, l) => `${uW(L, l, 0, L.ui.lesson)} ${L.num(+l.n)}`;
 const bUrl = b => `kitab/${b.slug}/`;
 const lUrl = (b, l) => `kitab/${b.slug}/${l.n}/`;
 const TRN = {
@@ -561,7 +563,7 @@ function bookPage(L, b) {
   <p class="crumb"><a href="${link(pre, L.base)}">${L.ui.home}</a> · <a href="${link(pre, L.base + 'kutub/')}">${L.ui.books}</a></p>
   <header class="arthead"><small>${L.ui.author}: ${esc(T(L, b, 'author'))}</small><h1>${esc(bT(L, b))}</h1>${bookBadge(L, b)}${L.code !== 'ar' ? `<p class="ar" lang="ar" dir="rtl">${esc(b.title)}</p>` : `<p class="en" lang="en" dir="ltr">${esc(b.titleEn)}</p>`}</header>
   <div class="artbody"><p>${esc(T(L, b, 'about'))}</p><p class="artnote">${esc(T(L, b, 'note'))}</p>
-  <p><a class="btn" href="${link(pre, L.base + lUrl(b, b.lessons.find(l => hasLang(L, l))))}">${L.ui.startBook} ${L.dir === 'rtl' ? '←' : '→'}</a></p></div>
+  <p><a class="btn" href="${link(pre, L.base + lUrl(b, b.lessons.find(l => hasLang(L, l))))}">${uW(L, b.lessons[0], 3, L.ui.startBook)} ${L.dir === 'rtl' ? '←' : '→'}</a></p></div>
   ${parts}
 </article>${suggestBand(L, L.ui.dmGeneral + bT(L, b) + ': ')}`;
   write(`${L.base}${bUrl(b)}index.html`, layout(L, { pre, rel: bUrl(b), title: `${bT(L, b)} · ${L.title}`, desc: T(L, b, 'about'), og: 'og/default.png', body, active: 'kutub', type: 'book', alts: bookLangs(b) }));
@@ -590,7 +592,7 @@ function lessonPage(L, b, l, i) {
   ${see.length ? `<section class="card"><h2 class="relh">${L.ui.related}</h2><ol class="qlist" lang="${QL.code}" dir="${QL.dir}">${see.map(it => qRow(QL, pre, it)).join('')}</ol></section>` : ''}
   <div class="actions"><button type="button" class="btn" data-copy-link="${esc(abs(L.base + lUrl(b, l)))}">${L.ui.copy}</button>
   <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(L.ui.dmGeneral + bT(L, b) + ' · ' + lNum(L, l) + ': ')}">${IG_SVG} ${L.ui.suggest}</a></div>
-  <nav class="pager">${prev ? `<a href="${link(pre, L.base + lUrl(b, prev))}">${L.dir === 'rtl' ? '→' : '←'} ${L.ui.prevL}<small>${esc(lT(L, prev))}</small></a>` : '<span></span>'}${next ? `<a class="next" href="${link(pre, L.base + lUrl(b, next))}">${L.ui.nextL} ${L.dir === 'rtl' ? '←' : '→'}<small>${esc(lT(L, next))}</small></a>` : '<span></span>'}</nav>
+  <nav class="pager">${prev ? `<a href="${link(pre, L.base + lUrl(b, prev))}">${L.dir === 'rtl' ? '→' : '←'} ${uW(L, l, 1, L.ui.prevL)}<small>${esc(lT(L, prev))}</small></a>` : '<span></span>'}${next ? `<a class="next" href="${link(pre, L.base + lUrl(b, next))}">${uW(L, l, 2, L.ui.nextL)} ${L.dir === 'rtl' ? '←' : '→'}<small>${esc(lT(L, next))}</small></a>` : '<span></span>'}</nav>
 </article></div></div>`;
   write(`${L.base}${lUrl(b, l)}index.html`, layout(L, { pre, wide: true, rel: lUrl(b, l), title: `${lT(L, l)} · ${bT(L, b)}`, desc: `${lNum(L, l)}: ${lS(L, l)}`, og: 'og/default.png', body, active: 'kutub', type: 'article', alts: lessonLangs(l),
     ld: [ldArticle(L, L.base + lUrl(b, l), lT(L, l), lS(L, l), { isPartOf: { '@type': 'Book', name: b.title, alternateName: b.titleEn, author: { '@type': 'Person', name: b.author || T(L, b, 'author') }, url: abs(L.base + bUrl(b)) } }),
