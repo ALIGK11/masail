@@ -36,6 +36,46 @@ for (const it of items) { if (seen.has(it.n)) errors.push(`الرقم ${it.n} م
 for (const it of items) for (const r of it.see || []) if (!items.some(x => x.n === r)) errors.push(`${it.n}: «see» يشير إلى مسألة غير موجودة ${r}`);
 if (errors.length) { console.error('توقف البناء:\n- ' + errors.join('\n- ')); process.exit(1); }
 
+// ---------- منشور جاهز (شرائح كاروسيل) ----------
+const pUrl = n => `post/${n}/`;
+const PUI = {
+  ar: { q: 'سؤال', a: 'الجواب', th: 'من كتب المذاهب الأخرى', ou: 'من كتب الإباضية', note: 'تنبيه', swipe: 'اسحب للدليل', full: 'المسألة كاملة بالمصادر والصفحات', dl: 'تحميل الصور', back: 'رجوع إلى المسألة', how: 'منشور جاهز: صوّر كل شريحة أو حمّلها صورًا، وانشرها كاروسيل. كل النصوص منقولة بحروفها من مصادرها.', making: 'جارٍ التجهيز…' },
+  en: { q: 'Question', a: 'The answer', th: 'From the books of other schools', ou: 'From Ibadi books', note: 'Note', swipe: 'Swipe for the evidence', full: 'Full question with sources and page numbers', dl: 'Download images', back: 'Back to the question', how: 'Ready-made post: screenshot each slide or download them as images and post them as a carousel. Every quoted text is copied word for word from its source.', making: 'Preparing…' }
+};
+const excerpt = (x, max) => { const t = plain(x); if (t.length <= max) return x; const m = [...String(x).matchAll(/\[\[([\s\S]*?)\]\]/g)].map(r => r[1]); if (m.length) { const j = m.map(v => `[[${v}]]`).join(' … '); if (plain(j).length <= max * 1.25) return '… ' + j + ' …'; return '… [[' + m[0] + ']] …'; } return t.slice(0, max).replace(/\s+\S*$/, '') + ' …'; };
+function postPage(L, it) {
+  const pre = L.base ? '../../../' : '../../', P = PUI[L.code], ar = L.code === 'ar';
+  const brand = `<div class="pbrand"><img src="${pre}logo-192.png" alt=""><span><b>AHL AL-ISTIQAMA</b><small>أهل الاستقامة · <span dir="ltr">${esc(site.handle)}</span></small></span></div>`;
+  const slides = [];
+  slides.push({ cls: 'cover', html: `${brand}<div class="pmid"><p class="plbl">${P.q} · ${esc(L.badge(it, posInSec(it)))}</p><h1 class="fit"${bidi(L.q(it), L)}>${esc(L.q(it))}</h1></div><p class="pfoot">${P.swipe} ${ar ? '←' : '→'}</p>` });
+  for (const s of sourcesOf(it)) {
+    if (!s || !s.x) continue;
+    const lbl = s.label || (s.kind === 'th' ? P.th : P.ou);
+    const head = `<p class="ppill ${s.kind}">${esc(lbl)}</p><p class="pbook" lang="ar" dir="rtl"><b>${esc(s.b)}</b><span>${esc(s.a)}${s.p ? ' · ' + esc(s.p) : ''}</span></p>`;
+    const body = ar
+      ? `<div class="fit"><p class="ptext" lang="ar" dir="rtl">«${rich(excerpt(s.x, 430))}»</p></div>`
+      : `<div class="fit"><p class="ptr">${esc(L.e(s) || '')}</p><p class="ptext small" lang="ar" dir="rtl">«${rich(excerpt(s.x, 200))}»</p></div>`;
+    slides.push({ cls: 'src ' + s.kind, html: `${brand}${head}${body}` });
+  }
+  const k = L.k(it);
+  slides.push({ cls: 'ans', html: `${brand}<div class="pmid"><p class="plbl">${P.a}</p><div class="fit pk"${bidi(k, L)}>${rich(k)}</div></div>` });
+  const nt = String(L.nt(it) || '').replace(/^\s*(تنبيه|Note)\s*[:：]\s*/, '');
+  if (nt && plain(nt).length < 520 && (ar || !isAr(nt))) slides.push({ cls: 'note', html: `${brand}<div class="pmid"><p class="plbl">${P.note}</p><div class="fit pk"${bidi(nt, L)}>${rich(nt)}</div></div>` });
+  const url = abs(L.base + mUrl(it.n)).replace(/^https?:\/\//, '');
+  slides.push({ cls: 'end', html: `${brand}<div class="pmid"><p class="plbl">${P.full}</p><p class="purl" dir="ltr">${esc(url)}</p><p class="phandle" dir="ltr">${esc(site.handle)}</p></div>` });
+  const n = slides.length;
+  const html = `<!doctype html><html lang="${L.code}" dir="${L.dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(L.q(it))} · ${esc(L.title)}</title><meta name="robots" content="noindex"><link rel="canonical" href="${esc(abs(L.base + mUrl(it.n)))}">
+<link rel="stylesheet" href="${pre}post.css"></head><body>
+<header class="ptop"><a href="${link(pre, L.base + mUrl(it.n))}">${ar ? '→' : '←'} ${P.back}</a><button type="button" id="pdl" data-making="${P.making}">${P.dl}</button><p>${P.how}</p></header>
+<main class="pdeck" data-name="${esc(String(it.n))}-${L.code}">
+${slides.map((x, i) => `<section class="slide ${x.cls}"><div class="sin">${x.html}<span class="pnum" dir="ltr">${i + 1}/${n}</span></div></section>`).join('\n')}
+</main>
+<script src="${pre}html-to-image.js" defer></script>
+<script src="${pre}post.js" defer></script></body></html>`;
+  write(`${L.base}${pUrl(it.n)}index.html`, html);
+}
+
 // ---------- المقالات ----------
 const adir = path.join(ROOT, 'content/maqalat');
 const articles = (fs.existsSync(adir) ? fs.readdirSync(adir) : [])
@@ -349,6 +389,7 @@ function masala(L, it, i) {
   ${artsFor(it.n).length ? `<nav class="see arts"><h2>${ui.explain}</h2><ul>${artsFor(it.n).map(a => `<li><a href="${link(pre, L.base + 'maqala/' + a.slug + '/')}"><span class="num" lang="en">✦</span><span${bidi(aT(L, a), L)}>${esc(aT(L, a))}</span></a></li>`).join('')}</ul></nav>` : ''}
   ${see.length ? `<nav class="see"><h2>${ui.see}</h2><ul>${see.map(x => `<li><a href="${link(pre, L.base + mUrl(x.n))}"><span class="num" lang="en">${esc(x.n)}</span><span${bidi(L.q(x), L)}>${esc(L.q(x))}</span></a></li>`).join('')}</ul></nav>` : ''}
   <div class="actions">
+    <a class="btn gold" href="${link(pre, L.base + pUrl(it.n))}">${L.code === 'ar' ? 'منشور جاهز للنشر' : 'Ready-made post'}</a>
     <button type="button" class="btn gold" data-share-image>${ui.share}</button>
     <button type="button" class="btn" data-copy-link="${esc(abs(L.base + mUrl(it.n)))}">${ui.copy}</button>
     <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(ui.dmMsg(it))}">${IG_SVG} ${ui.suggest}</a>
@@ -573,6 +614,7 @@ for (const L of [LANGS.ar, LANGS.en]) {
   home(L);
   site.sections.forEach(s => section(L, s));
   items.forEach((it, i) => masala(L, it, i));
+  items.forEach(it => postPage(L, it));
   articles.forEach(a => article(L, a));
   articlesIndex(L);
   videos.forEach(v => videoPage(L, v)); if (videos.length) videosIndex(L);
