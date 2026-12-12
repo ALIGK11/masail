@@ -47,7 +47,7 @@ function postPage(L, it) {
   const pre = L.base ? '../../../' : '../../', P = PUI[L.code], ar = L.code === 'ar';
   const brand = `<div class="pbrand"><img src="${pre}logo-192.png" alt=""><span><b>AHL AL-ISTIQAMA</b><small>أهل الاستقامة · <span dir="ltr">${esc(site.handle)}</span></small></span></div>`;
   const slides = [];
-  slides.push({ cls: 'cover', html: `${brand}<div class="pmid"><p class="plbl">${P.q} · ${esc(L.badge(it, posInSec(it)))}</p><h1 class="fit"${bidi(L.q(it), L)}>${esc(L.q(it))}</h1></div><p class="pfoot">${P.swipe} ${ar ? '←' : '→'}</p>` });
+  slides.push({ cls: 'cover', html: `${brand}<div class="pmid"><p class="plbl">${P.q} · ${esc(L.badge(it, posInSec(it)))}</p>${ar ? `<h1 class="fit">${esc(it.q)}</h1>` : `<div class="fit cv"><h1>${esc(L.q(it))}</h1><p class="par" lang="ar" dir="rtl">${esc(it.q)}</p></div>`}</div><p class="pfoot">${P.swipe} ${ar ? '←' : '→ · اسحب'}</p>` });
   for (const s of sourcesOf(it)) {
     if (!s || !s.x) continue;
     const lbl = s.label || (s.kind === 'th' ? P.th : P.ou);
@@ -58,11 +58,11 @@ function postPage(L, it) {
     slides.push({ cls: 'src ' + s.kind, html: `${brand}${head}${body}` });
   }
   const k = L.k(it);
-  slides.push({ cls: 'ans', html: `${brand}<div class="pmid"><p class="plbl">${P.a}</p><div class="fit pk"${bidi(k, L)}>${rich(k)}</div></div>` });
+  slides.push({ cls: 'ans', html: `${brand}<div class="pmid"><p class="plbl">${P.a}${ar ? '' : ' · <span lang="ar">الجواب</span>'}</p><div class="fit pk"><p class="pen"${bidi(k, L)}>${rich(k)}</p>${ar || isAr(k) ? '' : `<p class="par" lang="ar" dir="rtl">${rich(it.k)}</p>`}</div></div>` });
   const nt = String(L.nt(it) || '').replace(/^\s*(تنبيه( للأمانة)?|Note)\s*[:：]\s*/, '');
   if (nt && plain(nt).length < 520 && (ar || !isAr(nt))) slides.push({ cls: 'note', html: `${brand}<div class="pmid"><p class="plbl">${P.note}</p><div class="fit pk"${bidi(nt, L)}>${rich(nt)}</div></div>` });
   const url = abs(L.base + mUrl(it.n)).replace(/^https?:\/\//, '');
-  slides.push({ cls: 'end', html: `${brand}<div class="pmid"><p class="plbl">${P.full}</p><p class="purl" dir="ltr">${esc(url)}</p><p class="phandle" dir="ltr">${esc(site.handle)}</p></div>` });
+  slides.push({ cls: 'end', html: `${brand}<div class="pmid"><p class="plbl">${P.full}${ar ? '' : ' · المسألة كاملة بالمصادر'}</p><p class="purl" dir="ltr">${esc(url)}</p><p class="phandle" dir="ltr">${esc(site.handle)}</p></div>` });
   writeDeck(L, pre, { title: L.q(it), back: L.base + mUrl(it.n), name: `${it.n}-${L.code}`, out: `${L.base}${pUrl(it.n)}index.html`, slides });
 }
 function writeDeck(L, pre, { title, back, name, out, slides }) {
@@ -84,16 +84,17 @@ function articlePost(L, a) {
   if (!a.post || (L.code !== 'ar' && L.code !== 'en')) return;
   const pre = L.base ? '../../../' : '../../', ar = L.code === 'ar', brand = pBrand(pre), T2 = (o, k) => ar ? o[k] : (o[k + 'En'] || o[k]);
   const slides = a.post.map(x => {
-    if (x.t === 'cover') return { cls: 'cover', html: `${brand}<div class="pmid"><p class="plbl">${esc(T2(x, 'lbl') || '')}</p><h1 class="fit"${bidi(T2(x, 'h'), L)}>${esc(T2(x, 'h'))}</h1></div><p class="pfoot">${ar ? 'اسحب ←' : 'Swipe →'}</p>` };
+    const AR2 = k => ar || !x[k] ? '' : `<p class="par" lang="ar" dir="rtl">${rich(x[k])}</p>`;
+    if (x.t === 'cover') return { cls: 'cover', html: `${brand}<div class="pmid"><p class="plbl">${esc(T2(x, 'lbl') || '')}</p>${ar ? `<h1 class="fit">${esc(x.h)}</h1>` : `<div class="fit cv"><h1>${esc(T2(x, 'h'))}</h1>${AR2('h')}</div>`}</div><p class="pfoot">${ar ? 'اسحب ←' : 'Swipe → · اسحب'}</p>` };
     if (x.t === 'src') {
       const head = `<p class="ppill ou">${esc(T2(x, 'lbl'))}</p><p class="pbook" lang="ar" dir="rtl"><b>${esc(x.b)}</b><span>${esc(x.a)}${x.p ? ' · ' + esc(x.p) : ''}</span></p>`;
       const body = ar ? `<div class="fit"><p class="ptext" lang="ar" dir="rtl">«${rich(x.x)}»</p></div>` : `<div class="fit"><p class="ptr">${esc(x.e)}</p><p class="ptext small" lang="ar" dir="rtl">«${rich(excerpt(x.x, 200))}»</p></div>`;
       return { cls: 'src ou', html: `${brand}${head}${body}` };
     }
-    return { cls: x.dark ? 'ans' : 'note', html: `${brand}<div class="pmid">${T2(x, 'lbl') ? `<p class="plbl">${esc(T2(x, 'lbl'))}</p>` : ''}<div class="fit pk"${bidi(T2(x, 'p'), L)}>${rich(T2(x, 'p'))}</div></div>` };
+    return { cls: x.dark ? 'ans' : 'note', html: `${brand}<div class="pmid">${T2(x, 'lbl') ? `<p class="plbl">${esc(T2(x, 'lbl'))}${ar || !x.lbl ? '' : ` · <span lang="ar">${esc(x.lbl)}</span>`}</p>` : ''}<div class="fit pk"><p class="pen"${bidi(T2(x, 'p'), L)}>${rich(T2(x, 'p'))}</p>${AR2('p')}</div></div>` };
   });
   const url = abs(L.base + 'maqala/' + a.slug + '/').replace(/^https?:\/\//, '');
-  slides.push({ cls: 'end', html: `${brand}<div class="pmid"><p class="plbl">${ar ? 'القصة كاملة بمصادرها' : 'The full story with its sources'}</p><p class="purl" dir="ltr">${esc(url)}</p><p class="phandle" dir="ltr">${esc(site.handle)}</p></div>` });
+  slides.push({ cls: 'end', html: `${brand}<div class="pmid"><p class="plbl">${ar ? 'القصة كاملة بمصادرها' : 'The full story with its sources · القصة كاملة بمصادرها'}</p><p class="purl" dir="ltr">${esc(url)}</p><p class="phandle" dir="ltr">${esc(site.handle)}</p></div>` });
   writeDeck(L, pre, { title: aT(L, a), back: L.base + 'maqala/' + a.slug + '/', name: `${a.slug}-${L.code}`, out: `${L.base}post/${a.slug}/index.html`, slides });
 }
 

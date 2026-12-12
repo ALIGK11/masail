@@ -2,7 +2,7 @@
 function fitAll() {
   document.querySelectorAll('.slide .fit').forEach(el => {
     el.style.fontSize = '';
-    const kids = [el, ...el.querySelectorAll('p,div')];
+    const kids = [el, ...el.querySelectorAll('p,div,h1')];
     let k = 1;
     while ((el.scrollHeight - el.clientHeight > 4) && k > 0.45) {
       k -= 0.04;
