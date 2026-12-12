@@ -1,0 +1,43 @@
+{
+  "n": "61",
+  "sec": "B",
+  "t": "الربيع بن حبيب",
+  "q": "هل الربيع بن حبيب، صاحب المسند، رجلٌ لا ترجمة له ولا يُعرف؟",
+  "qe": "Was al-Rabi' ibn Habib, compiler of the Musnad, a man with no biography whom no one knew?",
+  "src": [
+    {
+      "b": "جامع تراث العلامة الألباني في المنهج والأحداث الكبرى",
+      "a": "ناصر الدين الألباني · ت ١٤٢٠هـ",
+      "p": "١٢/ ١٥٩",
+      "x": "بل أعجب من هذا بكثير وبهذا أنا أنهي الكلام عن هذا السؤال، أعجب من هذا العجب [[أن الربيع بن حبيب لا ترجمة له لا عندنا ولا عندهم]]، هذا الروي الذي كتب صحيح الربيع بن حبيب.",
+      "e": "Al-Albani: \"Stranger still, al-Rabi' ibn Habib has no biography, neither among us nor among them.\"",
+      "kind": "th"
+    },
+    {
+      "b": "المدونة الكبرى",
+      "a": "أبو غانم بشر بن غانم الخراساني · بعد ٢٢٠هـ",
+      "p": "٢/ ٣٨٦",
+      "x": "[[سألت الربيع بن حبيب]] عن رجل يستأجر أجيرا ويقول له: اعمل هذا النخل ولك ربعه أو سدسه؟ قال: لا يصلح إلا أن يسمي دراهم أو كيلا مسمّى.",
+      "e": "Abu Ghanim al-Khurasani, his student: \"I asked al-Rabi' ibn Habib about a man who hires a labourer...\" The Mudawwana records dozens of his rulings in his students' words.",
+      "kind": "ou",
+      "l": "من كتب الإباضية: تلميذه يروي عنه"
+    },
+    {
+      "b": "تاريخ الأدب العربي",
+      "a": "شوقي ضيف · ت ١٤٢٦هـ",
+      "p": "٥/ ٨٣",
+      "x": "وقد عنوا طويلا [[بمسند الربيع بن حبيب بن عمر الأزدى الإباضى المتوفى سنة ١٧٠ وهو أقدم كتب المساند المعروفة فى الحديث النبوى]]",
+      "e": "Shawqi Dayf, a non-Ibadi historian: the Musnad of al-Rabi' ibn Habib ibn Umar al-Azdi, the Ibadi, who died in 170 AH, is the oldest known musnad of prophetic hadith.",
+      "kind": "th",
+      "l": "من غير الإباضية"
+    }
+  ],
+  "k": "الربيع بن حبيب معروفٌ عند أهله بتلاميذه وفتاواه: تلميذه أبو غانم الخراساني يقول في المدونة «سألت الربيع بن حبيب» ويروي عنه مسائل كثيرة. وعرّفه من غير الإباضية شوقي ضيف بأنه «الأزدى الإباضى المتوفى سنة ١٧٠»، وأن مسنده «أقدم كتب المساند المعروفة فى الحديث النبوى». فعدم وجود ترجمته في كتب الرجال عند غيرنا يعني أنهم لم يترجموا له، لا أنه مجهول عند أهله.",
+  "ke": "Al-Rabi' ibn Habib is known among his own people through his students and his rulings: his student Abu Ghanim al-Khurasani writes \"I asked al-Rabi' ibn Habib\" and records many of his answers. Outside the school, Shawqi Dayf identifies him as the Ibadi al-Azdi who died in 170 AH and calls his Musnad the oldest known musnad of hadith. That the other schools' biographical books have no entry for him means they did not write one, not that his own people did not know him.",
+  "nt": "",
+  "see": [
+    "23",
+    "57",
+    "25"
+  ]
+}
