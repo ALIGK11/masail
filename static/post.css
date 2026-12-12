@@ -48,6 +48,6 @@ mark{background:linear-gradient(transparent 12%,#fbe08a 12%,#fbe08a 92%,transpar
 [dir=ltr] .pk{font:500 6.4cqw/1.4 "Cormorant Garamond",serif}
 .note .pk{font-size:5cqw}
 .end .pmid{align-items:center;text-align:center}
-.purl{margin:0;font:600 4cqw Inter,sans-serif;color:#1B3B36;word-break:break-all}
+.purl{margin:0;font:600 3.5cqw Inter,sans-serif;color:#1B3B36;overflow-wrap:anywhere}
 .phandle{margin:0;font:700 6cqw Cinzel,serif;color:#C5A059}
 .pnum{position:absolute;bottom:4.5cqw;inset-inline-end:6cqw;font:600 2.8cqw Inter,sans-serif;opacity:.6}

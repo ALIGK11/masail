@@ -63,18 +63,40 @@ function postPage(L, it) {
   if (nt && plain(nt).length < 520 && (ar || !isAr(nt))) slides.push({ cls: 'note', html: `${brand}<div class="pmid"><p class="plbl">${P.note}</p><div class="fit pk"${bidi(nt, L)}>${rich(nt)}</div></div>` });
   const url = abs(L.base + mUrl(it.n)).replace(/^https?:\/\//, '');
   slides.push({ cls: 'end', html: `${brand}<div class="pmid"><p class="plbl">${P.full}</p><p class="purl" dir="ltr">${esc(url)}</p><p class="phandle" dir="ltr">${esc(site.handle)}</p></div>` });
-  const n = slides.length;
+  writeDeck(L, pre, { title: L.q(it), back: L.base + mUrl(it.n), name: `${it.n}-${L.code}`, out: `${L.base}${pUrl(it.n)}index.html`, slides });
+}
+function writeDeck(L, pre, { title, back, name, out, slides }) {
+  const P = PUI[L.code], ar = L.code === 'ar', n = slides.length;
   const html = `<!doctype html><html lang="${L.code}" dir="${L.dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(L.q(it))} · ${esc(L.title)}</title><meta name="robots" content="noindex"><link rel="canonical" href="${esc(abs(L.base + mUrl(it.n)))}">
+<title>${esc(title)} · ${esc(L.title)}</title><meta name="robots" content="noindex"><link rel="canonical" href="${esc(abs(back))}">
 <link rel="stylesheet" href="${pre}post.css"></head><body>
-<header class="ptop"><a href="${link(pre, L.base + mUrl(it.n))}">${ar ? '→' : '←'} ${P.back}</a><button type="button" id="pdl" data-making="${P.making}">${P.dl}</button><p>${P.how}</p></header>
-<main class="pdeck" data-name="${esc(String(it.n))}-${L.code}">
+<header class="ptop"><a href="${link(pre, back)}">${ar ? '→' : '←'} ${P.back}</a><button type="button" id="pdl" data-making="${P.making}">${P.dl}</button><p>${P.how}</p></header>
+<main class="pdeck" data-name="${esc(name)}">
 ${slides.map((x, i) => `<section class="slide ${x.cls}"><div class="sin">${x.html}<span class="pnum" dir="ltr">${i + 1}/${n}</span></div></section>`).join('\n')}
 </main>
 <script src="${pre}html-to-image.js" defer></script>
 <script src="${pre}post.js" defer></script></body></html>`;
-  write(`${L.base}${pUrl(it.n)}index.html`, html);
+  write(out, html);
 }
+const pBrand = pre => `<div class="pbrand"><img src="${pre}logo-192.png" alt=""><span><b>AHL AL-ISTIQAMA</b><small>أهل الاستقامة · <span dir="ltr">${esc(site.handle)}</span></small></span></div>`;
+// منشور مقالة: شرائح مكتوبة في حقل post من ملف المقالة
+function articlePost(L, a) {
+  if (!a.post || (L.code !== 'ar' && L.code !== 'en')) return;
+  const pre = L.base ? '../../../' : '../../', ar = L.code === 'ar', brand = pBrand(pre), T2 = (o, k) => ar ? o[k] : (o[k + 'En'] || o[k]);
+  const slides = a.post.map(x => {
+    if (x.t === 'cover') return { cls: 'cover', html: `${brand}<div class="pmid"><p class="plbl">${esc(T2(x, 'lbl') || '')}</p><h1 class="fit"${bidi(T2(x, 'h'), L)}>${esc(T2(x, 'h'))}</h1></div><p class="pfoot">${ar ? 'اسحب ←' : 'Swipe →'}</p>` };
+    if (x.t === 'src') {
+      const head = `<p class="ppill ou">${esc(T2(x, 'lbl'))}</p><p class="pbook" lang="ar" dir="rtl"><b>${esc(x.b)}</b><span>${esc(x.a)}${x.p ? ' · ' + esc(x.p) : ''}</span></p>`;
+      const body = ar ? `<div class="fit"><p class="ptext" lang="ar" dir="rtl">«${rich(x.x)}»</p></div>` : `<div class="fit"><p class="ptr">${esc(x.e)}</p><p class="ptext small" lang="ar" dir="rtl">«${rich(excerpt(x.x, 200))}»</p></div>`;
+      return { cls: 'src ou', html: `${brand}${head}${body}` };
+    }
+    return { cls: x.dark ? 'ans' : 'note', html: `${brand}<div class="pmid">${T2(x, 'lbl') ? `<p class="plbl">${esc(T2(x, 'lbl'))}</p>` : ''}<div class="fit pk"${bidi(T2(x, 'p'), L)}>${rich(T2(x, 'p'))}</div></div>` };
+  });
+  const url = abs(L.base + 'maqala/' + a.slug + '/').replace(/^https?:\/\//, '');
+  slides.push({ cls: 'end', html: `${brand}<div class="pmid"><p class="plbl">${ar ? 'القصة كاملة بمصادرها' : 'The full story with its sources'}</p><p class="purl" dir="ltr">${esc(url)}</p><p class="phandle" dir="ltr">${esc(site.handle)}</p></div>` });
+  writeDeck(L, pre, { title: aT(L, a), back: L.base + 'maqala/' + a.slug + '/', name: `${a.slug}-${L.code}`, out: `${L.base}post/${a.slug}/index.html`, slides });
+}
+
 
 // ---------- المقالات ----------
 const adir = path.join(ROOT, 'content/maqalat');
@@ -444,7 +466,7 @@ function article(L, a) {
   <div class="artbody">${body}</div>
   <p class="artnote">${L.ui.artNote}</p>
   ${see.length ? `<section class="card"><h2 class="relh">${L.ui.related}</h2><ol class="qlist"${L.mini ? ' lang="en" dir="ltr"' : ''}>${see.map(it => qRow(L.mini ? LANGS.en : L, pre, it)).join('')}</ol></section>` : ''}
-  <div class="actions"><button type="button" class="btn" data-copy-link="${esc(abs(L.base + 'maqala/' + a.slug + '/'))}">${L.ui.copy}</button>
+  <div class="actions">${a.post && (L.code === 'ar' || L.code === 'en') ? `<a class="btn gold" href="${link(pre, L.base + 'post/' + a.slug + '/')}">${L.code === 'ar' ? 'منشور جاهز للنشر' : 'Ready-made post'}</a>` : ''}<button type="button" class="btn" data-copy-link="${esc(abs(L.base + 'maqala/' + a.slug + '/'))}">${L.ui.copy}</button>
   <a class="btn" href="${esc(site.instagramDm)}" target="_blank" rel="noopener" data-dm="${esc(L.ui.dmGeneral + aT(L, a) + ': ')}">${IG_SVG} ${L.ui.suggest}</a></div>
 </article>`;
   write(`${L.base}maqala/${a.slug}/index.html`, layout(L, { pre, rel: `maqala/${a.slug}/`, title: `${aT(L, a)} · ${L.title}`, desc: aS(L, a), og: 'og/default.png', body: html, active: 'maqalat', type: 'article', alts: artLangs(a),
@@ -616,6 +638,7 @@ for (const L of [LANGS.ar, LANGS.en]) {
   items.forEach((it, i) => masala(L, it, i));
   items.forEach(it => postPage(L, it));
   articles.forEach(a => article(L, a));
+  articles.forEach(a => articlePost(L, a));
   articlesIndex(L);
   videos.forEach(v => videoPage(L, v)); if (videos.length) videosIndex(L);
   if (books.length) { booksIndex(L); books.forEach(b => { bookPage(L, b); b.lessons.forEach((l, i) => lessonPage(L, b, l, i)); }); }

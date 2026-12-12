@@ -1,0 +1,162 @@
+{
+ "slug": "sirdab",
+ "order": 10.5,
+ "title": "المدرسة السرّية: أبو عبيدة يدرّس تحت الأرض",
+ "titleEn": "The secret school: Abu Ubayda teaching underground",
+ "summary": "قصة أبي عبيدة مسلم بن أبي كريمة الذي درّس طلابه في سرب تحت الأرض بالبصرة وهو يصنع القفاف عند بابه، ومن خرج من ذلك السرب، من أقدم كتب السير الإباضية.",
+ "summaryEn": "The story of Abu Ubayda Muslim ibn Abi Karima, who taught his students in an underground passage in Basra while weaving baskets at its door, and of those who came out of it, from the oldest Ibadi biographical works.",
+ "blocks": [
+  {
+   "p": "في البصرة، في زمن ولاة بني أمية، كان إمام من أئمة الإباضية يدرّس طلابه تحت الأرض. وفوق باب الدرس رجل يجلس يصنع القفاف من الخوص، كأنه حرفيّ لا شأن له بالعلم. هذا الرجل هو أبو عبيدة مسلم بن أبي كريمة التميمي، الإمام الثاني للمذهب بعد جابر بن زيد، وشيخ الربيع بن حبيب صاحب المسند.",
+   "pEn": "In Basra, under the Umayyad governors, an Ibadi imam taught his students underground. Above the entrance sat a man weaving baskets from palm fronds, like a craftsman with nothing to do with learning. That man was Abu Ubayda Muslim ibn Abi Karima al-Tamimi, the second imam of the school after Jabir ibn Zayd, and the teacher of al-Rabi' ibn Habib, compiler of the Musnad."
+  },
+  {
+   "h": "المدرسة تحت الأرض",
+   "hEn": "The school underground"
+  },
+  {
+   "p": "أقدم من روى القصة أبو زكرياء الوارجلاني في القرن الخامس. يذكر أن طلابًا جاؤوا من المغرب يطلبون العلم، فمكثوا عند أبي عبيدة سنين، وكان يخفيهم:",
+   "pEn": "The oldest account is by Abu Zakariya al-Warjlani in the 5th century AH. He relates that students came from North Africa seeking knowledge and stayed with Abu Ubayda for years, and that he kept them hidden:"
+  },
+  {
+   "quote": {
+    "b": "كتاب سير الأئمة وأخبارهم",
+    "a": "أبو زكرياء يحيى بن أبي بكر الوارجلاني · ق ٥هـ",
+    "p": "ص ٣٦",
+    "x": "ومكثوا عنده سنين عدة، وكان الشيخ أبو عبيدة رضي الله عنه [[مستخفيا متخوفا من بعض أمراء البصرة]] وأدخلهم سربا وجعل فيه سلسلة، [[فصار يعمل القفاف بباب السرب، فمتى رأى شخصا حرك السلسلة فيسكتون، فإذا انصرف حركها فيأخذون في عزمهم]].",
+    "e": "They stayed with him for several years. Shaykh Abu Ubayda was in hiding, fearing some of the governors of Basra. He took them into an underground passage and ran a chain into it. He sat at its entrance weaving baskets; whenever he saw someone approaching he shook the chain and they fell silent, and when the person left he shook it again and they went back to their studies.",
+    "kind": "ou"
+   }
+  },
+  {
+   "p": "والسَّرَب: الحفرة أو الممر تحت الأرض. والقفاف جمع قُفّة، وهي السلة من الخوص. وبهذه الحرفة اشتهر أبو عبيدة حتى لُقّب «القفاف»، كما ذكر الصفدي في ترجمته.",
+   "pEn": "A sarab is a pit or passage under the ground, and quffa is a basket woven from palm fronds. Abu Ubayda became so known for this craft that he was nicknamed al-Qaffaf, \"the basket-maker\", as al-Safadi records in his entry on him."
+  },
+  {
+   "h": "أربعون سنة يتعلم، وأربعون يعلّم",
+   "hEn": "Forty years learning, forty teaching"
+  },
+  {
+   "p": "لم يكن صبر أبي عبيدة على السرّية أمرًا عابرًا، فقد قضى عمره كله في العلم. قال الجيطالي:",
+   "pEn": "Abu Ubayda's patience in secrecy was no passing episode; he spent his whole life in learning. Al-Jitali writes:"
+  },
+  {
+   "quote": {
+    "b": "قناطر الخيرات",
+    "a": "إسماعيل بن موسى الجيطالي · ت ٧٥٠هـ",
+    "p": "ص ١٢٥",
+    "x": "والثالثة توطين النفس على طلب العلم وإفادته كفعل أبي عبيدة مسلم بن أبي كريمة رحمه الله، [[مكث في التعلم أربعين سنة ثم مكث بعد ذلك في تعليمه أربعين سنة أخرى]].",
+    "e": "The third is to dedicate oneself to seeking knowledge and passing it on, as Abu Ubayda Muslim ibn Abi Karima did: he spent forty years learning, and then another forty years teaching.",
+    "kind": "ou"
+   }
+  },
+  {
+   "h": "ثلاثمائة مسألة والرِّجل في الرِّكاب",
+   "hEn": "Three hundred questions with a foot in the stirrup"
+  },
+  {
+   "p": "ومن طلابه في ذلك السرب نفرٌ من أهل المغرب سمّاهم أبو زكرياء:",
+   "pEn": "Among his students in that passage was a group from North Africa, whom Abu Zakariya names:"
+  },
+  {
+   "quote": {
+    "b": "كتاب سير الأئمة وأخبارهم",
+    "a": "أبو زكرياء يحيى بن أبي بكر الوارجلاني · ق ٥هـ",
+    "p": "ص ٣٥",
+    "x": "أحدهم [[أبو الخطاب عبد الأعلي بن السمح المعافري]]، ومعافر قبيلة من العرب، و[[عبد الرحمن بن رستم الفارسي]]، و[[عاصم السدراتي]]، و[[اسماعيل بن درار الفدامي]].",
+    "e": "One of them was Abu al-Khattab Abd al-A'la ibn al-Samh al-Ma'afiri (Ma'afir is an Arab tribe), along with Abd al-Rahman ibn Rustam the Persian, Asim al-Sadrati and Isma'il ibn Darrar.",
+    "kind": "ou"
+   }
+  },
+  {
+   "p": "فلما أتمّوا دراستهم وأرادوا الرحيل، خرج الشيخ يودّعهم، فكان من أعجب ما وقع:",
+   "pEn": "When they finished their studies and were about to leave, the shaykh came out to see them off, and something remarkable happened:"
+  },
+  {
+   "quote": {
+    "b": "كتاب سير الأئمة وأخبارهم",
+    "a": "أبو زكرياء يحيى بن أبي بكر الوارجلاني · ق ٥هـ",
+    "p": "ص ٣٦",
+    "x": "فلما أراد الخروج من عنده، تهيأ الشيخ للركوب ولموادعتهم وجعل رجله من الركاب، [[فسأله اسماعيل بن درار عن ثلاثمائة مسألة من مسائل الأحكام، قبل أن يستوي على متن الدابة]]، فقال له أبو عبيدة: أتريد أن تكون قاضيا يا ابن درار، فقال له اسماعيل بن درار: أرأيت إن ابتليت به يرحمك الله",
+    "e": "As they were about to leave, the shaykh got ready to ride out and bid them farewell, and put his foot in the stirrup. Before he had settled on his mount, Isma'il ibn Darrar asked him three hundred questions of law. Abu Ubayda said: \"Do you want to be a judge, Ibn Darrar?\" He replied: \"What if I am tested with it, may God have mercy on you?\"",
+    "kind": "ou"
+   }
+  },
+  {
+   "h": "ماذا خرج من ذلك السرب؟",
+   "hEn": "What came out of that passage?"
+  },
+  {
+   "p": "هؤلاء الطلاب حملوا العلم إلى المغرب، فعُرفوا عند الإباضية بـ«حملة العلم». وقال محقق «قناطر الخيرات» في حاشيته عن عبد الرحمن بن رستم:",
+   "pEn": "These students carried knowledge to North Africa and became known among the Ibadis as the \"bearers of knowledge\". The editor of Qanatir al-Khayrat says in a footnote about Abd al-Rahman ibn Rustam:"
+  },
+  {
+   "quote": {
+    "b": "قناطر الخيرات",
+    "a": "حاشية المحقق",
+    "p": "ص ١٢٥",
+    "x": "وحملة العلم إلى المغرب وهم الإمام الشهيد أبو الخطاب المعافرى و[[الإمام العادل عبد الرحمن بن رستم مؤسس الدولة الرستمية]]",
+    "e": "The bearers of knowledge to North Africa: the martyred imam Abu al-Khattab al-Ma'afiri and the just imam Abd al-Rahman ibn Rustam, founder of the Rustamid state.",
+    "kind": "ou"
+   }
+  },
+  {
+   "p": "ومن طلاب أبي عبيدة أيضًا الربيع بن حبيب، الذي روى عنه المسند، وفيه السند المشهور: أبو عبيدة عن جابر بن زيد عن ابن عباس. فرجلٌ كان يدرّس في حفرة تحت الأرض خرج من عنده من أسّسوا دولة في المغرب، وكتابُ حديث ما زال يُقرأ إلى اليوم.",
+   "pEn": "Another of Abu Ubayda's students was al-Rabi' ibn Habib, who transmitted the Musnad from him, with its famous chain: Abu Ubayda from Jabir ibn Zayd from Ibn Abbas. A man who taught in a pit under the ground produced students who founded a state in North Africa, and a hadith collection still read today."
+  }
+ ],
+ "see": [
+  "57",
+  "61",
+  "23"
+ ],
+ "post": [
+  {
+   "t": "cover",
+   "lbl": "قصة من تاريخ الإباضية",
+   "lblEn": "A story from Ibadi history",
+   "h": "المدرسة السرّية تحت الأرض",
+   "hEn": "The secret school underground"
+  },
+  {
+   "t": "text",
+   "lbl": "البصرة · القرن الثاني",
+   "lblEn": "Basra · 2nd century AH",
+   "p": "إمامٌ يدرّس طلابه في سرب تحت الأرض، وهو جالس عند بابه يصنع القفاف كأنه حرفيّ لا شأن له بالعلم.",
+   "pEn": "An imam teaches his students in a passage under the ground, while he sits at its door weaving baskets like a craftsman with nothing to do with learning."
+  },
+  {
+   "t": "src",
+   "lbl": "من كتب الإباضية",
+   "lblEn": "From Ibadi books",
+   "b": "كتاب سير الأئمة وأخبارهم",
+   "a": "أبو زكرياء يحيى بن أبي بكر الوارجلاني · ق ٥هـ",
+   "p": "ص ٣٦",
+   "x": "وكان الشيخ أبو عبيدة رضي الله عنه مستخفيا متخوفا من بعض أمراء البصرة وأدخلهم سربا وجعل فيه سلسلة، [[فصار يعمل القفاف بباب السرب، فمتى رأى شخصا حرك السلسلة فيسكتون، فإذا انصرف حركها فيأخذون في عزمهم]].",
+   "e": "He hid them in an underground passage and ran a chain into it. He sat at its entrance weaving baskets; whenever someone approached he shook the chain and they fell silent, and when the person left he shook it again and they went back to their studies."
+  },
+  {
+   "t": "text",
+   "dark": 1,
+   "lbl": "من هو؟",
+   "lblEn": "Who was he?",
+   "p": "أبو عبيدة مسلم بن أبي كريمة، الإمام الثاني للمذهب. لُقّب «القفاف» من تلك الحرفة. تعلّم أربعين سنة، ثم علّم أربعين سنة.",
+   "pEn": "Abu Ubayda Muslim ibn Abi Karima, the second imam of the school. He was nicknamed \"the basket-maker\" for that craft. He spent forty years learning, then forty years teaching."
+  },
+  {
+   "t": "text",
+   "lbl": "عند الوداع",
+   "lblEn": "At the farewell",
+   "p": "لما أراد طلابه الرحيل وضع الشيخ رجله في الركاب ليودّعهم، فسأله تلميذه إسماعيل بن درار ثلاثمائة مسألة قبل أن يستوي على دابته.",
+   "pEn": "When his students were leaving, the shaykh put his foot in the stirrup to see them off, and his student Isma'il ibn Darrar asked him three hundred questions before he had settled on his mount."
+  },
+  {
+   "t": "text",
+   "dark": 1,
+   "lbl": "ماذا خرج من ذلك السرب؟",
+   "lblEn": "What came out of that passage?",
+   "p": "طلابٌ حملوا العلم إلى المغرب، ومنهم عبد الرحمن بن رستم مؤسس الدولة الرستمية، والربيع بن حبيب الذي روى عنه المسند.",
+   "pEn": "Students who carried knowledge to North Africa, among them Abd al-Rahman ibn Rustam, founder of the Rustamid state, and al-Rabi' ibn Habib, who transmitted the Musnad from him."
+  }
+ ]
+}
