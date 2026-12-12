@@ -1,0 +1,45 @@
+{
+  "n": "57",
+  "sec": "B",
+  "t": "أبو عبيدة مسلم",
+  "q": "هل أبو عبيدة مسلم بن أبي كريمة، شيخ الربيع بن حبيب، راوٍ مجهول؟",
+  "qe": "Was Abu Ubayda Muslim ibn Abi Karima, the teacher of al-Rabi' ibn Habib, an unknown narrator?",
+  "src": [
+    {
+      "b": "الجرح والتعديل",
+      "a": "ابن أبي حاتم الرازي · ت ٣٢٧هـ",
+      "p": "٨/ ١٩٣",
+      "x": "مسلم بن أبي كريمة روى عن علي ﵁ روى عنه ... سمعت أبي يقول ذلك ويقول: [[هو مجهول]].",
+      "e": "Ibn Abi Hatim: Muslim ibn Abi Karima narrated from Ali. \"I heard my father say this, and he said: he is unknown.\"",
+      "kind": "th"
+    },
+    {
+      "b": "الثقات",
+      "a": "ابن حبان · ت ٣٥٤هـ",
+      "p": "٥/ ٤٠١",
+      "x": "وَمُسلم بن أبي كَرِيمَة وَمُسلم بن هُرْمُز وَمُسلم مولى عَليّ رووا هَؤُلَاءِ عَن عَليّ بن أبي طَالب إِلَّا أَنِّي لست أعْتَمد عَلَيْهِم وَلَا يُعجبنِي الِاحْتِجَاج بهم [[لما كَانُوا فِيهِ من الْمَذْهَب الردى]]",
+      "e": "Ibn Hibban lists him among those who narrated from Ali, but says he does not rely on them \"because of the school they belonged to\", not because of any weakness in their memory or honesty.",
+      "kind": "th"
+    },
+    {
+      "b": "الشعور بالعور",
+      "a": "صلاح الدين الصفدي · ت ٧٦٤هـ",
+      "p": "ص ٢٦٢",
+      "x": "مُسلم بن أبي كَرِيمَة التَّمِيمِي بِالْوَلَاءِ الْبَصْرِيّ كنيته أَبُو عُبَيْدَة [[فَقِيه من عُلَمَاء الاباضية كَانَ مرجعا فِي ذَلِك]] وَكَانَ أَعور ويلقب بالقفاف",
+      "e": "Al-Safadi: Muslim ibn Abi Karima al-Tamimi of Basra, known as Abu Ubayda, a jurist among the Ibadi scholars and a point of reference for them.",
+      "kind": "th",
+      "l": "من كتب التراجم عند غير الإباضية"
+    },
+    {
+      "b": "الجامع الصحيح: مسند الإمام الربيع بن حبيب",
+      "a": "الربيع بن حبيب · ق ٢هـ",
+      "p": "رقم ٢١٣ · ص ٥٨",
+      "x": "[[أَبُو عُبَيْدَةَ عَنْ جَابِرِ بْنِ زَيْدٍ عَنِ ابْنِ عَبَّاسٍ]] عَنِ النَّبِيءِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «كَأَنِّي بِقَوْمٍ يَأْتُونَ مِنْ بَعْدِي يَرْفَعُونَ أَيْدِيَهُمْ فِي الصَّلاَةِ كَأَنَّهَا أَذْنَابُ خَيْلٍ شُمُسٍ».",
+      "e": "A typical chain in the Musnad of al-Rabi': Abu Ubayda, from Jabir ibn Zayd, from Ibn Abbas, from the Prophet ﷺ.",
+      "kind": "ou"
+    }
+  ],
+  "k": "قول أبي حاتم «هو مجهول» معناه أنه لم يعرفه، لا أنه طعن فيه. وابن حبان ذكر صراحةً أنه لا يعتمد عليه «لما كانوا فيه من المذهب الردى»، فالسبب المذهب لا ضعف الراوي. والصفدي، وهو من غير الإباضية، عرّفه بأنه «فقيه من علماء الاباضية كان مرجعا في ذلك». فهو عند أهله إمام معروف، وعليه يدور مسند الربيع كله: «أبو عبيدة عن جابر بن زيد».",
+  "ke": "Abu Hatim's \"unknown\" means he did not know him, not that he found fault with him. Ibn Hibban says openly that he does not rely on him because of his school, not because of any weakness. Al-Safadi, who was not Ibadi, describes him as an Ibadi jurist and point of reference. Among his own people he is a well-known imam, and the whole Musnad of al-Rabi' rests on his narration from Jabir ibn Zayd.",
+  "nt": "تنبيه للأمانة: كتب الجرح ذكرته باسم «مسلم بن أبي كريمة» راويًا عن علي ولم تذكر كنيته، والصفدي هو الذي ذكر أن كنيته أبو عبيدة وأنه فقيه الإباضية. والجهالة عند المحدّثين حكمٌ على علمهم بالراوي، وتزول بمعرفة غيرهم له."
+}

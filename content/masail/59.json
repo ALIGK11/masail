@@ -1,0 +1,42 @@
+{
+  "n": "59",
+  "sec": "B",
+  "t": "الإباضية وكتب السنة",
+  "q": "هل يرفض الإباضية أحاديث البخاري ومسلم وكتب السنة الأخرى؟",
+  "qe": "Do the Ibadis reject the hadiths of al-Bukhari, Muslim and the other hadith collections?",
+  "src": [
+    {
+      "b": "جامع الشمل في حديث خاتم الرسل",
+      "a": "قطب الأئمة امحمد بن يوسف اطفيش · ت ١٣٣٢هـ",
+      "p": "ص ٤٠١",
+      "x": "رواه البخاري، ومسلم وأبو داود والنسائي، عن أنس. [[وإذا أطلقت البخاري ومسلم ففي صحيحيها]].",
+      "e": "Atfayyish, in his own hadith collection: \"Narrated by al-Bukhari, Muslim, Abu Dawud and al-Nasa'i from Anas. Whenever I name al-Bukhari and Muslim without qualification, I mean their two Sahihs.\"",
+      "kind": "ou",
+      "l": "كتاب حديث لعالم إباضي"
+    },
+    {
+      "b": "شرح الجامع الصحيح",
+      "a": "نور الدين السالمي · ت ١٣٣٢هـ",
+      "p": "باب ما يجوز من الصلاة في المواضع",
+      "x": "والتشديد مأخوذ من قوله صلى الله عليه وسلم : لعن الله اليهود اتخذوا قبور أنبيائهم مساجد . [[رواه جابر بن زيد مرسلاً وأخرجه الشيخان من حديث عائشة]] بلفظ ( لعن الله اليهود والنصارى اتخذوا قبور أنبيائهم مساجد )",
+      "e": "Al-Salimi, in his commentary on the Musnad of al-Rabi', supports Jabir ibn Zayd's narration with the version al-Bukhari and Muslim report from Aisha.",
+      "kind": "ou"
+    },
+    {
+      "b": "معارج الآمال على مدارج الكمال",
+      "a": "نور الدين السالمي · ت ١٣٣٢هـ",
+      "p": "كتاب الصلاة · ص ٢٧١",
+      "x": "[[ورواية قومنا فيما تفرَّدوا به غير مقبولة عندنا حَتَّى يقوم عليها شاهد الصحة]].",
+      "e": "Al-Salimi states the rule: a narration that only the other schools transmit is not accepted until there is evidence supporting its soundness.",
+      "kind": "ou"
+    }
+  ],
+  "k": "لا. فقطب الأئمة اطفيش جمع كتابًا في الحديث النبوي، وهو يعزو فيه إلى البخاري ومسلم وغيرهما، ويقول: «وإذا أطلقت البخاري ومسلم ففي صحيحيها». والسالمي في شرحه لمسند الربيع يقوّي رواية جابر بن زيد بما «أخرجه الشيخان». والقاعدة عندهم ما قاله السالمي: ما تفرّد به غيرهم لا يُقبل «حتى يقوم عليها شاهد الصحة»، فهو تثبّت في القبول، لا رفضٌ لكتب السنة.",
+  "ke": "No. Qutb al-A'imma Atfayyish compiled a hadith collection in which he cites al-Bukhari, Muslim and others, and says that whenever he names al-Bukhari and Muslim he means their Sahihs. Al-Salimi, in his commentary on the Musnad of al-Rabi', supports Jabir ibn Zayd's narration with what al-Bukhari and Muslim report. The Ibadi rule, as al-Salimi puts it, is that a report only the other schools transmit is accepted once there is evidence for its soundness: caution in acceptance, not rejection of the hadith collections.",
+  "nt": "",
+  "see": [
+    "23",
+    "27",
+    "32"
+  ]
+}

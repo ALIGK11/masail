@@ -59,7 +59,7 @@ function postPage(L, it) {
   }
   const k = L.k(it);
   slides.push({ cls: 'ans', html: `${brand}<div class="pmid"><p class="plbl">${P.a}</p><div class="fit pk"${bidi(k, L)}>${rich(k)}</div></div>` });
-  const nt = String(L.nt(it) || '').replace(/^\s*(تنبيه|Note)\s*[:：]\s*/, '');
+  const nt = String(L.nt(it) || '').replace(/^\s*(تنبيه( للأمانة)?|Note)\s*[:：]\s*/, '');
   if (nt && plain(nt).length < 520 && (ar || !isAr(nt))) slides.push({ cls: 'note', html: `${brand}<div class="pmid"><p class="plbl">${P.note}</p><div class="fit pk"${bidi(nt, L)}>${rich(nt)}</div></div>` });
   const url = abs(L.base + mUrl(it.n)).replace(/^https?:\/\//, '');
   slides.push({ cls: 'end', html: `${brand}<div class="pmid"><p class="plbl">${P.full}</p><p class="purl" dir="ltr">${esc(url)}</p><p class="phandle" dir="ltr">${esc(site.handle)}</p></div>` });
